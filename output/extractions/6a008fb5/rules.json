@@ -1,0 +1,1016 @@
+{
+  "rules": [
+    {
+      "rule_name": "Authorized investment types (Section VII)",
+      "rule_category": "Operational Rule",
+      "description": "Authorized investments: U.S. Treasury obligations which carry the full faith and credit guarantee of the United States; U.S. government agency and instrumentality obligations that have a liquid market with a; Canadian government obligations (payable in base currency);; Certificates of deposit and other evidences of deposit at financial institutions,; Bankers' acceptances;; Commercial paper, rated in the highest tier (e.g., A-1, P-1, F-1, or D-1 or higher) by a; Obligations of state, provincial and local governments and public authorities rated A or better;; Repurchase agreements whose underlying purchased securities consist of the aforementioned",
+      "metric_type": "investment_eligibility",
+      "required_fields": [
+        "asset_class",
+        "security_type"
+      ],
+      "calculation_method": "holding.asset_class in approved_list",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 4,
+      "source_paragraph": "Authorized investments: U.S. Treasury obligations which carry the full faith and credit guarantee of the United States; U.S. government agency and instrumentality obligations that have a liquid market with a; Canadian government obligations (payable in base currency);; Certificates of deposit and other evidences of deposit at financial institutions,; Bankers' acceptances;; Commercial paper, rated in the highest tier (e.g., A-1, P-1, F-1, or D-1 or higher) by a; Obligations of state, provincial and local governments and public authorities rated A or better;; Repurchase agreements whose underlying purchased securities consist of the aforementioned",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "approved_investments",
+      "library_match": "approved_investments",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.approved_investments",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data",
+        "Requires approved security list / security master mapping"
+      ]
+    },
+    {
+      "rule_name": "Investments limited to Section VII types",
+      "rule_category": "Operational Rule",
+      "description": "Limiting investments to the types of securities listed in Section VII of this Investment Policy",
+      "metric_type": "investment_eligibility",
+      "required_fields": [
+        "asset_class",
+        "security_type"
+      ],
+      "calculation_method": "holding.asset_class in approved_list",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 2,
+      "source_paragraph": "Limiting investments to the types of securities listed in Section VII of this Investment Policy",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "approved_investments",
+      "library_match": "approved_investments",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.limit_section_vii",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data",
+        "Requires approved security list / security master mapping"
+      ]
+    },
+    {
+      "rule_name": "Commercial paper highest tier rating",
+      "rule_category": "Credit Risk",
+      "description": "Commercial paper, rated in the highest tier (e.g., A-1, P-1, F-1, or D-1 or higher) by a \nnationally recognized rating agency",
+      "metric_type": "minimum_rating",
+      "required_fields": [
+        "credit_rating",
+        "security_id"
+      ],
+      "calculation_method": "credit_rating >= floor at purchase",
+      "minimum_value": "A-1 / P-1 / F-1 / D-1 or higher",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 4,
+      "source_paragraph": "Commercial paper, rated in the highest tier (e.g., A-1, P-1, F-1, or D-1 or higher) by a \nnationally recognized rating agency",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "credit_rating_limit",
+      "library_match": "credit_rating_limit",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.cp_highest_tier",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Delivery vs. payment (DVP) requirement",
+      "rule_category": "Operational Rule",
+      "description": "All trades of marketable securities will be executed by delivery vs. payment (DVP) to ensure that \nsecurities are deposited in an eligible custody account prior to the release of funds",
+      "metric_type": "settlement",
+      "required_fields": [
+        "trade_id",
+        "settlement_method"
+      ],
+      "calculation_method": "settlement_method == DVP",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 4,
+      "source_paragraph": "All trades of marketable securities will be executed by delivery vs. payment (DVP) to ensure that \nsecurities are deposited in an eligible custody account prior to the release of funds",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "settlement_requirement",
+      "library_match": "settlement_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.delivery_vs_payment",
+      "match_method": "regex",
+      "missing_fields": [
+        "minimum_value_or_maximum_value"
+      ],
+      "gap_notes": [
+        "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+      ]
+    },
+    {
+      "rule_name": "Minimum government obligation rating",
+      "rule_category": "Credit Risk",
+      "description": "Obligations of state, provincial and local governments and public authorities rated A or better",
+      "metric_type": "minimum_rating",
+      "required_fields": [
+        "credit_rating",
+        "security_id"
+      ],
+      "calculation_method": "credit_rating >= floor at purchase",
+      "minimum_value": "A or better",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "Obligations of state, provincial and local governments and public authorities rated A or better",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "credit_rating_limit",
+      "library_match": "credit_rating_limit",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.gov_rating_floor",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Governing authority approval for derivatives",
+      "rule_category": "Operational Rule",
+      "description": "Investment in derivatives of the above instruments shall require authorization by the appropriate \ngoverning authority",
+      "metric_type": "approval_requirement",
+      "required_fields": [
+        "instrument_type",
+        "approval_authority"
+      ],
+      "calculation_method": "requires_board_approval(instrument_type)",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": "derivatives",
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "Investment in derivatives of the above instruments shall require authorization by the appropriate \ngoverning authority",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "approval_requirement",
+      "library_match": "approval_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.derivatives_approval",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data",
+        "Requires approval workflow or board authorization records"
+      ]
+    },
+    {
+      "rule_name": "Full collateralization on demand deposits",
+      "rule_category": "Credit Risk",
+      "description": "full collateralization will be required on all \ndemand deposit accounts, including checking accounts and non-negotiable certificates of deposit",
+      "metric_type": "collateralization",
+      "required_fields": [
+        "account_type",
+        "collateral_value",
+        "deposit_balance"
+      ],
+      "calculation_method": "collateral_value >= deposit_balance",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "full collateralization will be required on all \ndemand deposit accounts, including checking accounts and non-negotiable certificates of deposit",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "collateralization_requirement",
+      "library_match": "collateralization_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.collateralization",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Maximum security maturity at purchase",
+      "rule_category": "Market Risk",
+      "description": "will not directly invest in \nsecurities maturing more than five (5) years from the date of purchase",
+      "metric_type": "maturity",
+      "required_fields": [
+        "security_id",
+        "maturity_date",
+        "purchase_date"
+      ],
+      "calculation_method": "maturity_date - purchase_date <= limit",
+      "minimum_value": null,
+      "maximum_value": "5 years",
+      "target_value": null,
+      "subject": null,
+      "units": "years",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "will not directly invest in \nsecurities maturing more than five (5) years from the date of purchase",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "maturity_limit",
+      "library_match": "maturity_limit",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.max_maturity_years",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Minimum competitive bid requirement",
+      "rule_category": "Operational Rule",
+      "description": "competitive bids from at least three brokers or financial \ninstitutions on all purchases and sales of investment instruments transacted on the secondary",
+      "metric_type": "broker_bids",
+      "required_fields": [
+        "trade_id",
+        "broker_count"
+      ],
+      "calculation_method": "count(bids) >= minimum at execution",
+      "minimum_value": "3",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": "brokers",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "competitive bids from at least three brokers or financial \ninstitutions on all purchases and sales of investment instruments transacted on the secondary",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "minimum_bid_requirement",
+      "library_match": "minimum_bid_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.minimum_bid",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+      ]
+    },
+    {
+      "rule_name": "Quarterly diversification guideline review",
+      "rule_category": "Operational Rule",
+      "description": "conduct a quarterly review of these guidelines and evaluate the",
+      "metric_type": "governance_process",
+      "required_fields": [
+        "review_process",
+        "review_frequency"
+      ],
+      "calculation_method": "governance review performed at monitoring_frequency",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": "quarterly",
+      "source_page": 6,
+      "source_paragraph": "conduct a quarterly review of these guidelines and evaluate the",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "governance_requirement",
+      "library_match": "governance_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.quarterly_governance_review",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+      ]
+    },
+    {
+      "rule_name": "Annual investment policy review",
+      "rule_category": "Operational Rule",
+      "description": "This policy shall be reviewed on an annual basis",
+      "metric_type": "policy_review",
+      "required_fields": [
+        "policy_document",
+        "review_frequency"
+      ],
+      "calculation_method": "policy reviewed at monitoring_frequency",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": "annual",
+      "source_page": 7,
+      "source_paragraph": "This policy shall be reviewed on an annual basis",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "policy_review_requirement",
+      "library_match": "policy_review_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.annual_policy_review",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+      ]
+    },
+    {
+      "rule_name": "Formal governing body approval of investment policy",
+      "rule_category": "Operational Rule",
+      "description": "investment policy shall be formally approved and adopted by the governing body of the [entity] and",
+      "metric_type": "approval_requirement",
+      "required_fields": [
+        "instrument_type",
+        "approval_authority"
+      ],
+      "calculation_method": "requires_board_approval(instrument_type)",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": "investment_policy",
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 7,
+      "source_paragraph": "investment policy shall be formally approved and adopted by the governing body of the [entity] and",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "approval_requirement",
+      "library_match": "approval_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "gfoa_parser",
+      "pattern_id": "gfoa.formal_policy_approval",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data",
+        "Requires approval workflow or board authorization records"
+      ]
+    },
+    {
+      "rule_name": "Maximum security maturity",
+      "rule_category": "Market Risk",
+      "description": "maturing more than five (5) years from the date of purchase or in accordance with",
+      "metric_type": "maturity",
+      "required_fields": [
+        "security_id",
+        "maturity_date",
+        "purchase_date"
+      ],
+      "calculation_method": "maturity_date - purchase_date <= limit",
+      "minimum_value": null,
+      "maximum_value": "maturing more than five (5) years from the date of purchase or in accordance with",
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "maturing more than five (5) years from the date of purchase or in accordance with",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "maturity_limit",
+      "library_match": "maturity_limit",
+      "library_confidence": 0.95,
+      "parser_id": "prose_parser",
+      "pattern_id": "generic.maturity_years",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Maximum maturity limit",
+      "rule_category": "Market Risk",
+      "description": "maturing more than five (5) years from the date of purchase or in accordance with \ngoverning legislation",
+      "metric_type": "maturity",
+      "required_fields": [
+        "security_id",
+        "maturity_date",
+        "purchase_date"
+      ],
+      "calculation_method": "maturity_date - purchase_date <= limit",
+      "minimum_value": null,
+      "maximum_value": "5 years",
+      "target_value": null,
+      "subject": null,
+      "units": "years",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "maturing more than five (5) years from the date of purchase or in accordance with \ngoverning legislation",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "maturity_limit",
+      "library_match": "maturity_limit",
+      "library_confidence": 0.95,
+      "parser_id": "universal_parser",
+      "pattern_id": "universal.maturity_limit",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    }
+  ],
+  "gap_analysis": {
+    "summary": {
+      "evaluable": 6,
+      "partial": 4,
+      "not_evaluable": 4
+    },
+    "rules": [
+      {
+        "rule_name": "Authorized investment types (Section VII)",
+        "rule_type": "approved_investments",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data",
+          "Requires approved security list / security master mapping"
+        ],
+        "source_page": 4
+      },
+      {
+        "rule_name": "Investments limited to Section VII types",
+        "rule_type": "approved_investments",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data",
+          "Requires approved security list / security master mapping"
+        ],
+        "source_page": 2
+      },
+      {
+        "rule_name": "Commercial paper highest tier rating",
+        "rule_type": "credit_rating_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 4
+      },
+      {
+        "rule_name": "Delivery vs. payment (DVP) requirement",
+        "rule_type": "settlement_requirement",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [
+          "minimum_value_or_maximum_value"
+        ],
+        "gap_notes": [
+          "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+        ],
+        "source_page": 4
+      },
+      {
+        "rule_name": "Minimum government obligation rating",
+        "rule_type": "credit_rating_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Governing authority approval for derivatives",
+        "rule_type": "approval_requirement",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data",
+          "Requires approval workflow or board authorization records"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Full collateralization on demand deposits",
+        "rule_type": "collateralization_requirement",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Maximum security maturity at purchase",
+        "rule_type": "maturity_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Minimum competitive bid requirement",
+        "rule_type": "minimum_bid_requirement",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+        ],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Quarterly diversification guideline review",
+        "rule_type": "governance_requirement",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+        ],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Annual investment policy review",
+        "rule_type": "policy_review_requirement",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+        ],
+        "source_page": 7
+      },
+      {
+        "rule_name": "Formal governing body approval of investment policy",
+        "rule_type": "approval_requirement",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data",
+          "Requires approval workflow or board authorization records"
+        ],
+        "source_page": 7
+      },
+      {
+        "rule_name": "Maximum security maturity",
+        "rule_type": "maturity_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Maximum maturity limit",
+        "rule_type": "maturity_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      }
+    ]
+  },
+  "meta": {
+    "mode": "deterministic",
+    "engine": "specialized parsers + universal fallback + pattern_registry + rule_library",
+    "document": "YqzgbhEAAMXLBL-Z_GFOA_sample_investment_policy.pdf",
+    "scope": "portfolio",
+    "total_rules": 14,
+    "parser_candidates": 15,
+    "library_matched": 15,
+    "candidates_pending_validation": 14,
+    "evaluable": 6,
+    "partial": 4,
+    "not_evaluable": 4,
+    "excluded_count": 1,
+    "excluded_sample": [
+      {
+        "rule_name": "Quarterly investment reporting",
+        "rule_category": "Reporting Requirement",
+        "exclusion_reason": "operational/reporting \u2014 not holdings evaluable",
+        "source_page": 6
+      }
+    ],
+    "rejected_count": 0,
+    "rejected_sample": [],
+    "parser_breakdown": {
+      "gfoa_parser": 12,
+      "prose_parser": 1,
+      "universal_parser": 1
+    },
+    "parsers_available": [
+      "pbgc_ips_parser",
+      "tabular_parser",
+      "pension_ips_parser",
+      "gfoa_parser",
+      "ips_parser",
+      "policy_template_parser",
+      "approved_pattern_parser",
+      "prose_parser",
+      "universal_parser"
+    ],
+    "library_stats": {
+      "rule_types": 33,
+      "library_examples": 101,
+      "approved_rules": 174,
+      "graph_nodes": 194,
+      "graph_edges": 201
+    },
+    "warnings": [
+      "Filtered 1 non-portfolio rules. 14 holdings rules kept."
+    ]
+  },
+  "holdings": {
+    "positions": [
+      {
+        "row": 2,
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030",
+        "asset_class": "Singapore Government Securities",
+        "market_value_sgd": 20000000.0,
+        "issuer_name": "Singapore Government",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 5.0,
+        "weight_pct": 20.0
+      },
+      {
+        "row": 3,
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034",
+        "asset_class": "Singapore Government Securities",
+        "market_value_sgd": 15000000.0,
+        "issuer_name": "Singapore Government",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 5.0,
+        "weight_pct": 15.0
+      },
+      {
+        "row": 4,
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W",
+        "asset_class": "MAS Bills",
+        "market_value_sgd": 8000000.0,
+        "issuer_name": "Monetary Authority of Singapore",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 0.3,
+        "weight_pct": 8.0
+      },
+      {
+        "row": 5,
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 8000000.0,
+        "issuer_name": "Changi Logistics Pte Ltd",
+        "issuer_type": "corporate",
+        "credit_rating": "BBB+",
+        "modified_duration": 4.5,
+        "weight_pct": 8.0
+      },
+      {
+        "row": 6,
+        "instrument_id": "COR-02",
+        "instrument_name": "Lion City Bank 3.5% 2031",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Lion City Bank",
+        "issuer_type": "corporate",
+        "credit_rating": "A-",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 7,
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 7000000.0,
+        "issuer_name": "Redhill Power Pte Ltd",
+        "issuer_type": "GRE",
+        "parent_issuer": "Redhill Holdings",
+        "credit_rating": "A",
+        "modified_duration": 4.5,
+        "weight_pct": 7.0
+      },
+      {
+        "row": 8,
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Redhill Transport Pte Ltd",
+        "issuer_type": "GRE",
+        "parent_issuer": "Redhill Holdings",
+        "credit_rating": "A",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 9,
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Marina Bay Resorts Ltd",
+        "issuer_type": "corporate",
+        "credit_rating": "BB",
+        "downgraded_from": "BBB-",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 10,
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027",
+        "asset_class": "High Yield Bonds",
+        "market_value_sgd": 5000000.0,
+        "issuer_name": "Garuda Energy Tbk",
+        "issuer_type": "corporate",
+        "credit_rating": "BB",
+        "modified_duration": 3.0,
+        "weight_pct": 5.0
+      },
+      {
+        "row": 11,
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026",
+        "asset_class": "High Yield Bonds",
+        "market_value_sgd": 4000000.0,
+        "issuer_name": "Siam Petro PCL",
+        "issuer_type": "corporate",
+        "credit_rating": "BB-",
+        "modified_duration": 3.0,
+        "weight_pct": 4.0
+      },
+      {
+        "row": 12,
+        "instrument_id": "FX-01",
+        "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+        "asset_class": "Foreign Currency Bonds",
+        "market_value_sgd": 5000000.0,
+        "issuer_name": "Pacific Telecom Corp",
+        "issuer_type": "corporate",
+        "credit_rating": "BBB",
+        "modified_duration": 4.0,
+        "weight_pct": 5.0
+      },
+      {
+        "row": 13,
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1",
+        "asset_class": "Structured Credit",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Harbour ABS Trust",
+        "issuer_type": "spv",
+        "credit_rating": "AAA",
+        "modified_duration": 2.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 14,
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash",
+        "asset_class": "Cash & Cash Equivalents",
+        "market_value_sgd": 4000000.0,
+        "issuer_name": "House Cash",
+        "issuer_type": "cash",
+        "modified_duration": 0.0,
+        "weight_pct": 4.0
+      }
+    ],
+    "summary": {
+      "total_nav_sgd": 100000000.0,
+      "position_count": 13,
+      "by_asset_class": [
+        {
+          "name": "Singapore Government Securities",
+          "market_value_sgd": 35000000.0,
+          "weight_pct": 35.0
+        },
+        {
+          "name": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 33000000.0,
+          "weight_pct": 33.0
+        },
+        {
+          "name": "High Yield Bonds",
+          "market_value_sgd": 9000000.0,
+          "weight_pct": 9.0
+        },
+        {
+          "name": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Structured Credit",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Foreign Currency Bonds",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Cash & Cash Equivalents",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        }
+      ],
+      "by_issuer": [
+        {
+          "name": "Singapore Government",
+          "market_value_sgd": 35000000.0,
+          "weight_pct": 35.0
+        },
+        {
+          "name": "Monetary Authority of Singapore",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Changi Logistics Pte Ltd",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Redhill Power Pte Ltd",
+          "market_value_sgd": 7000000.0,
+          "weight_pct": 7.0
+        },
+        {
+          "name": "Lion City Bank",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Redhill Transport Pte Ltd",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Marina Bay Resorts Ltd",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Harbour ABS Trust",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Garuda Energy Tbk",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Pacific Telecom Corp",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Siam Petro PCL",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        },
+        {
+          "name": "House Cash",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        }
+      ]
+    },
+    "meta": {
+      "document": "sample_holdings.csv",
+      "source": "csv",
+      "position_count": 13,
+      "total_nav_sgd": 100000000.0
+    }
+  },
+  "validation": {
+    "summary": {
+      "rule_source": "extracted",
+      "rule_source_mode": "extracted",
+      "library_document": null,
+      "source_document": "YqzgbhEAAMXLBL-Z_GFOA_sample_investment_policy.pdf",
+      "rules_in_scope": 5,
+      "evaluated": 0,
+      "passed": 0,
+      "breached": 0,
+      "warnings": 0,
+      "skipped": 5,
+      "all_pass": false
+    },
+    "results": [],
+    "skipped": [
+      {
+        "rule_id": null,
+        "rule_name": "Commercial paper highest tier rating",
+        "rule_type": "credit_rating_limit",
+        "status": "INFO",
+        "pass": null,
+        "reason": "monitoring rule \u2014 not a numeric holdings limit",
+        "limit_display": "min A-1 / P-1 / F-1 / D-1 or higher"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Minimum government obligation rating",
+        "rule_type": "credit_rating_limit",
+        "status": "INFO",
+        "pass": null,
+        "reason": "monitoring rule \u2014 not a numeric holdings limit",
+        "limit_display": "min A or better"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum security maturity at purchase",
+        "rule_type": "maturity_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum security maturity",
+        "rule_type": "maturity_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum maturity limit",
+        "rule_type": "maturity_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      }
+    ]
+  }
+}

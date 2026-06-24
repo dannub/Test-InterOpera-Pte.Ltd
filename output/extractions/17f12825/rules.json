@@ -1,0 +1,49 @@
+{
+  "rules": [],
+  "gap_analysis": {
+    "summary": {
+      "evaluable": 0,
+      "partial": 0,
+      "not_evaluable": 0
+    },
+    "rules": []
+  },
+  "meta": {
+    "mode": "deterministic",
+    "engine": "specialized parsers + universal fallback + pattern_registry + rule_library",
+    "document": "april-2019-ips-pbgc.pdf",
+    "scope": "portfolio",
+    "total_rules": 0,
+    "parser_candidates": 0,
+    "library_matched": 0,
+    "candidates_pending_validation": 0,
+    "evaluable": 0,
+    "partial": 0,
+    "not_evaluable": 0,
+    "excluded_count": 0,
+    "excluded_sample": [],
+    "rejected_count": 0,
+    "rejected_sample": [],
+    "parser_breakdown": {},
+    "parsers_available": [
+      "tabular_parser",
+      "pension_ips_parser",
+      "gfoa_parser",
+      "ips_parser",
+      "policy_template_parser",
+      "approved_pattern_parser",
+      "prose_parser",
+      "universal_parser"
+    ],
+    "library_stats": {
+      "rule_types": 33,
+      "library_examples": 53,
+      "approved_rules": 1,
+      "graph_nodes": 5,
+      "graph_edges": 4
+    },
+    "warnings": [
+      "No compliance rules matched. Add patterns to data/knowledge/pattern_registry.json or approve examples via /library \u2014 approved rules auto-match on future uploads."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "rule_name": "U.S. High Yield allocation limit",
+      "rule_category": "Allocation Limit",
+      "description": "Target/limit allocation for U.S. High Yield",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "issuer_concentration"
+      ],
+      "calculation_method": "Percentage",
+      "minimum_value": null,
+      "maximum_value": "7.5%",
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 10,
+      "source_paragraph": "U.S. High Yield  7.5%",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "hybrid"
+    }
+  ],
+  "meta": {
+    "mode": "hybrid",
+    "document": "Statement-of-Investment-Policy-and-Goals-min.pdf",
+    "llm_provider": "ollama",
+    "llm_model": "gemma3:1b",
+    "total_rules": 1,
+    "regex_matched": 1,
+    "llm_matched": 0,
+    "evaluable": 0,
+    "partial": 1,
+    "llm_extract_ran": false,
+    "classify_ran": true,
+    "raw_extracted": 1,
+    "excluded_count": 0,
+    "excluded_sample": [],
+    "warnings": [
+      "LLM extraction skipped/failed: Invalid JSON from LLM (Expecting value: line 1 column 1 (char 0)). Preview: ''"
+    ]
+  }
+}

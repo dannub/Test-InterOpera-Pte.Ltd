@@ -1,0 +1,51 @@
+============================================================
+RECONCILIATION REPORT
+============================================================
+
+Firm: firm_a
+Reconciliation: PASS
+
+Metric                            Computed         Expected         Pass    Delta
+--------------------------------  ---------------  ---------------  ------  ---------
+Cash & Cash Equivalents           4.0%             4.0%             ✓
+Foreign Currency Bonds (hedged)   5.0%             5.0%             ✓
+High Yield Bonds                  9.0%             9.0%             ✓
+Investment Grade Corporate Bonds  33.0%            33.0%            ✓
+MAS Bills                         8.0%             8.0%             ✓
+Singapore Government Securities   35.0%            35.0%            ✓
+Structured Credit (ABS/MBS)       6.0%             6.0%             ✓
+Aggregate non-IG exposure         15.0%            15.0%            ✓
+Largest single corporate issuer   8.0%             8.0%             ✓
+Largest GRE issuer                7.0%             7.0%             ✓
+Liquid assets ratio               47.0%            47.0%            ✓
+Portfolio modified duration       3.88 yrs         3.88 yrs         ✓       +0.00 yrs
+Portfolio DV01                    SGD 38,790 / bp  SGD 38,790 / bp  ✓       +0 SGD
+
+============================================================
+TRACEABILITY CHECK
+============================================================
+
+Traceability: PASS
+  ✓ allocation_cash_and_cash_equivalents: (AssetClass:Cash & Cash Equivalents)-[:HAS_LIMIT]->(Allocati...
+  ✓ allocation_foreign_currency_bonds_hedged: (AssetClass:Foreign Currency Bonds (hedged))-[:HAS_LIMIT]->(...
+  ✓ allocation_high_yield_bonds: (AssetClass:High Yield Bonds)-[:HAS_LIMIT]->(AllocationLimit...
+  ✓ allocation_investment_grade_corporate_bonds: (AssetClass:Investment Grade Corporate Bonds)-[:HAS_LIMIT]->...
+  ✓ allocation_mas_bills: (AssetClass:MAS Bills)-[:HAS_LIMIT]->(AllocationLimit:MAS Bi...
+  ✓ allocation_singapore_government_securities: (AssetClass:Singapore Government Securities)-[:HAS_LIMIT]->(...
+  ✓ allocation_structured_credit_abs_mbs: (AssetClass:Structured Credit (ABS/MBS))-[:HAS_LIMIT]->(Allo...
+  ✓ aggregate_non_ig_exposure: (AssetClass:High Yield Bonds)-[:CONTRIBUTES_TO]->(Aggregate:...
+  ✓ largest_single_corporate_issuer: (Issuer:Changi Logistics Pte Ltd)-[:ISSUED_BY]<-(Position)-[...
+  ✓ largest_gre_issuer: (Issuer:Redhill Power Pte Ltd)-[:GOVERNS]->(ConcentrationCap...
+  ✓ liquid_assets_ratio: (AssetClass:Singapore Government Securities)-[:CONTRIBUTES_T...
+  ✓ portfolio_modified_duration: (RiskMetric:Modified Duration)-[:HAS_THRESHOLD]->(RiskThresh...
+  ✓ portfolio_dv01: (RiskMetric:Portfolio DV01)-[:HAS_THRESHOLD]->(RiskThreshold...
+
+============================================================
+FIREWALL CHECK (no LLM numbers)
+============================================================
+
+Firewall: PASS
+
+============================================================
+OVERALL: PASS
+============================================================

@@ -1,0 +1,150 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "Redline-Draft-PRB-IPS-Template-Example.pdf",
+    "rules_in_scope": 11,
+    "evaluated": 2,
+    "passed": 1,
+    "breached": 1,
+    "skipped": 9,
+    "all_pass": false
+  },
+  "results": [
+    {
+      "rule_id": null,
+      "rule_name": "Minimum credit rating",
+      "rule_type": "credit_rating_limit",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Minimum credit rating",
+      "computed_value": "0 breaches",
+      "limit_display": "min B-",
+      "minimum_value": "B-",
+      "maximum_value": null,
+      "status": "OK",
+      "pass": true,
+      "contributing_positions": [],
+      "worst_rating": null
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Maximum corporate issuer exposure",
+      "rule_type": "corporate_issuer_limit",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Largest corporate issuer",
+      "computed_value": "13.0%",
+      "limit_display": "max 5%",
+      "minimum_value": null,
+      "maximum_value": 5.0,
+      "status": "BREACH",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        }
+      ],
+      "issuer": "Redhill Holdings",
+      "issuer_scope": "corporate"
+    }
+  ],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "Public Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Fixed Income strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Real Assets strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Alternative Investments strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Cash strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Manager minimum track record",
+      "rule_type": "manager_eligibility",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Liquidity limit (> annual redemption period)",
+      "rule_type": "liquidity_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Liquidity limit (> three-year lock-up)",
+      "rule_type": "liquidity_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Maximum issuer concentration (fund assets)",
+      "rule_type": "issuer_concentration",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    }
+  ]
+}

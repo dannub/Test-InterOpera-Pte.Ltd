@@ -1,0 +1,1233 @@
+{
+  "rules": [
+    {
+      "rule_name": "1 year or less 0% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "1 year or less 0%:, minimum 1%, target 6%, maximum 10%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "1%",
+      "maximum_value": "10%",
+      "target_value": "6%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "1 year or less 0% 1% 6% 10%",
+      "source_text": "1 year or less 0% 1% 6% 10%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (Table 2: Add-on Factors)",
+      "asset_class": "1 year or less 0%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "> 1 year and 0.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "> 1 year and 0.5%:, minimum 5%, target 8%, maximum 12%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "5%",
+      "maximum_value": "12%",
+      "target_value": "8%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "> 1 year and 0.5% 5% 8% 12%",
+      "source_text": "> 1 year and 0.5% 5% 8% 12%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (Table 2: Add-on Factors)",
+      "asset_class": "> 1 year and 0.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "> 5 years 1.5%:, minimum 1.5%, target 10%, maximum 15%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "1.5%",
+      "maximum_value": "15%",
+      "target_value": "10%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "> 5 years 1.5% 1.5% 10% 15%",
+      "source_text": "> 5 years 1.5% 1.5% 10% 15%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (Table 2: Add-on Factors)",
+      "asset_class": "> 5 years 1.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Base Fee 2.0% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Base Fee 2.0%:, minimum 2.0%, target 2.0%, maximum 2.0%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "2.0%",
+      "maximum_value": "2.0%",
+      "target_value": "2.0%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 17,
+      "source_paragraph": "Base Fee 2.0% 2.0% 2.0% 2.0%",
+      "source_text": "Base Fee 2.0% 2.0% 2.0% 2.0%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (table on page 17)",
+      "asset_class": "Base Fee 2.0%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "< 5 years 0.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "< 5 years 0.5%:, minimum 5%, target 8%, maximum 12%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "5%",
+      "maximum_value": "12%",
+      "target_value": "8%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "< 5 years 0.5% 5% 8% 12%",
+      "source_text": "< 5 years 0.5% 5% 8% 12%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (table on page 45)",
+      "asset_class": "< 5 years 0.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "> 5 years 1.5%:, minimum 7.5%, target 10%, maximum 15%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "7.5%",
+      "maximum_value": "15%",
+      "target_value": "10%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "> 5 years 1.5% 7.5% 10% 15%",
+      "source_text": "> 5 years 1.5% 7.5% 10% 15%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (table on page 45)",
+      "asset_class": "> 5 years 1.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Maximum maturity limit",
+      "rule_category": "Market Risk",
+      "description": "not exceed 6 months",
+      "metric_type": "maturity",
+      "required_fields": null,
+      "calculation_method": null,
+      "minimum_value": null,
+      "maximum_value": "6 months",
+      "target_value": null,
+      "subject": null,
+      "units": "months",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 62,
+      "source_paragraph": "not exceed 6 months",
+      "source_text": null,
+      "extraction_reason": null,
+      "asset_class": null,
+      "rating": null,
+      "frequency": null,
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "duration_limit",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "universal_parser",
+      "pattern_id": "universal.maturity_limit",
+      "match_method": "regex",
+      "missing_fields": [
+        "required_fields",
+        "calculation_method"
+      ],
+      "gap_notes": []
+    }
+  ],
+  "gap_analysis": {
+    "summary": {
+      "evaluable": 0,
+      "partial": 7,
+      "not_evaluable": 0,
+      "partially_evaluable": 7
+    },
+    "rules": [
+      {
+        "rule_name": "1 year or less 0% strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 45
+      },
+      {
+        "rule_name": "> 1 year and 0.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 45
+      },
+      {
+        "rule_name": "> 5 years 1.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 45
+      },
+      {
+        "rule_name": "Base Fee 2.0% strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 17
+      },
+      {
+        "rule_name": "< 5 years 0.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 45
+      },
+      {
+        "rule_name": "> 5 years 1.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 45
+      },
+      {
+        "rule_name": "Maximum maturity limit",
+        "rule_type": "duration_limit",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [
+          "required_fields",
+          "calculation_method"
+        ],
+        "gap_notes": [],
+        "source_page": 62
+      }
+    ]
+  },
+  "holdings_evaluable_rules": [
+    {
+      "rule_name": "1 year or less 0% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "1 year or less 0%:, minimum 1%, target 6%, maximum 10%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "1%",
+      "maximum_value": "10%",
+      "target_value": "6%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "1 year or less 0% 1% 6% 10%",
+      "source_text": "1 year or less 0% 1% 6% 10%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (Table 2: Add-on Factors)",
+      "asset_class": "1 year or less 0%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": null,
+      "gap_notes": null
+    },
+    {
+      "rule_name": "> 1 year and 0.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "> 1 year and 0.5%:, minimum 5%, target 8%, maximum 12%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "5%",
+      "maximum_value": "12%",
+      "target_value": "8%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "> 1 year and 0.5% 5% 8% 12%",
+      "source_text": "> 1 year and 0.5% 5% 8% 12%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (Table 2: Add-on Factors)",
+      "asset_class": "> 1 year and 0.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": null,
+      "gap_notes": null
+    },
+    {
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "> 5 years 1.5%:, minimum 1.5%, target 10%, maximum 15%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "1.5%",
+      "maximum_value": "15%",
+      "target_value": "10%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "> 5 years 1.5% 1.5% 10% 15%",
+      "source_text": "> 5 years 1.5% 1.5% 10% 15%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (Table 2: Add-on Factors)",
+      "asset_class": "> 5 years 1.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": null,
+      "gap_notes": null
+    },
+    {
+      "rule_name": "Base Fee 2.0% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Base Fee 2.0%:, minimum 2.0%, target 2.0%, maximum 2.0%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "2.0%",
+      "maximum_value": "2.0%",
+      "target_value": "2.0%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 17,
+      "source_paragraph": "Base Fee 2.0% 2.0% 2.0% 2.0%",
+      "source_text": "Base Fee 2.0% 2.0% 2.0% 2.0%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (table on page 17)",
+      "asset_class": "Base Fee 2.0%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": null,
+      "gap_notes": null
+    },
+    {
+      "rule_name": "< 5 years 0.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "< 5 years 0.5%:, minimum 5%, target 8%, maximum 12%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "5%",
+      "maximum_value": "12%",
+      "target_value": "8%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "< 5 years 0.5% 5% 8% 12%",
+      "source_text": "< 5 years 0.5% 5% 8% 12%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (table on page 45)",
+      "asset_class": "< 5 years 0.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": null,
+      "gap_notes": null
+    },
+    {
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "> 5 years 1.5%:, minimum 7.5%, target 10%, maximum 15%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value_sgd"
+      ],
+      "calculation_method": "sum(mapped_positions.market_value_sgd) / total_nav * 100",
+      "minimum_value": "7.5%",
+      "maximum_value": "15%",
+      "target_value": "10%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": "rebalance to SAA ranges",
+      "monitoring_frequency": "monthly",
+      "source_page": 45,
+      "source_paragraph": "> 5 years 1.5% 7.5% 10% 15%",
+      "source_text": "> 5 years 1.5% 7.5% 10% 15%",
+      "extraction_reason": "Table-first scan: row contains min/target/max allocation columns (table on page 45)",
+      "asset_class": "> 5 years 1.5%",
+      "rating": null,
+      "frequency": "monthly",
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "table_rule_extractor",
+      "pattern_id": "table.allocation_band",
+      "match_method": "table_scan",
+      "missing_fields": null,
+      "gap_notes": null
+    },
+    {
+      "rule_name": "Maximum maturity limit",
+      "rule_category": "Market Risk",
+      "description": "not exceed 6 months",
+      "metric_type": "maturity",
+      "required_fields": null,
+      "calculation_method": null,
+      "minimum_value": null,
+      "maximum_value": "6 months",
+      "target_value": null,
+      "subject": null,
+      "units": "months",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 62,
+      "source_paragraph": "not exceed 6 months",
+      "source_text": null,
+      "extraction_reason": null,
+      "asset_class": null,
+      "rating": null,
+      "frequency": null,
+      "remediation_days": null,
+      "industry": null,
+      "evaluability": "partially_evaluable",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": "duration_limit",
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "universal_parser",
+      "pattern_id": "universal.maturity_limit",
+      "match_method": "regex",
+      "missing_fields": null,
+      "gap_notes": null
+    }
+  ],
+  "document_analysis": {
+    "document_type": "investment_policy",
+    "confidence": 0.75,
+    "evidence": [
+      "investment guideline: \u00abements The core investment guidelines and borrowing limits which the scheme should adhere to are set out in the Appendices. Where the scheme contains a nov\u00bb",
+      "concentration limit: \u00aba scheme\u2019s NAV. Concentration limit 2.14 A scheme should not invest in more than: a) 10% of the total outstanding shares , or securities equivalent t\u00bb",
+      "investment guideline: \u00abements The core investment guidelines and borrowing limits which the scheme should adhere to are set out in the Appendices. Where the scheme contains a nov\u00bb"
+    ],
+    "has_enforceable_constraints": true,
+    "enforceable_evidence": [
+      "enforceable marker: \u00abme, expressed as a percentage of its net assets. It should be calculated in accordance with the guidelines for the disclosure of expense ratios i\u00bb"
+    ],
+    "is_policy_document": true,
+    "page_count": 100,
+    "char_count": 249633
+  },
+  "validation_summary": {
+    "allocation_rules": 6,
+    "credit_rules": 0,
+    "restricted_industry_rules": 0,
+    "governance_rules": 0,
+    "remediation_rules": 0,
+    "total_rules": 7
+  },
+  "extraction_validation": {
+    "summary": {
+      "allocation_rules": 6,
+      "credit_rules": 0,
+      "restricted_industry_rules": 0,
+      "governance_rules": 0,
+      "remediation_rules": 0,
+      "total_rules": 7
+    },
+    "suspicious": false,
+    "suspicious_reasons": [],
+    "unjspf_check": null
+  },
+  "meta": {
+    "document_type": "investment_policy",
+    "document_evidence": [
+      "investment guideline: \u00abements The core investment guidelines and borrowing limits which the scheme should adhere to are set out in the Appendices. Where the scheme contains a nov\u00bb",
+      "concentration limit: \u00aba scheme\u2019s NAV. Concentration limit 2.14 A scheme should not invest in more than: a) 10% of the total outstanding shares , or securities equivalent t\u00bb",
+      "investment guideline: \u00abements The core investment guidelines and borrowing limits which the scheme should adhere to are set out in the Appendices. Where the scheme contains a nov\u00bb"
+    ],
+    "has_enforceable_constraints": true,
+    "mode": "deterministic",
+    "engine": "table-first + specialized parsers + universal fallback + pattern_registry",
+    "document": "CIS Code Last revised 28 Nov 2024.pdf",
+    "scope": "portfolio",
+    "total_rules": 7,
+    "holdings_evaluable_count": 7,
+    "parser_candidates": 7,
+    "library_matched": 0,
+    "candidates_pending_validation": 7,
+    "evaluable": 0,
+    "partial": 7,
+    "not_evaluable": 0,
+    "excluded_count": 0,
+    "excluded_sample": [],
+    "rejected_count": 0,
+    "rejected_sample": [],
+    "parser_breakdown": {
+      "table_rule_extractor": 6,
+      "universal_parser": 1
+    },
+    "parsers_available": [
+      "pbgc_ips_parser",
+      "unjspf_ips_parser",
+      "tabular_parser",
+      "pension_ips_parser",
+      "gfoa_parser",
+      "ips_parser",
+      "policy_template_parser",
+      "approved_pattern_parser",
+      "prose_parser",
+      "universal_parser"
+    ],
+    "library_stats": {
+      "rule_types": 33,
+      "library_examples": 101,
+      "approved_rules": 174,
+      "graph_nodes": 194,
+      "graph_edges": 201
+    },
+    "warnings": [],
+    "validation_summary": {
+      "allocation_rules": 6,
+      "credit_rules": 0,
+      "restricted_industry_rules": 0,
+      "governance_rules": 0,
+      "remediation_rules": 0,
+      "total_rules": 7
+    },
+    "extraction_suspicious": false,
+    "unjspf_extraction_status": null,
+    "evaluability_diagnostic": {
+      "holdings_evaluable_count": 7,
+      "schema_evaluable": 0,
+      "schema_partial": 7,
+      "root_causes": [
+        "Rules lack required_fields/calculation_method for strict schema evaluability",
+        "Holdings evaluation uses rule_type + limits + asset-class ontology instead",
+        "Verify asset_class_ontology mappings if validation still skips allocation rules"
+      ]
+    }
+  },
+  "holdings": {
+    "positions": [
+      {
+        "row": 2,
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030",
+        "asset_class": "Singapore Government Securities",
+        "market_value_sgd": 20000000.0,
+        "issuer_name": "Singapore Government",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 5.0,
+        "weight_pct": 20.0
+      },
+      {
+        "row": 3,
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034",
+        "asset_class": "Singapore Government Securities",
+        "market_value_sgd": 15000000.0,
+        "issuer_name": "Singapore Government",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 5.0,
+        "weight_pct": 15.0
+      },
+      {
+        "row": 4,
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W",
+        "asset_class": "MAS Bills",
+        "market_value_sgd": 8000000.0,
+        "issuer_name": "Monetary Authority of Singapore",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 0.3,
+        "weight_pct": 8.0
+      },
+      {
+        "row": 5,
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 8000000.0,
+        "issuer_name": "Changi Logistics Pte Ltd",
+        "issuer_type": "corporate",
+        "credit_rating": "BBB+",
+        "modified_duration": 4.5,
+        "weight_pct": 8.0
+      },
+      {
+        "row": 6,
+        "instrument_id": "COR-02",
+        "instrument_name": "Lion City Bank 3.5% 2031",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Lion City Bank",
+        "issuer_type": "corporate",
+        "credit_rating": "A-",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 7,
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 7000000.0,
+        "issuer_name": "Redhill Power Pte Ltd",
+        "issuer_type": "GRE",
+        "parent_issuer": "Redhill Holdings",
+        "credit_rating": "A",
+        "modified_duration": 4.5,
+        "weight_pct": 7.0
+      },
+      {
+        "row": 8,
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Redhill Transport Pte Ltd",
+        "issuer_type": "GRE",
+        "parent_issuer": "Redhill Holdings",
+        "credit_rating": "A",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 9,
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Marina Bay Resorts Ltd",
+        "issuer_type": "corporate",
+        "credit_rating": "BB",
+        "downgraded_from": "BBB-",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 10,
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027",
+        "asset_class": "High Yield Bonds",
+        "market_value_sgd": 5000000.0,
+        "issuer_name": "Garuda Energy Tbk",
+        "issuer_type": "corporate",
+        "credit_rating": "BB",
+        "modified_duration": 3.0,
+        "weight_pct": 5.0
+      },
+      {
+        "row": 11,
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026",
+        "asset_class": "High Yield Bonds",
+        "market_value_sgd": 4000000.0,
+        "issuer_name": "Siam Petro PCL",
+        "issuer_type": "corporate",
+        "credit_rating": "BB-",
+        "modified_duration": 3.0,
+        "weight_pct": 4.0
+      },
+      {
+        "row": 12,
+        "instrument_id": "FX-01",
+        "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+        "asset_class": "Foreign Currency Bonds",
+        "market_value_sgd": 5000000.0,
+        "issuer_name": "Pacific Telecom Corp",
+        "issuer_type": "corporate",
+        "credit_rating": "BBB",
+        "modified_duration": 4.0,
+        "weight_pct": 5.0
+      },
+      {
+        "row": 13,
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1",
+        "asset_class": "Structured Credit",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Harbour ABS Trust",
+        "issuer_type": "spv",
+        "credit_rating": "AAA",
+        "modified_duration": 2.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 14,
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash",
+        "asset_class": "Cash & Cash Equivalents",
+        "market_value_sgd": 4000000.0,
+        "issuer_name": "House Cash",
+        "issuer_type": "cash",
+        "modified_duration": 0.0,
+        "weight_pct": 4.0
+      }
+    ],
+    "summary": {
+      "total_nav_sgd": 100000000.0,
+      "position_count": 13,
+      "by_asset_class": [
+        {
+          "name": "Singapore Government Securities",
+          "market_value_sgd": 35000000.0,
+          "weight_pct": 35.0
+        },
+        {
+          "name": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 33000000.0,
+          "weight_pct": 33.0
+        },
+        {
+          "name": "High Yield Bonds",
+          "market_value_sgd": 9000000.0,
+          "weight_pct": 9.0
+        },
+        {
+          "name": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Structured Credit",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Foreign Currency Bonds",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Cash & Cash Equivalents",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        }
+      ],
+      "by_issuer": [
+        {
+          "name": "Singapore Government",
+          "market_value_sgd": 35000000.0,
+          "weight_pct": 35.0
+        },
+        {
+          "name": "Monetary Authority of Singapore",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Changi Logistics Pte Ltd",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Redhill Power Pte Ltd",
+          "market_value_sgd": 7000000.0,
+          "weight_pct": 7.0
+        },
+        {
+          "name": "Lion City Bank",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Redhill Transport Pte Ltd",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Marina Bay Resorts Ltd",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Harbour ABS Trust",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Garuda Energy Tbk",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Pacific Telecom Corp",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Siam Petro PCL",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        },
+        {
+          "name": "House Cash",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        }
+      ]
+    },
+    "meta": {
+      "document": "sample_holdings.csv",
+      "source": "csv",
+      "position_count": 13,
+      "total_nav_sgd": 100000000.0
+    }
+  },
+  "validation": {
+    "summary": {
+      "rule_source": "extracted",
+      "rule_source_mode": "extracted",
+      "library_document": null,
+      "source_document": "CIS Code Last revised 28 Nov 2024.pdf",
+      "rules_in_scope": 7,
+      "evaluated": 0,
+      "passed": 0,
+      "breached": 0,
+      "warnings": 0,
+      "skipped": 7,
+      "all_pass": false
+    },
+    "results": [],
+    "skipped": [
+      {
+        "rule_id": null,
+        "rule_name": "1 year or less 0% strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "missing asset-class ontology mapping for rule label",
+        "mapping": {
+          "rule_asset_class": "1 year or less 0%",
+          "rule_canonical": [],
+          "matched_holdings_classes": [],
+          "matched_holdings_canonical": [],
+          "unmapped_portfolio_classes": [
+            "Singapore Government Securities",
+            "Investment Grade Corporate Bonds",
+            "High Yield Bonds",
+            "MAS Bills",
+            "Structured Credit",
+            "Foreign Currency Bonds",
+            "Cash & Cash Equivalents"
+          ],
+          "portfolio_exposure_pct": 0.0
+        }
+      },
+      {
+        "rule_id": null,
+        "rule_name": "> 1 year and 0.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "missing asset-class ontology mapping for rule label",
+        "mapping": {
+          "rule_asset_class": "> 1 year and 0.5%",
+          "rule_canonical": [],
+          "matched_holdings_classes": [],
+          "matched_holdings_canonical": [],
+          "unmapped_portfolio_classes": [
+            "Singapore Government Securities",
+            "Investment Grade Corporate Bonds",
+            "High Yield Bonds",
+            "MAS Bills",
+            "Structured Credit",
+            "Foreign Currency Bonds",
+            "Cash & Cash Equivalents"
+          ],
+          "portfolio_exposure_pct": 0.0
+        }
+      },
+      {
+        "rule_id": null,
+        "rule_name": "> 5 years 1.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "missing asset-class ontology mapping for rule label",
+        "mapping": {
+          "rule_asset_class": "> 5 years 1.5%",
+          "rule_canonical": [],
+          "matched_holdings_classes": [],
+          "matched_holdings_canonical": [],
+          "unmapped_portfolio_classes": [
+            "Singapore Government Securities",
+            "Investment Grade Corporate Bonds",
+            "High Yield Bonds",
+            "MAS Bills",
+            "Structured Credit",
+            "Foreign Currency Bonds",
+            "Cash & Cash Equivalents"
+          ],
+          "portfolio_exposure_pct": 0.0
+        }
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Base Fee 2.0% strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "missing asset-class ontology mapping for rule label",
+        "mapping": {
+          "rule_asset_class": "Base Fee 2.0%",
+          "rule_canonical": [],
+          "matched_holdings_classes": [],
+          "matched_holdings_canonical": [],
+          "unmapped_portfolio_classes": [
+            "Singapore Government Securities",
+            "Investment Grade Corporate Bonds",
+            "High Yield Bonds",
+            "MAS Bills",
+            "Structured Credit",
+            "Foreign Currency Bonds",
+            "Cash & Cash Equivalents"
+          ],
+          "portfolio_exposure_pct": 0.0
+        }
+      },
+      {
+        "rule_id": null,
+        "rule_name": "< 5 years 0.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "missing asset-class ontology mapping for rule label",
+        "mapping": {
+          "rule_asset_class": "< 5 years 0.5%",
+          "rule_canonical": [],
+          "matched_holdings_classes": [],
+          "matched_holdings_canonical": [],
+          "unmapped_portfolio_classes": [
+            "Singapore Government Securities",
+            "Investment Grade Corporate Bonds",
+            "High Yield Bonds",
+            "MAS Bills",
+            "Structured Credit",
+            "Foreign Currency Bonds",
+            "Cash & Cash Equivalents"
+          ],
+          "portfolio_exposure_pct": 0.0
+        }
+      },
+      {
+        "rule_id": null,
+        "rule_name": "> 5 years 1.5% strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "missing asset-class ontology mapping for rule label",
+        "mapping": {
+          "rule_asset_class": "> 5 years 1.5%",
+          "rule_canonical": [],
+          "matched_holdings_classes": [],
+          "matched_holdings_canonical": [],
+          "unmapped_portfolio_classes": [
+            "Singapore Government Securities",
+            "Investment Grade Corporate Bonds",
+            "High Yield Bonds",
+            "MAS Bills",
+            "Structured Credit",
+            "Foreign Currency Bonds",
+            "Cash & Cash Equivalents"
+          ],
+          "portfolio_exposure_pct": 0.0
+        }
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum maturity limit",
+        "rule_type": "duration_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data",
+        "mapping": {
+          "rule_asset_class": "maximum maturity limit",
+          "rule_canonical": [],
+          "matched_holdings_classes": [],
+          "matched_holdings_canonical": [],
+          "unmapped_portfolio_classes": [
+            "Singapore Government Securities",
+            "Investment Grade Corporate Bonds",
+            "High Yield Bonds",
+            "MAS Bills",
+            "Structured Credit",
+            "Foreign Currency Bonds",
+            "Cash & Cash Equivalents"
+          ],
+          "portfolio_exposure_pct": 0.0
+        }
+      }
+    ]
+  }
+}

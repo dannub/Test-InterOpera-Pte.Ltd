@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "YqzgbhEAAMXLBL-Z_GFOA_sample_investment_policy.pdf",
+    "rules_in_scope": 5,
+    "evaluated": 0,
+    "passed": 0,
+    "breached": 0,
+    "skipped": 5,
+    "all_pass": false
+  },
+  "results": [],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "Commercial paper highest tier rating",
+      "rule_type": "credit_rating_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Minimum government obligation rating",
+      "rule_type": "credit_rating_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Maximum security maturity at purchase",
+      "rule_type": "maturity_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Maximum security maturity",
+      "rule_type": "maturity_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Maximum maturity limit",
+      "rule_type": "maturity_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    }
+  ]
+}

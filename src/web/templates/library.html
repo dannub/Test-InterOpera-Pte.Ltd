@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rule Library — Import Patterns</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <div>
+        <div class="logo">Rule <span>Library</span></div>
+        <div class="subtitle">Import PDF &amp; JSON → save as patterns (no model training)</div>
+      </div>
+      <nav class="nav">
+        <a href="/">Extract</a>
+        <a href="/library" class="active">Library</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="stats-bar card" id="stats-bar">
+      <span id="stat-types">— rule types</span>
+      <span id="stat-examples">— examples</span>
+      <span id="stat-approved">— approved</span>
+      <span id="stat-graph">— graph nodes</span>
+    </div>
+
+    <div class="tabs">
+      <button type="button" class="tab active" data-tab="browse">Browse Library</button>
+      <button type="button" class="tab" data-tab="pdf">Import PDF</button>
+      <button type="button" class="tab" data-tab="json">Import JSON</button>
+    </div>
+
+    <!-- Browse tab -->
+    <div class="tab-panel" id="panel-browse">
+      <div class="card">
+        <h2>Approved rules</h2>
+        <p class="muted">Human-validated rules in <code>data/knowledge/approved_rules.json</code></p>
+        <div class="form-group" style="max-width:24rem;margin-top:0.75rem">
+          <label for="browse-document">Filter by document</label>
+          <select id="browse-document" class="text-input">
+            <option value="">All documents</option>
+          </select>
+        </div>
+        <div class="rule-table-wrap" style="margin-top:1rem">
+          <table class="rule-table" id="browse-rules-table">
+            <thead>
+              <tr>
+                <th>Rule name</th>
+                <th>Type</th>
+                <th>Page</th>
+                <th>Source document</th>
+                <th>Evaluable?</th>
+              </tr>
+            </thead>
+            <tbody id="browse-rules-body">
+              <tr><td colspan="5" class="muted">Loading…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- PDF tab -->
+    <div class="tab-panel hidden" id="panel-pdf">
+      <div class="grid-2">
+        <div class="card">
+          <h2>1. Upload PDF</h2>
+          <p class="muted">Extract candidate rules, then select which to save as patterns.</p>
+
+          <form id="pdf-form">
+            <div class="form-group">
+              <label for="pdf-scope">Scope</label>
+              <select id="pdf-scope" name="scope">
+                <option value="portfolio" selected>Portfolio rules</option>
+                <option value="all">All rules</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <div class="drop-zone" id="drop-pdf">
+                <p>PDF / MD / TXT</p>
+                <p class="filename" id="pdf-name"></p>
+                <input type="file" id="pdf-file" accept=".pdf,.md,.txt" hidden>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" id="pdf-btn">Extract Rules</button>
+            <div class="loading hidden" id="pdf-loading">
+              <div class="spinner"></div><span>Extracting…</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2>2. Review &amp; Save Patterns</h2>
+          <p class="muted">Checked rules go to <code>approved_rules.json</code> + knowledge graph.</p>
+          <div id="pdf-alert" class="alert alert-error hidden"></div>
+          <div id="pdf-success" class="alert alert-success hidden"></div>
+          <div class="actions" id="pdf-actions" style="display:none">
+            <button type="button" class="btn btn-secondary" id="select-all">Select all</button>
+            <button type="button" class="btn btn-primary" id="save-patterns">Save selected as patterns</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card hidden" id="pdf-rules-card">
+        <h2>Candidate Rules <span id="pdf-rule-count" class="badge"></span></h2>
+        <div class="rule-table-wrap">
+          <table class="rule-table" id="pdf-rules-table">
+            <thead>
+              <tr>
+                <th><input type="checkbox" id="check-all" checked></th>
+                <th>Rule</th>
+                <th>Type</th>
+                <th>Limit</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="pdf-rules-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- JSON tab -->
+    <div class="tab-panel hidden" id="panel-json">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Import rules.json</h2>
+          <p class="muted">Add rule phrases to the library as matching patterns.</p>
+
+          <form id="json-form">
+            <div class="form-group">
+              <div class="drop-zone" id="drop-json">
+                <p>rules.json</p>
+                <p class="filename" id="json-name"></p>
+                <input type="file" id="json-file" accept=".json" hidden>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="json-source">Source document name (optional)</label>
+              <input type="text" id="json-source" class="text-input" placeholder="guideline.pdf">
+            </div>
+            <div class="form-group checkbox-row">
+              <label>
+                <input type="checkbox" id="json-approve">
+                Also approve into historical repository
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary" id="json-btn">Import as Patterns</button>
+            <div class="loading hidden" id="json-loading">
+              <div class="spinner"></div><span>Importing…</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2>Expected JSON format</h2>
+          <pre class="pipeline">{
+  "rules": [
+    {
+      "rule_name": "...",
+      "source_paragraph": "Not more than 10%...",
+      "rule_type": "issuer_concentration",
+      "maximum_value": "10%"
+    }
+  ]
+}</pre>
+          <p class="muted" style="margin-top:0.75rem">
+            <code>rule_type</code> is auto-matched if missing.
+            Examples are deduplicated automatically.
+          </p>
+          <div id="json-alert" class="alert alert-error hidden"></div>
+          <div id="json-success" class="alert alert-success hidden"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/static/library.js?v=2"></script>
+</body>
+</html>

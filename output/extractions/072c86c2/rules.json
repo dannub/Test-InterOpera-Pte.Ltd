@@ -1,0 +1,1899 @@
+{
+  "rules": [
+    {
+      "rule_name": "Public Equity strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Public Equity: min 40%, target 50%, max 60%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "40%",
+      "maximum_value": "60%",
+      "target_value": "50%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "Public Equity 40% 50% 60%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.band_allocation",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Fixed Income strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Fixed Income: min 15%, target 30%, max 40%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "15%",
+      "maximum_value": "40%",
+      "target_value": "30%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "Fixed Income 15% 30% 40%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.band_allocation",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Real Assets strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Real Assets: min 5%, target 10%, max 15%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "5%",
+      "maximum_value": "15%",
+      "target_value": "10%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "Real Assets 5% 10% 15%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.band_allocation",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Alternative Investments strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Alternative Investments: min 5%, target 10%, max 15%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "5%",
+      "maximum_value": "15%",
+      "target_value": "10%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "Alternative Investments 5% 10% 15%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.band_allocation",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Cash strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Cash: min 0%, target 0%, max 5%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "5%",
+      "target_value": "0%",
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "Cash 0% 0% 5%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.band_allocation",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Portfolio rebalancing frequency",
+      "rule_category": "Operational Rule",
+      "description": "allocation levels for rebalancing at least quarterly",
+      "metric_type": "rebalancing_frequency",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "target_value"
+      ],
+      "calculation_method": "review allocation vs band at monitoring_frequency",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": "quarterly",
+      "source_page": 5,
+      "source_paragraph": "allocation levels for rebalancing at least quarterly",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "rebalancing_rule",
+      "library_match": "rebalancing_rule",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.rebalancing",
+      "match_method": "regex",
+      "missing_fields": [
+        "minimum_value_or_maximum_value"
+      ],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data"
+      ]
+    },
+    {
+      "rule_name": "Authorized investment asset classes",
+      "rule_category": "Operational Rule",
+      "description": "Authorized Investments: Public Equity, Fixed Income, Real Assets, Alternative Investments, Cash",
+      "metric_type": "investment_eligibility",
+      "required_fields": [
+        "asset_class",
+        "security_type"
+      ],
+      "calculation_method": "holding.asset_class in approved_list",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "Authorized Investments: Public Equity, Fixed Income, Real Assets, Alternative Investments, Cash",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "approved_investments",
+      "library_match": "approved_investments",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.approved_investments",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data",
+        "Requires approved security list / security master mapping"
+      ]
+    },
+    {
+      "rule_name": "Minimum credit rating",
+      "rule_category": "Credit Risk",
+      "description": "All securities must be rated at least B- or equivalent",
+      "metric_type": "minimum_rating",
+      "required_fields": [
+        "credit_rating",
+        "security_id"
+      ],
+      "calculation_method": "credit_rating >= floor at purchase",
+      "minimum_value": "B-",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "All securities must be rated at least B- or equivalent",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "credit_rating_limit",
+      "library_match": "credit_rating_limit",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.rating_floor_b",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Board approval for derivatives",
+      "rule_category": "Operational Rule",
+      "description": "exchange-traded futures, options, or other \nderivatives are permitted only with approval from the board",
+      "metric_type": "approval_requirement",
+      "required_fields": [
+        "instrument_type",
+        "approval_authority"
+      ],
+      "calculation_method": "requires_board_approval(instrument_type)",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": "derivatives",
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "exchange-traded futures, options, or other \nderivatives are permitted only with approval from the board",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "approval_requirement",
+      "library_match": "approval_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.board_approval_derivatives",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data",
+        "Requires approval workflow or board authorization records"
+      ]
+    },
+    {
+      "rule_name": "Minimum competitive bid requirement",
+      "rule_category": "Operational Rule",
+      "description": "Competitive bids shall be obtained from at least three brokers or financial institutions on all",
+      "metric_type": "broker_bids",
+      "required_fields": [
+        "trade_id",
+        "broker_count"
+      ],
+      "calculation_method": "count(bids) >= minimum at execution",
+      "minimum_value": "3",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": "brokers",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "Competitive bids shall be obtained from at least three brokers or financial institutions on all",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "minimum_bid_requirement",
+      "library_match": "minimum_bid_requirement",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.minimum_bid",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+      ]
+    },
+    {
+      "rule_name": "Manager minimum track record",
+      "rule_category": "Operational Rule",
+      "description": "performance record of five years or more for the \nspecific investment product that the system is seeking",
+      "metric_type": "manager_track_record",
+      "required_fields": [
+        "manager_id",
+        "track_record_years"
+      ],
+      "calculation_method": "manager.track_record_years >= minimum",
+      "minimum_value": "5 years",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 9,
+      "source_paragraph": "performance record of five years or more for the \nspecific investment product that the system is seeking",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "manager_eligibility",
+      "library_match": "manager_eligibility",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.manager_track_record",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data"
+      ]
+    },
+    {
+      "rule_name": "SEC investment adviser registration",
+      "rule_category": "Operational Rule",
+      "description": "must have registered with the U.S. Securities and Exchange Commission \n(SEC) as investment advisors or be exempt from registration",
+      "metric_type": "regulatory_registration",
+      "required_fields": [
+        "manager_id",
+        "registration_status"
+      ],
+      "calculation_method": "manager registered with regulator",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": "SEC investment adviser",
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 9,
+      "source_paragraph": "must have registered with the U.S. Securities and Exchange Commission \n(SEC) as investment advisors or be exempt from registration",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "regulatory_eligibility",
+      "library_match": "regulatory_eligibility",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.sec_registration",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data"
+      ]
+    },
+    {
+      "rule_name": "Liquidity limit (> annual redemption period)",
+      "rule_category": "Liquidity Risk",
+      "description": "No more than 60 percent of the portfolio can be invested in vehicles that provide liquidity on a \ngreater than annual basis",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(cash_and_short_term market_value) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "No more than 60 percent of the portfolio can be invested in vehicles that provide liquidity on a \ngreater than annual basis%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 4,
+      "source_paragraph": "No more than 60 percent of the portfolio can be invested in vehicles that provide liquidity on a \ngreater than annual basis",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "liquidity_limit",
+      "library_match": "liquidity_limit",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.liquidity_annual",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Liquidity limit (> three-year lock-up)",
+      "rule_category": "Liquidity Risk",
+      "description": "No more than 20 percent of the portfolio can be invested in vehicles that provide liquidity on a \ngreater than three-year lock-up period",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(cash_and_short_term market_value) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "No more than 20 percent of the portfolio can be invested in vehicles that provide liquidity on a \ngreater than three-year lock-up period%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 4,
+      "source_paragraph": "No more than 20 percent of the portfolio can be invested in vehicles that provide liquidity on a \ngreater than three-year lock-up period",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "liquidity_limit",
+      "library_match": "liquidity_limit",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.liquidity_lockup",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Maximum issuer concentration (fund assets)",
+      "rule_category": "Concentration Limit",
+      "description": "No more than 5 percent of the system\u2019s total assets may be invested in the common stock, capital \nstock or convertible stock of any single issuing company",
+      "metric_type": "issuer_concentration",
+      "required_fields": [
+        "issuer",
+        "parent_issuer",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by issuer_or_group) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "No more than 5 percent of the system\u2019s total assets may be invested in the common stock, capital \nstock or convertible stock of any single issuing company%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of fund assets per issuer",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "No more than 5 percent of the system\u2019s total assets may be invested in the common stock, capital \nstock or convertible stock of any single issuing company",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "issuer_concentration",
+      "library_match": "issuer_concentration",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.issuer_fund_assets",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Maximum ownership of outstanding capital stock",
+      "rule_category": "Concentration Limit",
+      "description": "aggregate investment \nin any single company shall not exceed 5 percent of the outstanding capital stock of that company",
+      "metric_type": "ownership_percentage",
+      "required_fields": [
+        "issuer",
+        "shares_held",
+        "outstanding_shares"
+      ],
+      "calculation_method": "shares_held / outstanding_shares * 100",
+      "minimum_value": null,
+      "maximum_value": "aggregate investment \nin any single company shall not exceed 5 percent of the outstanding capital stock of that company%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of outstanding capital stock",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "aggregate investment \nin any single company shall not exceed 5 percent of the outstanding capital stock of that company",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "ownership_limit",
+      "library_match": "ownership_limit",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.ownership_limit",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Maximum corporate issuer exposure",
+      "rule_category": "Concentration Limit",
+      "description": "No more than 5 percent of the fund\u2019 total assets may be invested in the securities of any single \ncorporate issuer",
+      "metric_type": "issuer_concentration",
+      "required_fields": [
+        "issuer",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by corporate_issuer) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "No more than 5 percent of the fund\u2019 total assets may be invested in the securities of any single \ncorporate issuer%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of fund assets per corporate issuer",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "No more than 5 percent of the fund\u2019 total assets may be invested in the securities of any single \ncorporate issuer",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "corporate_issuer_limit",
+      "library_match": "corporate_issuer_limit",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.corporate_issuer_limit",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Watch list: below benchmark for three quarters",
+      "rule_category": "Operational Rule",
+      "description": "If the manager\u2019s rolling, five-year return (net of fees) falls below the rolling, five-year \nbenchmark return for three consecutive quarters",
+      "metric_type": "manager_performance",
+      "required_fields": [
+        "manager_id",
+        "rolling_return",
+        "benchmark_return",
+        "peer_rank"
+      ],
+      "calculation_method": "evaluate watch list triggers over consecutive quarters",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": "quarterly",
+      "source_page": 10,
+      "source_paragraph": "If the manager\u2019s rolling, five-year return (net of fees) falls below the rolling, five-year \nbenchmark return for three consecutive quarters",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "performance_watchlist_rule",
+      "library_match": "performance_watchlist_rule",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.watchlist_benchmark",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data"
+      ]
+    },
+    {
+      "rule_name": "Watch list: bottom third peer group for three quarters",
+      "rule_category": "Operational Rule",
+      "description": "If the manager\u2019s rolling, five-year return (net of fees) for three consecutive quarters ranks \nin the bottom third of the investment consultant\u2019s peer group universe",
+      "metric_type": "manager_performance",
+      "required_fields": [
+        "manager_id",
+        "rolling_return",
+        "benchmark_return",
+        "peer_rank"
+      ],
+      "calculation_method": "evaluate watch list triggers over consecutive quarters",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": "quarterly",
+      "source_page": 10,
+      "source_paragraph": "If the manager\u2019s rolling, five-year return (net of fees) for three consecutive quarters ranks \nin the bottom third of the investment consultant\u2019s peer group universe",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "performance_watchlist_rule",
+      "library_match": "performance_watchlist_rule",
+      "library_confidence": 0.95,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.watchlist_peer",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data"
+      ]
+    },
+    {
+      "rule_name": "Rebalancing frequency",
+      "rule_category": "Operational Rule",
+      "description": "rebalancing at least quarterly",
+      "metric_type": "rebalancing_frequency",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "target_value"
+      ],
+      "calculation_method": "review allocation vs band at monitoring_frequency",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 5,
+      "source_paragraph": "rebalancing at least quarterly",
+      "status": "EXTRACTED",
+      "confidence": 0.89,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "rebalancing_rule",
+      "library_match": "rebalancing_rule",
+      "library_confidence": 0.77,
+      "parser_id": "prose_parser",
+      "pattern_id": "generic.rebalancing_quarterly",
+      "match_method": "regex",
+      "missing_fields": [
+        "minimum_value_or_maximum_value"
+      ],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data"
+      ]
+    },
+    {
+      "rule_name": "Maximum exposure limit",
+      "rule_category": "Concentration Limit",
+      "description": "shall not exceed 5 percent of the outstanding capital stock of that company",
+      "metric_type": "ownership_percentage",
+      "required_fields": [
+        "issuer",
+        "shares_held",
+        "outstanding_shares"
+      ],
+      "calculation_method": "shares_held / outstanding_shares * 100",
+      "minimum_value": null,
+      "maximum_value": "5%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "shall not exceed 5 percent of the outstanding capital stock of that company",
+      "status": "EXTRACTED",
+      "confidence": 0.84,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "ownership_limit",
+      "library_match": "ownership_limit",
+      "library_confidence": 0.69,
+      "parser_id": "prose_parser",
+      "pattern_id": "generic.shall_not_exceed_pct",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Minimum credit rating",
+      "rule_category": "Credit Risk",
+      "description": "rated at least B- or equivalent",
+      "metric_type": "minimum_rating",
+      "required_fields": [
+        "credit_rating",
+        "security_id"
+      ],
+      "calculation_method": "credit_rating >= floor at purchase",
+      "minimum_value": "B-",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "rated at least B- or equivalent",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "credit_rating_limit",
+      "library_match": "credit_rating_limit",
+      "library_confidence": 0.59,
+      "parser_id": "prose_parser",
+      "pattern_id": "generic.rating_at_least",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    }
+  ],
+  "gap_analysis": {
+    "summary": {
+      "evaluable": 8,
+      "partial": 11,
+      "not_evaluable": 3
+    },
+    "rules": [
+      {
+        "rule_name": "Public Equity strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Fixed Income strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Real Assets strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Alternative Investments strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Cash strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Portfolio rebalancing frequency",
+        "rule_type": "rebalancing_rule",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [
+          "minimum_value_or_maximum_value"
+        ],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Authorized investment asset classes",
+        "rule_type": "approved_investments",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data",
+          "Requires approved security list / security master mapping"
+        ],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Minimum credit rating",
+        "rule_type": "credit_rating_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Board approval for derivatives",
+        "rule_type": "approval_requirement",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data",
+          "Requires approval workflow or board authorization records"
+        ],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Minimum competitive bid requirement",
+        "rule_type": "minimum_bid_requirement",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/governance rule \u2014 not evaluable against portfolio holdings"
+        ],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Manager minimum track record",
+        "rule_type": "manager_eligibility",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data"
+        ],
+        "source_page": 9
+      },
+      {
+        "rule_name": "SEC investment adviser registration",
+        "rule_type": "regulatory_eligibility",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data"
+        ],
+        "source_page": 9
+      },
+      {
+        "rule_name": "Liquidity limit (> annual redemption period)",
+        "rule_type": "liquidity_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 4
+      },
+      {
+        "rule_name": "Liquidity limit (> three-year lock-up)",
+        "rule_type": "liquidity_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 4
+      },
+      {
+        "rule_name": "Maximum issuer concentration (fund assets)",
+        "rule_type": "issuer_concentration",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Maximum ownership of outstanding capital stock",
+        "rule_type": "ownership_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Maximum corporate issuer exposure",
+        "rule_type": "corporate_issuer_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Watch list: below benchmark for three quarters",
+        "rule_type": "performance_watchlist_rule",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data"
+        ],
+        "source_page": 10
+      },
+      {
+        "rule_name": "Watch list: bottom third peer group for three quarters",
+        "rule_type": "performance_watchlist_rule",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data"
+        ],
+        "source_page": 10
+      },
+      {
+        "rule_name": "Rebalancing frequency",
+        "rule_type": "rebalancing_rule",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [
+          "minimum_value_or_maximum_value"
+        ],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data"
+        ],
+        "source_page": 5
+      },
+      {
+        "rule_name": "Maximum exposure limit",
+        "rule_type": "ownership_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Minimum credit rating",
+        "rule_type": "credit_rating_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      }
+    ]
+  },
+  "meta": {
+    "mode": "deterministic",
+    "engine": "specialized parsers + universal fallback + pattern_registry + rule_library",
+    "document": "Redline-Draft-PRB-IPS-Template-Example.pdf",
+    "scope": "portfolio",
+    "total_rules": 22,
+    "parser_candidates": 22,
+    "library_matched": 22,
+    "candidates_pending_validation": 22,
+    "evaluable": 8,
+    "partial": 11,
+    "not_evaluable": 3,
+    "excluded_count": 0,
+    "excluded_sample": [],
+    "rejected_count": 0,
+    "rejected_sample": [],
+    "parser_breakdown": {
+      "policy_template_parser": 19,
+      "prose_parser": 3
+    },
+    "parsers_available": [
+      "tabular_parser",
+      "pension_ips_parser",
+      "gfoa_parser",
+      "ips_parser",
+      "policy_template_parser",
+      "approved_pattern_parser",
+      "prose_parser",
+      "universal_parser"
+    ],
+    "library_stats": {
+      "rule_types": 33,
+      "library_examples": 78,
+      "approved_rules": 151,
+      "graph_nodes": 161,
+      "graph_edges": 163
+    },
+    "warnings": []
+  },
+  "holdings": {
+    "positions": [
+      {
+        "row": 2,
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030",
+        "asset_class": "Singapore Government Securities",
+        "market_value_sgd": 20000000.0,
+        "issuer_name": "Singapore Government",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 5.0,
+        "weight_pct": 20.0
+      },
+      {
+        "row": 3,
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034",
+        "asset_class": "Singapore Government Securities",
+        "market_value_sgd": 15000000.0,
+        "issuer_name": "Singapore Government",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 5.0,
+        "weight_pct": 15.0
+      },
+      {
+        "row": 4,
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W",
+        "asset_class": "MAS Bills",
+        "market_value_sgd": 8000000.0,
+        "issuer_name": "Monetary Authority of Singapore",
+        "issuer_type": "government",
+        "credit_rating": "AAA",
+        "modified_duration": 0.3,
+        "weight_pct": 8.0
+      },
+      {
+        "row": 5,
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 8000000.0,
+        "issuer_name": "Changi Logistics Pte Ltd",
+        "issuer_type": "corporate",
+        "credit_rating": "BBB+",
+        "modified_duration": 4.5,
+        "weight_pct": 8.0
+      },
+      {
+        "row": 6,
+        "instrument_id": "COR-02",
+        "instrument_name": "Lion City Bank 3.5% 2031",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Lion City Bank",
+        "issuer_type": "corporate",
+        "credit_rating": "A-",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 7,
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 7000000.0,
+        "issuer_name": "Redhill Power Pte Ltd",
+        "issuer_type": "GRE",
+        "parent_issuer": "Redhill Holdings",
+        "credit_rating": "A",
+        "modified_duration": 4.5,
+        "weight_pct": 7.0
+      },
+      {
+        "row": 8,
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Redhill Transport Pte Ltd",
+        "issuer_type": "GRE",
+        "parent_issuer": "Redhill Holdings",
+        "credit_rating": "A",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 9,
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028",
+        "asset_class": "Investment Grade Corporate Bonds",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Marina Bay Resorts Ltd",
+        "issuer_type": "corporate",
+        "credit_rating": "BB",
+        "downgraded_from": "BBB-",
+        "modified_duration": 4.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 10,
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027",
+        "asset_class": "High Yield Bonds",
+        "market_value_sgd": 5000000.0,
+        "issuer_name": "Garuda Energy Tbk",
+        "issuer_type": "corporate",
+        "credit_rating": "BB",
+        "modified_duration": 3.0,
+        "weight_pct": 5.0
+      },
+      {
+        "row": 11,
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026",
+        "asset_class": "High Yield Bonds",
+        "market_value_sgd": 4000000.0,
+        "issuer_name": "Siam Petro PCL",
+        "issuer_type": "corporate",
+        "credit_rating": "BB-",
+        "modified_duration": 3.0,
+        "weight_pct": 4.0
+      },
+      {
+        "row": 12,
+        "instrument_id": "FX-01",
+        "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+        "asset_class": "Foreign Currency Bonds",
+        "market_value_sgd": 5000000.0,
+        "issuer_name": "Pacific Telecom Corp",
+        "issuer_type": "corporate",
+        "credit_rating": "BBB",
+        "modified_duration": 4.0,
+        "weight_pct": 5.0
+      },
+      {
+        "row": 13,
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1",
+        "asset_class": "Structured Credit",
+        "market_value_sgd": 6000000.0,
+        "issuer_name": "Harbour ABS Trust",
+        "issuer_type": "spv",
+        "credit_rating": "AAA",
+        "modified_duration": 2.5,
+        "weight_pct": 6.0
+      },
+      {
+        "row": 14,
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash",
+        "asset_class": "Cash & Cash Equivalents",
+        "market_value_sgd": 4000000.0,
+        "issuer_name": "House Cash",
+        "issuer_type": "cash",
+        "modified_duration": 0.0,
+        "weight_pct": 4.0
+      }
+    ],
+    "summary": {
+      "total_nav_sgd": 100000000.0,
+      "position_count": 13,
+      "by_asset_class": [
+        {
+          "name": "Singapore Government Securities",
+          "market_value_sgd": 35000000.0,
+          "weight_pct": 35.0
+        },
+        {
+          "name": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 33000000.0,
+          "weight_pct": 33.0
+        },
+        {
+          "name": "High Yield Bonds",
+          "market_value_sgd": 9000000.0,
+          "weight_pct": 9.0
+        },
+        {
+          "name": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Structured Credit",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Foreign Currency Bonds",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Cash & Cash Equivalents",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        }
+      ],
+      "by_issuer": [
+        {
+          "name": "Singapore Government",
+          "market_value_sgd": 35000000.0,
+          "weight_pct": 35.0
+        },
+        {
+          "name": "Monetary Authority of Singapore",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Changi Logistics Pte Ltd",
+          "market_value_sgd": 8000000.0,
+          "weight_pct": 8.0
+        },
+        {
+          "name": "Redhill Power Pte Ltd",
+          "market_value_sgd": 7000000.0,
+          "weight_pct": 7.0
+        },
+        {
+          "name": "Lion City Bank",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Redhill Transport Pte Ltd",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Marina Bay Resorts Ltd",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Harbour ABS Trust",
+          "market_value_sgd": 6000000.0,
+          "weight_pct": 6.0
+        },
+        {
+          "name": "Garuda Energy Tbk",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Pacific Telecom Corp",
+          "market_value_sgd": 5000000.0,
+          "weight_pct": 5.0
+        },
+        {
+          "name": "Siam Petro PCL",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        },
+        {
+          "name": "House Cash",
+          "market_value_sgd": 4000000.0,
+          "weight_pct": 4.0
+        }
+      ]
+    },
+    "meta": {
+      "document": "sample_holdings.csv",
+      "source": "csv",
+      "position_count": 13,
+      "total_nav_sgd": 100000000.0
+    }
+  },
+  "validation": {
+    "summary": {
+      "rule_source": "extracted+library",
+      "rules_in_library": 39,
+      "evaluated": 4,
+      "passed": 0,
+      "breached": 4,
+      "skipped": 35,
+      "all_pass": false
+    },
+    "results": [
+      {
+        "rule_id": null,
+        "rule_name": "Minimum credit rating",
+        "rule_type": "credit_rating_limit",
+        "source_document": null,
+        "evaluation_status": "EVALUATABLE",
+        "metric": "Minimum credit rating",
+        "computed_value": "9 breach(es)",
+        "limit_display": "min B-",
+        "minimum_value": "B-",
+        "maximum_value": null,
+        "status": "BREACH",
+        "pass": false,
+        "contributing_positions": [
+          {
+            "row": 5,
+            "instrument_id": "COR-01",
+            "instrument_name": "Changi Logistics 3.2% 2029",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 8000000.0,
+            "issuer_name": "Changi Logistics Pte Ltd",
+            "issuer_type": "corporate",
+            "credit_rating": "BBB+",
+            "modified_duration": 4.5,
+            "weight_pct": 8.0
+          },
+          {
+            "row": 6,
+            "instrument_id": "COR-02",
+            "instrument_name": "Lion City Bank 3.5% 2031",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 6000000.0,
+            "issuer_name": "Lion City Bank",
+            "issuer_type": "corporate",
+            "credit_rating": "A-",
+            "modified_duration": 4.5,
+            "weight_pct": 6.0
+          },
+          {
+            "row": 7,
+            "instrument_id": "COR-03",
+            "instrument_name": "Redhill Power 3.1% 2030",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 7000000.0,
+            "issuer_name": "Redhill Power Pte Ltd",
+            "issuer_type": "GRE",
+            "parent_issuer": "Redhill Holdings",
+            "credit_rating": "A",
+            "modified_duration": 4.5,
+            "weight_pct": 7.0
+          },
+          {
+            "row": 8,
+            "instrument_id": "COR-04",
+            "instrument_name": "Redhill Transport 3.0% 2032",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 6000000.0,
+            "issuer_name": "Redhill Transport Pte Ltd",
+            "issuer_type": "GRE",
+            "parent_issuer": "Redhill Holdings",
+            "credit_rating": "A",
+            "modified_duration": 4.5,
+            "weight_pct": 6.0
+          },
+          {
+            "row": 9,
+            "instrument_id": "COR-05",
+            "instrument_name": "Marina Bay Resorts 4.0% 2028",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 6000000.0,
+            "issuer_name": "Marina Bay Resorts Ltd",
+            "issuer_type": "corporate",
+            "credit_rating": "BB",
+            "downgraded_from": "BBB-",
+            "modified_duration": 4.5,
+            "weight_pct": 6.0
+          },
+          {
+            "row": 10,
+            "instrument_id": "HY-01",
+            "instrument_name": "APAC Yield 5.5% 2027",
+            "asset_class": "High Yield Bonds",
+            "market_value_sgd": 5000000.0,
+            "issuer_name": "Garuda Energy Tbk",
+            "issuer_type": "corporate",
+            "credit_rating": "BB",
+            "modified_duration": 3.0,
+            "weight_pct": 5.0
+          },
+          {
+            "row": 11,
+            "instrument_id": "HY-02",
+            "instrument_name": "APAC Yield 6.0% 2026",
+            "asset_class": "High Yield Bonds",
+            "market_value_sgd": 4000000.0,
+            "issuer_name": "Siam Petro PCL",
+            "issuer_type": "corporate",
+            "credit_rating": "BB-",
+            "modified_duration": 3.0,
+            "weight_pct": 4.0
+          },
+          {
+            "row": 12,
+            "instrument_id": "FX-01",
+            "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+            "asset_class": "Foreign Currency Bonds",
+            "market_value_sgd": 5000000.0,
+            "issuer_name": "Pacific Telecom Corp",
+            "issuer_type": "corporate",
+            "credit_rating": "BBB",
+            "modified_duration": 4.0,
+            "weight_pct": 5.0
+          },
+          {
+            "row": 13,
+            "instrument_id": "SC-01",
+            "instrument_name": "AAA ABS Series 2024-1",
+            "asset_class": "Structured Credit",
+            "market_value_sgd": 6000000.0,
+            "issuer_name": "Harbour ABS Trust",
+            "issuer_type": "spv",
+            "credit_rating": "AAA",
+            "modified_duration": 2.5,
+            "weight_pct": 6.0
+          }
+        ],
+        "worst_rating": "BBB+"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum exposure limit",
+        "rule_type": "ownership_limit",
+        "source_document": null,
+        "evaluation_status": "EVALUATABLE",
+        "metric": "Largest issuer",
+        "computed_value": "35.0%",
+        "limit_display": "max 5%",
+        "minimum_value": null,
+        "maximum_value": 5.0,
+        "status": "BREACH",
+        "pass": false,
+        "contributing_positions": [
+          {
+            "row": 2,
+            "instrument_id": "SGS-01",
+            "instrument_name": "SGS 2.5% 2030",
+            "asset_class": "Singapore Government Securities",
+            "market_value_sgd": 20000000.0,
+            "issuer_name": "Singapore Government",
+            "issuer_type": "government",
+            "credit_rating": "AAA",
+            "modified_duration": 5.0,
+            "weight_pct": 20.0
+          },
+          {
+            "row": 3,
+            "instrument_id": "SGS-02",
+            "instrument_name": "SGS 3.0% 2034",
+            "asset_class": "Singapore Government Securities",
+            "market_value_sgd": 15000000.0,
+            "issuer_name": "Singapore Government",
+            "issuer_type": "government",
+            "credit_rating": "AAA",
+            "modified_duration": 5.0,
+            "weight_pct": 15.0
+          }
+        ],
+        "issuer": "Singapore Government"
+      },
+      {
+        "rule_id": "b0fff6c1-f42",
+        "rule_name": "High Yield Bonds strategic allocation band",
+        "rule_type": "allocation_band",
+        "source_document": "invest_policy_stmt_031921.pdf",
+        "evaluation_status": "DESCRIPTIVE_ONLY",
+        "metric": "High Yield Bonds",
+        "computed_value": "9.0%",
+        "limit_display": "0% \u2013 6%",
+        "minimum_value": 0.0,
+        "maximum_value": 6.0,
+        "status": "BREACH",
+        "pass": false,
+        "contributing_positions": [
+          {
+            "row": 10,
+            "instrument_id": "HY-01",
+            "instrument_name": "APAC Yield 5.5% 2027",
+            "asset_class": "High Yield Bonds",
+            "market_value_sgd": 5000000.0,
+            "issuer_name": "Garuda Energy Tbk",
+            "issuer_type": "corporate",
+            "credit_rating": "BB",
+            "modified_duration": 3.0,
+            "weight_pct": 5.0
+          },
+          {
+            "row": 11,
+            "instrument_id": "HY-02",
+            "instrument_name": "APAC Yield 6.0% 2026",
+            "asset_class": "High Yield Bonds",
+            "market_value_sgd": 4000000.0,
+            "issuer_name": "Siam Petro PCL",
+            "issuer_type": "corporate",
+            "credit_rating": "BB-",
+            "modified_duration": 3.0,
+            "weight_pct": 4.0
+          }
+        ]
+      },
+      {
+        "rule_id": "782be90f-c6f",
+        "rule_name": "Minimum investment grade bond rating",
+        "rule_type": "credit_rating_limit",
+        "source_document": "invest_policy_stmt_031921.pdf",
+        "evaluation_status": "PARTIAL",
+        "metric": "Minimum investment grade bond rating",
+        "computed_value": "5 breach(es)",
+        "limit_display": "min BBB",
+        "minimum_value": "BBB",
+        "maximum_value": null,
+        "status": "BREACH",
+        "pass": false,
+        "contributing_positions": [
+          {
+            "row": 5,
+            "instrument_id": "COR-01",
+            "instrument_name": "Changi Logistics 3.2% 2029",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 8000000.0,
+            "issuer_name": "Changi Logistics Pte Ltd",
+            "issuer_type": "corporate",
+            "credit_rating": "BBB+",
+            "modified_duration": 4.5,
+            "weight_pct": 8.0
+          },
+          {
+            "row": 6,
+            "instrument_id": "COR-02",
+            "instrument_name": "Lion City Bank 3.5% 2031",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 6000000.0,
+            "issuer_name": "Lion City Bank",
+            "issuer_type": "corporate",
+            "credit_rating": "A-",
+            "modified_duration": 4.5,
+            "weight_pct": 6.0
+          },
+          {
+            "row": 7,
+            "instrument_id": "COR-03",
+            "instrument_name": "Redhill Power 3.1% 2030",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 7000000.0,
+            "issuer_name": "Redhill Power Pte Ltd",
+            "issuer_type": "GRE",
+            "parent_issuer": "Redhill Holdings",
+            "credit_rating": "A",
+            "modified_duration": 4.5,
+            "weight_pct": 7.0
+          },
+          {
+            "row": 8,
+            "instrument_id": "COR-04",
+            "instrument_name": "Redhill Transport 3.0% 2032",
+            "asset_class": "Investment Grade Corporate Bonds",
+            "market_value_sgd": 6000000.0,
+            "issuer_name": "Redhill Transport Pte Ltd",
+            "issuer_type": "GRE",
+            "parent_issuer": "Redhill Holdings",
+            "credit_rating": "A",
+            "modified_duration": 4.5,
+            "weight_pct": 6.0
+          },
+          {
+            "row": 13,
+            "instrument_id": "SC-01",
+            "instrument_name": "AAA ABS Series 2024-1",
+            "asset_class": "Structured Credit",
+            "market_value_sgd": 6000000.0,
+            "issuer_name": "Harbour ABS Trust",
+            "issuer_type": "spv",
+            "credit_rating": "AAA",
+            "modified_duration": 2.5,
+            "weight_pct": 6.0
+          }
+        ],
+        "worst_rating": "BBB+"
+      }
+    ],
+    "skipped": [
+      {
+        "rule_id": null,
+        "rule_name": "Public Equity strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Fixed Income strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Real Assets strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Alternative Investments strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Cash strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Manager minimum track record",
+        "rule_type": "manager_eligibility",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Liquidity limit (> annual redemption period)",
+        "rule_type": "liquidity_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Liquidity limit (> three-year lock-up)",
+        "rule_type": "liquidity_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum issuer concentration (fund assets)",
+        "rule_type": "issuer_concentration",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum ownership of outstanding capital stock",
+        "rule_type": "ownership_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": null,
+        "rule_name": "Maximum corporate issuer exposure",
+        "rule_type": "corporate_issuer_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "5cb088c4-3f7",
+        "rule_name": "Hedge Funds2 emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "a4828129-089",
+        "rule_name": "Private Equity emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "454da0d6-b6e",
+        "rule_name": "Real Estate emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "1b3d8757-261",
+        "rule_name": "Fixed Income emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "cd656a5f-d24",
+        "rule_name": "Global Equities emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "b6805a33-66d",
+        "rule_name": "Cash strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "799e88c2-1bf",
+        "rule_name": "Diversified Hedge Fund Portfolio strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "f72bba48-bc6",
+        "rule_name": "TIPS strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "1c07b8d1-e5f",
+        "rule_name": "Infrastructure strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "16db2968-201",
+        "rule_name": "Illiquid Credit strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "f3305a63-ee8",
+        "rule_name": "Bank Loans strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "f477acf9-3df",
+        "rule_name": "Opportunistic Real Estate strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "57a28c32-421",
+        "rule_name": "Investment Grade Bonds strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "fc30d22b-b3a",
+        "rule_name": "Risk Reducing & Mitigating strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "7c370c14-aef",
+        "rule_name": "Natural Resources/Commodities strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "c7b77cd4-ce0",
+        "rule_name": "Core & Value-Added Real Estate strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "58de09a9-dad",
+        "rule_name": "Real Assets & Inflation Hedges strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "fe862546-13d",
+        "rule_name": "Emerging Market Debt strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "86168425-ca3",
+        "rule_name": "Credit-Oriented Fixed Income strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "b192b4e2-4d2",
+        "rule_name": "Private Equity strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "796a46b0-748",
+        "rule_name": "Global Equity strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "6374b36e-605",
+        "rule_name": "Growth strategic allocation band",
+        "rule_type": "allocation_band",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      },
+      {
+        "rule_id": "e2adfe3e-2b0",
+        "rule_name": "Strategic asset allocation rebalancing",
+        "rule_type": "rebalancing_rule",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "not evaluable from holdings"
+      },
+      {
+        "rule_id": "25dbbd0f-44e",
+        "rule_name": "Real Estate allocation limit",
+        "rule_type": "allocation_limit",
+        "status": "SKIP",
+        "pass": null,
+        "reason": "no matching holdings data"
+      }
+    ]
+  }
+}

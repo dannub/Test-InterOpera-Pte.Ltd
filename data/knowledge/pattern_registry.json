@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "description": "Data-driven regex patterns — add new rules without changing Python code",
+  "patterns": [
+    {
+      "id": "generic.not_more_than_pct",
+      "regex": "(Not more than\\s+((\\d+(?:\\.\\d+)?))\\s+percent(?!\\s+of\\s+the\\s+portfolio\\s+may\\s+be\\s+invested\\s+beyond\\s+xx)[^.\\n]{0,140})",
+      "rule_name": "Exposure limit",
+      "rule_type_hint": "issuer_concentration",
+      "maximum_value_group": 2,
+      "priority": 50,
+      "enabled": true
+    },
+    {
+      "id": "generic.per_position",
+      "regex": "((?:not exceeding|no more than)\\s+((\\d+(?:\\.\\d+)?))%\\s+per position)",
+      "rule_name": "Maximum per position",
+      "rule_type_hint": "position_concentration",
+      "maximum_value_group": 2,
+      "priority": 50,
+      "enabled": true
+    },
+    {
+      "id": "generic.equity_holding_pct",
+      "regex": "(No one equity holding shall represent more than\\s+((\\d+(?:\\.\\d+)?))%)",
+      "rule_name": "Maximum single equity holding",
+      "rule_type_hint": "issuer_concentration",
+      "maximum_value_group": 2,
+      "priority": 60,
+      "enabled": true
+    },
+    {
+      "id": "generic.min_cash_pct",
+      "regex": "(minimum (?:cash|liquid) (?:allocation|weighting|holding)[^.\\n]{0,60}((\\d+(?:\\.\\d+)?))%)",
+      "rule_name": "Minimum cash / liquidity",
+      "rule_type_hint": "liquidity_limit",
+      "minimum_value_group": 2,
+      "priority": 40,
+      "enabled": true
+    },
+    {
+      "id": "generic.gfoa_competitive_bid",
+      "regex": "(competitive bids from at least\\s+((\\w+))\\s+brokers? or financial\\s+institutions[^.\\n]{0,120})",
+      "rule_name": "Minimum competitive bid requirement",
+      "rule_type_hint": "minimum_bid_requirement",
+      "minimum_value_group": 2,
+      "priority": 55,
+      "enabled": true
+    },
+    {
+      "id": "generic.shall_not_exceed_pct",
+      "regex": "((?:shall not|must not)\\s+exceed\\s+((\\d+(?:\\.\\d+)?))\\s+percent[^.\\n]{0,120})",
+      "rule_name": "Maximum exposure limit",
+      "rule_type_hint": "allocation_limit",
+      "maximum_value_group": 2,
+      "priority": 48,
+      "enabled": true
+    },
+    {
+      "id": "generic.rating_at_least",
+      "regex": "((?:rated|rating)\\s+at least\\s+([A-Z][+-]?)[^.\\n]{0,80})",
+      "rule_name": "Minimum credit rating",
+      "rule_type_hint": "credit_rating_limit",
+      "minimum_value_group": 2,
+      "priority": 52,
+      "enabled": true
+    },
+    {
+      "id": "generic.maturity_years",
+      "regex": "(maturing more than\\s+\\w+\\s*\\((\\d+)\\)\\s+years[^.\\n]{0,80})",
+      "rule_name": "Maximum security maturity",
+      "rule_type_hint": "maturity_limit",
+      "maximum_value_group": 1,
+      "priority": 52,
+      "enabled": true
+    },
+    {
+      "id": "generic.rebalancing_quarterly",
+      "regex": "(rebalanc[^.\\n]{0,80}at least quarterly[^.\\n]{0,60})",
+      "rule_name": "Rebalancing frequency",
+      "rule_type_hint": "rebalancing_rule",
+      "priority": 35,
+      "enabled": true
+    },
+    {
+      "id": "generic.sector_weight",
+      "regex": "((?:maximum|max) (?:sector|industry) weight[^.\\n]{0,60}((\\d+(?:\\.\\d+)?))%)",
+      "rule_name": "Maximum sector weight",
+      "rule_type_hint": "sector_concentration",
+      "maximum_value_group": 2,
+      "priority": 45,
+      "enabled": true
+    }
+  ]
+}

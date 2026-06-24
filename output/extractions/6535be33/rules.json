@@ -1,0 +1,109 @@
+{
+  "rules": [
+    {
+      "rule_name": "Discount Rate Limit",
+      "rule_category": "Market Risk",
+      "description": "Discount rate for pension funding calculations must not exceed 4.5% for periods prior to 2014, with specific adjustments for subsequent years as defined in the shared risk model.",
+      "metric_type": "Discount Rate",
+      "required_fields": [
+        "Discount Rate",
+        "Effective Date",
+        "Adjustment Period"
+      ],
+      "calculation_method": "Calculated using the Canadian Institute of Actuaries' mortality tables with 131% and 123% multipliers for specific age groups",
+      "minimum_value": "4.5%",
+      "maximum_value": "4.5%",
+      "units": "%",
+      "breach_action": "Immediate review by the Pension Committee and adjustment of funding contributions",
+      "monitoring_frequency": "Annually",
+      "source_page": 72,
+      "source_paragraph": "Paragraph 72.1",
+      "status": "EXTRACTED",
+      "confidence": 0.75,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "llm"
+    },
+    {
+      "rule_name": "Shared Risk Model Requirement",
+      "rule_category": "Operational Rule",
+      "description": "Pension funding must be calculated using the shared risk model where employer and employee contributions are jointly allocated based on actuarial valuations.",
+      "metric_type": "Risk Allocation",
+      "required_fields": [
+        "Actuarial Valuation",
+        "Employer Contribution",
+        "Employee Contribution"
+      ],
+      "calculation_method": "Shared risk model as defined in the Canadian Institute of Actuaries' 2014 report",
+      "minimum_value": "0%",
+      "maximum_value": "100%",
+      "units": "%",
+      "breach_action": "Reassessment of risk allocation by the Pension Committee within 30 days",
+      "monitoring_frequency": "Quarterly",
+      "source_page": 71,
+      "source_paragraph": "Paragraph 71.2",
+      "status": "EXTRACTED",
+      "confidence": 0.75,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "llm"
+    },
+    {
+      "rule_name": "Mortality Adjustment Multiplier",
+      "rule_category": "Market Risk",
+      "description": "Mortality adjustments must use 131% for ages 65-69 and 123% for ages 70-74 as per the Canadian Institute of Actuaries mortality tables.",
+      "metric_type": "Mortality Adjustment",
+      "required_fields": [
+        "Age Group",
+        "Mortality Table",
+        "Adjustment Multiplier"
+      ],
+      "calculation_method": "Multiplied by the applicable mortality adjustment factor from the Canadian Institute of Actuaries tables",
+      "minimum_value": "123%",
+      "maximum_value": "131%",
+      "units": "%",
+      "breach_action": "Immediate correction of mortality adjustments and recalibration of funding calculations",
+      "monitoring_frequency": "Annually",
+      "source_page": 72,
+      "source_paragraph": "Paragraph 72.3",
+      "status": "EXTRACTED",
+      "confidence": 0.75,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "llm"
+    },
+    {
+      "rule_name": "Bridge Pension Threshold",
+      "rule_category": "Operational Rule",
+      "description": "Bridge pensions must not exceed 15% of total pension assets for any given fiscal year.",
+      "metric_type": "Pension Asset Allocation",
+      "required_fields": [
+        "Bridge Pension Amount",
+        "Total Pension Assets"
+      ],
+      "calculation_method": "Bridge pension amount divided by total pension assets",
+      "minimum_value": "0%",
+      "maximum_value": "15%",
+      "units": "%",
+      "breach_action": "Reduction of bridge pension contributions by 5% of the excess amount",
+      "monitoring_frequency": "Quarterly",
+      "source_page": 71,
+      "source_paragraph": "Paragraph 71.4",
+      "status": "EXTRACTED",
+      "confidence": 0.75,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "llm"
+    }
+  ],
+  "meta": {
+    "mode": "hybrid",
+    "document": "Statement-of-Investment-Policy-and-Goals-min.pdf",
+    "llm_provider": "ollama",
+    "llm_model": "qwen3:4b",
+    "total_rules": 4,
+    "regex_matched": 0,
+    "llm_matched": 4,
+    "evaluable": 4,
+    "partial": 0,
+    "llm_extract_ran": true,
+    "classify_ran": true,
+    "warnings": []
+  }
+}

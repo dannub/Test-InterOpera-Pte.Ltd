@@ -1,0 +1,262 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "april-2019-ips-pbgc.pdf",
+    "rules_in_scope": 10,
+    "evaluated": 4,
+    "passed": 2,
+    "breached": 2,
+    "warnings": 0,
+    "skipped": 6,
+    "all_pass": false
+  },
+  "results": [
+    {
+      "rule_id": null,
+      "rule_name": "Minimum one-year liquidity requirement",
+      "rule_type": "liquidity_limit",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Liquid assets (SGS + MAS Bills + Cash)",
+      "computed_value": "47.0%",
+      "limit_display": "min 1 year liquid assets",
+      "minimum_value": null,
+      "maximum_value": null,
+      "status": "PASS",
+      "pass": true,
+      "contributing_positions": [
+        {
+          "row": 2,
+          "instrument_id": "SGS-01",
+          "instrument_name": "SGS 2.5% 2030",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 20000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 20.0
+        },
+        {
+          "row": 3,
+          "instrument_id": "SGS-02",
+          "instrument_name": "SGS 3.0% 2034",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 15000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 15.0
+        },
+        {
+          "row": 4,
+          "instrument_id": "MAS-01",
+          "instrument_name": "MAS Bill 12W",
+          "asset_class": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Monetary Authority of Singapore",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 0.3,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 14,
+          "instrument_id": "CASH-01",
+          "instrument_name": "SGD Cash",
+          "asset_class": "Cash & Cash Equivalents",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "House Cash",
+          "issuer_type": "cash",
+          "modified_duration": 0.0,
+          "weight_pct": 4.0
+        }
+      ]
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Single security exposure limit",
+      "rule_type": "position_concentration",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Largest corporate issuer",
+      "computed_value": "13.0%",
+      "limit_display": "max 7%",
+      "minimum_value": null,
+      "maximum_value": 7.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        }
+      ],
+      "issuer": "Redhill Holdings",
+      "issuer_scope": "corporate"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Product concentration limit",
+      "rule_type": "position_concentration",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Largest corporate issuer",
+      "computed_value": "13.0%",
+      "limit_display": "max 10%",
+      "minimum_value": null,
+      "maximum_value": 10.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        }
+      ],
+      "issuer": "Redhill Holdings",
+      "issuer_scope": "corporate"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Firm discretionary authority concentration limit",
+      "rule_type": "issuer_concentration",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Largest corporate issuer",
+      "computed_value": "13.0%",
+      "limit_display": "max 20%",
+      "minimum_value": null,
+      "maximum_value": 20.0,
+      "status": "PASS",
+      "pass": true,
+      "contributing_positions": [
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        }
+      ],
+      "issuer": "Redhill Holdings",
+      "issuer_scope": "corporate"
+    }
+  ],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "Return-Seeking assets strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Liability-Hedging assets strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "U.S. Equities, including publicly traded U.S. REITS allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "International Equities (Developed and Emerging) allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "U.S. and International Bonds (High Yield, Developed, and Emerging Markets) allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "U.S. Bonds (Nominal and Real) and Money Market allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    }
+  ]
+}

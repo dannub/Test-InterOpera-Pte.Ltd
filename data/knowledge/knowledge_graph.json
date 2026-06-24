@@ -1,0 +1,1992 @@
+{
+  "version": "1.0",
+  "description": "Links rule types, required fields, and approved rule instances",
+  "nodes": [
+    {
+      "id": "allocation_limit",
+      "type": "rule_type",
+      "label": "Allocation Limit",
+      "category": "Allocation Limit"
+    },
+    {
+      "id": "25dbbd0f-44e",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "field:asset_class",
+      "type": "required_field",
+      "label": "asset_class"
+    },
+    {
+      "id": "field:market_value",
+      "type": "required_field",
+      "label": "market_value"
+    },
+    {
+      "id": "field:nav",
+      "type": "required_field",
+      "label": "nav"
+    },
+    {
+      "id": "credit_rating_limit",
+      "type": "rule_type",
+      "label": "Credit Rating Limit",
+      "category": "Credit Risk"
+    },
+    {
+      "id": "498f15e1-efd",
+      "type": "approved_rule",
+      "rule_type": "credit_rating_limit"
+    },
+    {
+      "id": "field:credit_rating",
+      "type": "required_field",
+      "label": "credit_rating"
+    },
+    {
+      "id": "field:security_id",
+      "type": "required_field",
+      "label": "security_id"
+    },
+    {
+      "id": "rebalancing_rule",
+      "type": "rule_type",
+      "label": "Rebalancing Rule",
+      "category": "Operational Rule"
+    },
+    {
+      "id": "2ec3ba4c-cbb",
+      "type": "approved_rule",
+      "rule_type": "rebalancing_rule"
+    },
+    {
+      "id": "field:target_value",
+      "type": "required_field",
+      "label": "target_value"
+    },
+    {
+      "id": "allocation_band",
+      "type": "rule_type",
+      "label": "Allocation Band",
+      "category": "Allocation Limit"
+    },
+    {
+      "id": "ca19e44c-731",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "b52ecfa1-939",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "ad57e626-a40",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "2f8c328d-8cf",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "a0202ffe-60f",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "a195013d-b88",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "e11a4751-3e6",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "5cd01686-afb",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "f28f8916-61b",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "30e5ed78-767",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "3f74a3f7-39e",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "70b7aa40-8da",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "5c51e950-225",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "9e54dcfe-a53",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "fb2e1260-018",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "ef8818ef-a7c",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "f601eb41-302",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "82e14d9d-0c0",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "46257172-83b",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "93696951-803",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "b57d3818-3db",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "5b67a1c2-0da",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "5c17435c-a51",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "b3080278-13f",
+      "type": "approved_rule",
+      "rule_type": "credit_rating_limit"
+    },
+    {
+      "id": "ce279843-89a",
+      "type": "approved_rule",
+      "rule_type": "rebalancing_rule"
+    },
+    {
+      "id": "4d5c9f0b-949",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "56e0600e-469",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "7266cdca-8a3",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "aa6d5266-aa7",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "7410cbec-767",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "7efdaecf-bb8",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "69dfa4a0-099",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "dc19b7d7-dc2",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "16d3e001-279",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "bcf3711b-497",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "c648d0fd-fe6",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "af1cabf4-c82",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "fca1b0a0-eb3",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "2b6b3041-0fe",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "e97e459a-538",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "536f0881-24f",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "491bdf21-4cc",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "1db8a687-a56",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "37d6eeb3-e74",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "4e761b07-c72",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "524c3c77-867",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "78fa47b0-a53",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "b5c3d319-668",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "13a98c2b-262",
+      "type": "approved_rule",
+      "rule_type": "credit_rating_limit"
+    },
+    {
+      "id": "9b307aa6-bda",
+      "type": "approved_rule",
+      "rule_type": "rebalancing_rule"
+    },
+    {
+      "id": "5c58a53a-856",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "2b457bbe-685",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "d4cdedae-40c",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "d292669d-950",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "2151239b-3a6",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "008c5a88-dc8",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "3a8cd4fd-70b",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "d8823e22-018",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "47b8e140-fae",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "edc74a58-d0f",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "a62fc7e0-fb6",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "1972a69c-df7",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "a4451bc4-4ec",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "1655f96d-528",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "25d9bd20-a13",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "0be49faf-2ec",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "4c7f8843-657",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "3052d9a6-2e4",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "3e2ca671-3fd",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "5179116b-47f",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "ddadc8e3-37a",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "986123e5-b5b",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "e2b35946-1ab",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "782e3859-ac6",
+      "type": "approved_rule",
+      "rule_type": "credit_rating_limit"
+    },
+    {
+      "id": "c2b09db2-4bb",
+      "type": "approved_rule",
+      "rule_type": "rebalancing_rule"
+    },
+    {
+      "id": "aacf848b-705",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "4e0f46c6-e34",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "f46a15c7-785",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "79765e4e-509",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "02adcc25-ace",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "44d6bc48-aba",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "16c40f33-35a",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "6a8bc859-806",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "7afb4041-5a2",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "5b554829-8f0",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "5a3cb885-d36",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "1a14bdad-7a6",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "23ea214a-f55",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "071d2297-fbe",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "c5190c89-b12",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "2b18d65e-1d6",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "2f038414-807",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "e1447742-47f",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "74393c7b-ac4",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "c624ac1c-64d",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "028f41e5-1f6",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "0e88a05b-1c6",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "29e09737-8f6",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "51c4cfb0-7b4",
+      "type": "approved_rule",
+      "rule_type": "credit_rating_limit"
+    },
+    {
+      "id": "d6d6f0a5-30b",
+      "type": "approved_rule",
+      "rule_type": "rebalancing_rule"
+    },
+    {
+      "id": "b910759c-757",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "4e244900-2c9",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "4ae8eed5-05b",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "32801ca4-c03",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "d982a6a7-e2c",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "c3e45fd3-6a4",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "4f10645d-78c",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "bb2ea03c-7bf",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "29e201b2-a53",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "3b9f1c79-9bd",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "21dd4358-5fe",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "0e0a8722-37a",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "aa83b7c3-353",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "ee268be9-387",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "203cdd28-a43",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "b378338a-f10",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "34b6919a-0cc",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "905ca55f-932",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "a9a9816d-861",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "fe4e26a8-8c2",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "28fefb69-0b7",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "249f5f7e-5f1",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "3b103f8c-c46",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "782be90f-c6f",
+      "type": "approved_rule",
+      "rule_type": "credit_rating_limit"
+    },
+    {
+      "id": "e2adfe3e-2b0",
+      "type": "approved_rule",
+      "rule_type": "rebalancing_rule"
+    },
+    {
+      "id": "6374b36e-605",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "796a46b0-748",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "b192b4e2-4d2",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "86168425-ca3",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "b0fff6c1-f42",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "fe862546-13d",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "58de09a9-dad",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "c7b77cd4-ce0",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "7c370c14-aef",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "fc30d22b-b3a",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "57a28c32-421",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "f477acf9-3df",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "f3305a63-ee8",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "16db2968-201",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "1c07b8d1-e5f",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "f72bba48-bc6",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "799e88c2-1bf",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "b6805a33-66d",
+      "type": "approved_rule",
+      "rule_type": "allocation_band"
+    },
+    {
+      "id": "cd656a5f-d24",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "1b3d8757-261",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "454da0d6-b6e",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "a4828129-089",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "5cb088c4-3f7",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "7766c9cd-fcd",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "b3d68480-72c",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "85ff6c5d-5b2",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "8f2b03a0-f0c",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "66a7eab6-c03",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "6d9e148d-8da",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "284ceadd-e74",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "946948a8-b01",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "duration_limit",
+      "type": "rule_type",
+      "label": "Duration Limit",
+      "category": "Market Risk"
+    },
+    {
+      "id": "a2cc8a4a-ad5",
+      "type": "approved_rule",
+      "rule_type": "duration_limit"
+    },
+    {
+      "id": "field:duration",
+      "type": "required_field",
+      "label": "duration"
+    },
+    {
+      "id": "30ae2789-1cd",
+      "type": "approved_rule",
+      "rule_type": "duration_limit"
+    },
+    {
+      "id": "issuer_concentration",
+      "type": "rule_type",
+      "label": "Issuer Concentration",
+      "category": "Concentration Limit"
+    },
+    {
+      "id": "cf4daa52-c31",
+      "type": "approved_rule",
+      "rule_type": "issuer_concentration"
+    },
+    {
+      "id": "field:issuer",
+      "type": "required_field",
+      "label": "issuer"
+    },
+    {
+      "id": "field:parent_issuer",
+      "type": "required_field",
+      "label": "parent_issuer"
+    },
+    {
+      "id": "78fc26dc-15c",
+      "type": "approved_rule",
+      "rule_type": "issuer_concentration"
+    },
+    {
+      "id": "731cf47b-3ea",
+      "type": "approved_rule",
+      "rule_type": "issuer_concentration"
+    },
+    {
+      "id": "credit_rating_floor",
+      "type": "rule_type",
+      "label": "Credit Rating Floor",
+      "category": "Credit Risk"
+    },
+    {
+      "id": "bafed3a1-bfd",
+      "type": "approved_rule",
+      "rule_type": "credit_rating_floor"
+    },
+    {
+      "id": "2eda22ac-66c",
+      "type": "approved_rule",
+      "rule_type": "duration_limit"
+    },
+    {
+      "id": "4dff32d9-4e1",
+      "type": "approved_rule",
+      "rule_type": "duration_limit"
+    },
+    {
+      "id": "policy_review_requirement",
+      "type": "rule_type",
+      "label": "Policy Review Requirement",
+      "category": "Operational Rule"
+    },
+    {
+      "id": "2c6430f0-9a8",
+      "type": "approved_rule",
+      "rule_type": "policy_review_requirement"
+    },
+    {
+      "id": "field:policy_document",
+      "type": "required_field",
+      "label": "policy_document"
+    },
+    {
+      "id": "field:review_frequency",
+      "type": "required_field",
+      "label": "review_frequency"
+    },
+    {
+      "id": "target_allocation",
+      "type": "rule_type",
+      "label": "Target Allocation",
+      "category": "Allocation Limit"
+    },
+    {
+      "id": "d0ef6e12-983",
+      "type": "approved_rule",
+      "rule_type": "target_allocation"
+    },
+    {
+      "id": "7a2221a1-345",
+      "type": "approved_rule",
+      "rule_type": "target_allocation"
+    },
+    {
+      "id": "5f7f87d2-e35",
+      "type": "approved_rule",
+      "rule_type": "target_allocation"
+    },
+    {
+      "id": "d1fdd7a2-3a1",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "d8306bd2-e65",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    },
+    {
+      "id": "b6f64e4c-ea3",
+      "type": "approved_rule",
+      "rule_type": "allocation_limit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "25dbbd0f-44e",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "allocation_limit",
+      "to": "field:asset_class",
+      "relation": "requires"
+    },
+    {
+      "from": "allocation_limit",
+      "to": "field:market_value",
+      "relation": "requires"
+    },
+    {
+      "from": "allocation_limit",
+      "to": "field:nav",
+      "relation": "requires"
+    },
+    {
+      "from": "498f15e1-efd",
+      "to": "credit_rating_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "credit_rating_limit",
+      "to": "field:credit_rating",
+      "relation": "requires"
+    },
+    {
+      "from": "credit_rating_limit",
+      "to": "field:security_id",
+      "relation": "requires"
+    },
+    {
+      "from": "2ec3ba4c-cbb",
+      "to": "rebalancing_rule",
+      "relation": "instance_of"
+    },
+    {
+      "from": "rebalancing_rule",
+      "to": "field:asset_class",
+      "relation": "requires"
+    },
+    {
+      "from": "rebalancing_rule",
+      "to": "field:market_value",
+      "relation": "requires"
+    },
+    {
+      "from": "rebalancing_rule",
+      "to": "field:target_value",
+      "relation": "requires"
+    },
+    {
+      "from": "ca19e44c-731",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "allocation_band",
+      "to": "field:asset_class",
+      "relation": "requires"
+    },
+    {
+      "from": "allocation_band",
+      "to": "field:market_value",
+      "relation": "requires"
+    },
+    {
+      "from": "allocation_band",
+      "to": "field:nav",
+      "relation": "requires"
+    },
+    {
+      "from": "allocation_band",
+      "to": "field:target_value",
+      "relation": "requires"
+    },
+    {
+      "from": "b52ecfa1-939",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "ad57e626-a40",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "2f8c328d-8cf",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "a0202ffe-60f",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "a195013d-b88",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "e11a4751-3e6",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5cd01686-afb",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "f28f8916-61b",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "30e5ed78-767",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "3f74a3f7-39e",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "70b7aa40-8da",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5c51e950-225",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "9e54dcfe-a53",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "fb2e1260-018",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "ef8818ef-a7c",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "f601eb41-302",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "82e14d9d-0c0",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "46257172-83b",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "93696951-803",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b57d3818-3db",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5b67a1c2-0da",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5c17435c-a51",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b3080278-13f",
+      "to": "credit_rating_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "ce279843-89a",
+      "to": "rebalancing_rule",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4d5c9f0b-949",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "56e0600e-469",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "7266cdca-8a3",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "aa6d5266-aa7",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "7410cbec-767",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "7efdaecf-bb8",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "69dfa4a0-099",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "dc19b7d7-dc2",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "16d3e001-279",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "bcf3711b-497",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "c648d0fd-fe6",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "af1cabf4-c82",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "fca1b0a0-eb3",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "2b6b3041-0fe",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "e97e459a-538",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "536f0881-24f",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "491bdf21-4cc",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "1db8a687-a56",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "37d6eeb3-e74",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4e761b07-c72",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "524c3c77-867",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "78fa47b0-a53",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b5c3d319-668",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "13a98c2b-262",
+      "to": "credit_rating_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "9b307aa6-bda",
+      "to": "rebalancing_rule",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5c58a53a-856",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "2b457bbe-685",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "d4cdedae-40c",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "d292669d-950",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "2151239b-3a6",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "008c5a88-dc8",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "3a8cd4fd-70b",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "d8823e22-018",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "47b8e140-fae",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "edc74a58-d0f",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "a62fc7e0-fb6",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "1972a69c-df7",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "a4451bc4-4ec",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "1655f96d-528",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "25d9bd20-a13",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "0be49faf-2ec",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4c7f8843-657",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "3052d9a6-2e4",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "3e2ca671-3fd",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5179116b-47f",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "ddadc8e3-37a",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "986123e5-b5b",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "e2b35946-1ab",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "782e3859-ac6",
+      "to": "credit_rating_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "c2b09db2-4bb",
+      "to": "rebalancing_rule",
+      "relation": "instance_of"
+    },
+    {
+      "from": "aacf848b-705",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4e0f46c6-e34",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "f46a15c7-785",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "79765e4e-509",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "02adcc25-ace",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "44d6bc48-aba",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "16c40f33-35a",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "6a8bc859-806",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "7afb4041-5a2",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5b554829-8f0",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5a3cb885-d36",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "1a14bdad-7a6",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "23ea214a-f55",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "071d2297-fbe",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "c5190c89-b12",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "2b18d65e-1d6",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "2f038414-807",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "e1447742-47f",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "74393c7b-ac4",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "c624ac1c-64d",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "028f41e5-1f6",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "0e88a05b-1c6",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "29e09737-8f6",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "51c4cfb0-7b4",
+      "to": "credit_rating_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "d6d6f0a5-30b",
+      "to": "rebalancing_rule",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b910759c-757",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4e244900-2c9",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4ae8eed5-05b",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "32801ca4-c03",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "d982a6a7-e2c",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "c3e45fd3-6a4",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4f10645d-78c",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "bb2ea03c-7bf",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "29e201b2-a53",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "3b9f1c79-9bd",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "21dd4358-5fe",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "0e0a8722-37a",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "aa83b7c3-353",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "ee268be9-387",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "203cdd28-a43",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b378338a-f10",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "34b6919a-0cc",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "905ca55f-932",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "a9a9816d-861",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "fe4e26a8-8c2",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "28fefb69-0b7",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "249f5f7e-5f1",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "3b103f8c-c46",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "782be90f-c6f",
+      "to": "credit_rating_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "e2adfe3e-2b0",
+      "to": "rebalancing_rule",
+      "relation": "instance_of"
+    },
+    {
+      "from": "6374b36e-605",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "796a46b0-748",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b192b4e2-4d2",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "86168425-ca3",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b0fff6c1-f42",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "fe862546-13d",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "58de09a9-dad",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "c7b77cd4-ce0",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "7c370c14-aef",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "fc30d22b-b3a",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "57a28c32-421",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "f477acf9-3df",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "f3305a63-ee8",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "16db2968-201",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "1c07b8d1-e5f",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "f72bba48-bc6",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "799e88c2-1bf",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b6805a33-66d",
+      "to": "allocation_band",
+      "relation": "instance_of"
+    },
+    {
+      "from": "cd656a5f-d24",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "1b3d8757-261",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "454da0d6-b6e",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "a4828129-089",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5cb088c4-3f7",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "7766c9cd-fcd",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b3d68480-72c",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "85ff6c5d-5b2",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "8f2b03a0-f0c",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "66a7eab6-c03",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "6d9e148d-8da",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "284ceadd-e74",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "946948a8-b01",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "a2cc8a4a-ad5",
+      "to": "duration_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "duration_limit",
+      "to": "field:duration",
+      "relation": "requires"
+    },
+    {
+      "from": "duration_limit",
+      "to": "field:market_value",
+      "relation": "requires"
+    },
+    {
+      "from": "duration_limit",
+      "to": "field:nav",
+      "relation": "requires"
+    },
+    {
+      "from": "30ae2789-1cd",
+      "to": "duration_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "cf4daa52-c31",
+      "to": "issuer_concentration",
+      "relation": "instance_of"
+    },
+    {
+      "from": "issuer_concentration",
+      "to": "field:issuer",
+      "relation": "requires"
+    },
+    {
+      "from": "issuer_concentration",
+      "to": "field:parent_issuer",
+      "relation": "requires"
+    },
+    {
+      "from": "issuer_concentration",
+      "to": "field:market_value",
+      "relation": "requires"
+    },
+    {
+      "from": "issuer_concentration",
+      "to": "field:nav",
+      "relation": "requires"
+    },
+    {
+      "from": "78fc26dc-15c",
+      "to": "issuer_concentration",
+      "relation": "instance_of"
+    },
+    {
+      "from": "731cf47b-3ea",
+      "to": "issuer_concentration",
+      "relation": "instance_of"
+    },
+    {
+      "from": "bafed3a1-bfd",
+      "to": "credit_rating_floor",
+      "relation": "instance_of"
+    },
+    {
+      "from": "credit_rating_floor",
+      "to": "field:credit_rating",
+      "relation": "requires"
+    },
+    {
+      "from": "credit_rating_floor",
+      "to": "field:security_id",
+      "relation": "requires"
+    },
+    {
+      "from": "2eda22ac-66c",
+      "to": "duration_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "4dff32d9-4e1",
+      "to": "duration_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "2c6430f0-9a8",
+      "to": "policy_review_requirement",
+      "relation": "instance_of"
+    },
+    {
+      "from": "policy_review_requirement",
+      "to": "field:policy_document",
+      "relation": "requires"
+    },
+    {
+      "from": "policy_review_requirement",
+      "to": "field:review_frequency",
+      "relation": "requires"
+    },
+    {
+      "from": "d0ef6e12-983",
+      "to": "target_allocation",
+      "relation": "instance_of"
+    },
+    {
+      "from": "target_allocation",
+      "to": "field:asset_class",
+      "relation": "requires"
+    },
+    {
+      "from": "target_allocation",
+      "to": "field:market_value",
+      "relation": "requires"
+    },
+    {
+      "from": "target_allocation",
+      "to": "field:nav",
+      "relation": "requires"
+    },
+    {
+      "from": "target_allocation",
+      "to": "field:target_value",
+      "relation": "requires"
+    },
+    {
+      "from": "7a2221a1-345",
+      "to": "target_allocation",
+      "relation": "instance_of"
+    },
+    {
+      "from": "5f7f87d2-e35",
+      "to": "target_allocation",
+      "relation": "instance_of"
+    },
+    {
+      "from": "d1fdd7a2-3a1",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "d8306bd2-e65",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    },
+    {
+      "from": "b6f64e4c-ea3",
+      "to": "allocation_limit",
+      "relation": "instance_of"
+    }
+  ]
+}

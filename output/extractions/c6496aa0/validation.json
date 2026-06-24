@@ -1,0 +1,35 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "IPS-2023.pdf",
+    "rules_in_scope": 2,
+    "evaluated": 0,
+    "passed": 0,
+    "breached": 0,
+    "warnings": 0,
+    "skipped": 2,
+    "all_pass": false
+  },
+  "results": [],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "Concentration limits (OIM Risk Manual)",
+      "rule_type": "issuer_concentration",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Minimum eligible security credit rating",
+      "rule_type": "credit_rating_limit",
+      "status": "INFO",
+      "pass": null,
+      "reason": "monitoring rule \u2014 not a numeric holdings limit",
+      "limit_display": "min B-/B3"
+    }
+  ]
+}

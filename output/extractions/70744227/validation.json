@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "CIS Code Last revised 28 Nov 2024.pdf",
+    "rules_in_scope": 1,
+    "evaluated": 0,
+    "passed": 0,
+    "breached": 0,
+    "warnings": 0,
+    "skipped": 1,
+    "all_pass": false
+  },
+  "results": [],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "Maximum maturity limit",
+      "rule_type": "duration_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    }
+  ]
+}

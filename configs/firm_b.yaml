@@ -1,0 +1,27 @@
+firm_id: firm_b
+firm_name: Firm B
+guideline_document: sample_fund_guidelines.pdf
+rule_source_mode: library_file
+
+aggregate_non_ig:
+  include_fallen_angels: true
+  ig_threshold: BBB-
+  asset_classes:
+    - High Yield Bonds
+    - Structured Credit
+
+issuer_concentration:
+  gre_aggregation: parent_issuer
+  corporate_aggregation: issuer
+
+reporting:
+  percentage_format: basis_points
+
+liquidity:
+  cash_and_cash_equivalents:
+    include_mas_bills: false
+  liquid_assets:
+    asset_classes:
+      - Singapore Government Securities
+      - MAS Bills
+      - Cash & Cash Equivalents

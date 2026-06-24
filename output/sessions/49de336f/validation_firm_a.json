@@ -1,0 +1,436 @@
+{
+  "reconciliation": {
+    "all_pass": true,
+    "firm_id": "firm_a",
+    "results": [
+      {
+        "metric": "Cash & Cash Equivalents",
+        "figure_id": "allocation_cash_and_cash_equivalents",
+        "computed_value": "4.0%",
+        "expected_value": "4.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "BREACH",
+        "expected_status": "BREACH",
+        "status_pass": true,
+        "computed_utilization": "80.0%",
+        "expected_utilization": "",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Foreign Currency Bonds (hedged)",
+        "figure_id": "allocation_foreign_currency_bonds_hedged",
+        "computed_value": "5.0%",
+        "expected_value": "5.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "25.0%",
+        "expected_utilization": "25.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "High Yield Bonds",
+        "figure_id": "allocation_high_yield_bonds",
+        "computed_value": "9.0%",
+        "expected_value": "9.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "60.0%",
+        "expected_utilization": "60.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Investment Grade Corporate Bonds",
+        "figure_id": "allocation_investment_grade_corporate_bonds",
+        "computed_value": "33.0%",
+        "expected_value": "33.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "66.0%",
+        "expected_utilization": "66.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "MAS Bills",
+        "figure_id": "allocation_mas_bills",
+        "computed_value": "8.0%",
+        "expected_value": "8.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "20.0%",
+        "expected_utilization": "20.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Singapore Government Securities",
+        "figure_id": "allocation_singapore_government_securities",
+        "computed_value": "35.0%",
+        "expected_value": "35.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "58.3%",
+        "expected_utilization": "58.3%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Structured Credit (ABS/MBS)",
+        "figure_id": "allocation_structured_credit_abs_mbs",
+        "computed_value": "6.0%",
+        "expected_value": "6.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "60.0%",
+        "expected_utilization": "60.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Aggregate non-IG exposure",
+        "figure_id": "aggregate_non_ig_exposure",
+        "computed_value": "15.0%",
+        "expected_value": "15.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "75.0%",
+        "expected_utilization": "75.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Largest single corporate issuer",
+        "figure_id": "largest_single_corporate_issuer",
+        "computed_value": "8.0%",
+        "expected_value": "8.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "AT LIMIT",
+        "expected_status": "AT LIMIT",
+        "status_pass": true,
+        "computed_utilization": "100.0%",
+        "expected_utilization": "100.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Largest GRE issuer",
+        "figure_id": "largest_gre_issuer",
+        "computed_value": "7.0%",
+        "expected_value": "7.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "58.3%",
+        "expected_utilization": "58.3%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Liquid assets ratio",
+        "figure_id": "liquid_assets_ratio",
+        "computed_value": "47.0%",
+        "expected_value": "47.0%",
+        "value_pass": true,
+        "value_delta": null,
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "188.0%",
+        "expected_utilization": "188.0%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Portfolio modified duration",
+        "figure_id": "portfolio_modified_duration",
+        "computed_value": "3.88 yrs",
+        "expected_value": "3.88 yrs",
+        "value_pass": true,
+        "value_delta": "+0.00 yrs",
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "",
+        "expected_utilization": "",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      },
+      {
+        "metric": "Portfolio DV01",
+        "figure_id": "portfolio_dv01",
+        "computed_value": "SGD 38,790 / bp",
+        "expected_value": "SGD 38,790 / bp",
+        "value_pass": true,
+        "value_delta": "+0 SGD",
+        "computed_status": "OK",
+        "expected_status": "OK",
+        "status_pass": true,
+        "computed_utilization": "45.6%",
+        "expected_utilization": "45.6%",
+        "utilization_pass": true,
+        "utilization_delta": null,
+        "overall_pass": true
+      }
+    ]
+  },
+  "traceability": {
+    "all_pass": true,
+    "results": [
+      {
+        "figure": "allocation_cash_and_cash_equivalents",
+        "metric": "Cash & Cash Equivalents",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:Cash & Cash Equivalents)-[:HAS_LIMIT]->(AllocationLimit:Cash & Cash Equivalents limit)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_alloc_cash",
+          "passage_summary": "Section 2 \u2014 Cash allocation limit 5\u201325% of NAV (minimum floor)",
+          "ingestion_time": "2026-06-20T07:57:35.435877+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "allocation_foreign_currency_bonds_hedged",
+        "metric": "Foreign Currency Bonds (hedged)",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:Foreign Currency Bonds (hedged))-[:HAS_LIMIT]->(AllocationLimit:Foreign Currency Bonds (hedged) limit)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_alloc_fx",
+          "passage_summary": "Section 2 \u2014 FX Bonds allocation limit 0\u201320% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.421104+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "allocation_high_yield_bonds",
+        "metric": "High Yield Bonds",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:High Yield Bonds)-[:HAS_LIMIT]->(AllocationLimit:High Yield Bonds limit)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_alloc_hy",
+          "passage_summary": "Section 2 \u2014 High Yield allocation limit 0\u201315% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.413440+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "allocation_investment_grade_corporate_bonds",
+        "metric": "Investment Grade Corporate Bonds",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:Investment Grade Corporate Bonds)-[:HAS_LIMIT]->(AllocationLimit:Investment Grade Corporate Bonds limit)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_alloc_ig",
+          "passage_summary": "Section 2 \u2014 IG Corporate allocation limit 10\u201350% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.407199+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "allocation_mas_bills",
+        "metric": "MAS Bills",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:MAS Bills)-[:HAS_LIMIT]->(AllocationLimit:MAS Bills limit)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_alloc_mas",
+          "passage_summary": "Section 2 \u2014 MAS Bills allocation limit 0\u201340% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.400244+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "allocation_singapore_government_securities",
+        "metric": "Singapore Government Securities",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:Singapore Government Securities)-[:HAS_LIMIT]->(AllocationLimit:Singapore Government Securities limit)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_alloc_sgs",
+          "passage_summary": "Section 2 \u2014 SGS allocation limit 20\u201360% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.393666+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "allocation_structured_credit_abs_mbs",
+        "metric": "Structured Credit (ABS/MBS)",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:Structured Credit (ABS/MBS))-[:HAS_LIMIT]->(AllocationLimit:Structured Credit (ABS/MBS) limit)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_alloc_sc",
+          "passage_summary": "Section 2 \u2014 Structured Credit allocation limit 0\u201310% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.428389+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "aggregate_non_ig_exposure",
+        "metric": "Aggregate non-IG exposure",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:High Yield Bonds)-[:CONTRIBUTES_TO]->(Aggregate:Aggregate non-IG exposure)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 2,
+          "chunk_id": "chunk_s2_non_ig",
+          "passage_summary": "Section 2 \u2014 aggregate non-investment-grade exposure cap max 20% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.442556+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "largest_single_corporate_issuer",
+        "metric": "Largest single corporate issuer",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(Issuer:Changi Logistics Pte Ltd)-[:ISSUED_BY]<-(Position)-[:GOVERNS]->(ConcentrationCap:single_corporate)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 3,
+          "chunk_id": "chunk_s3_single_issuer",
+          "passage_summary": "Section 3.2 \u2014 single issuer concentration max 8% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.479072+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "largest_gre_issuer",
+        "metric": "Largest GRE issuer",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(Issuer:Redhill Power Pte Ltd)-[:GOVERNS]->(ConcentrationCap:GRE)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 3,
+          "chunk_id": "chunk_s3_gre",
+          "passage_summary": "Section 3.2 \u2014 GRE concentration cap max 12% per issuer",
+          "ingestion_time": "2026-06-20T07:57:35.481331+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "liquid_assets_ratio",
+        "metric": "Liquid assets ratio",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(AssetClass:Singapore Government Securities)-[:CONTRIBUTES_TO]->(LiquidityFloor:liquid_assets)<-[:CONTRIBUTES_TO]-(AssetClass:MAS Bills)<-[:CONTRIBUTES_TO]-(AssetClass:Cash & Cash Equivalents)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 3,
+          "chunk_id": "chunk_s3_liquidity",
+          "passage_summary": "Section 3.3 \u2014 liquid assets (SGS + MAS Bills + Cash) min 25% of NAV",
+          "ingestion_time": "2026-06-20T07:57:35.483320+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "portfolio_modified_duration",
+        "metric": "Portfolio modified duration",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(RiskMetric:Modified Duration)-[:HAS_THRESHOLD]->(RiskThreshold:Modified Duration threshold)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 3,
+          "chunk_id": "chunk_s3_duration",
+          "passage_summary": "Section 3.1 \u2014 Modified Duration limit 2.0\u20136.5 years",
+          "ingestion_time": "2026-06-20T07:57:35.451466+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      },
+      {
+        "figure": "portfolio_dv01",
+        "metric": "Portfolio DV01",
+        "has_graph_path": true,
+        "has_citation": true,
+        "graph_path": "(RiskMetric:Portfolio DV01)-[:HAS_THRESHOLD]->(RiskThreshold:Portfolio DV01 threshold)",
+        "citation": {
+          "source_doc": "sample_fund_guidelines.pdf",
+          "page": 3,
+          "chunk_id": "chunk_s3_dv01",
+          "passage_summary": "Section 3.1 \u2014 Portfolio DV01 limit max SGD 85,000 per bp",
+          "ingestion_time": "2026-06-20T07:57:35.466143+00:00",
+          "extraction_confidence": 1.0
+        },
+        "pass": true
+      }
+    ]
+  },
+  "firewall": {
+    "passed": true,
+    "violations": [],
+    "allowed_count": 46,
+    "narrative_number_count": 7
+  },
+  "overall_pass": true
+}

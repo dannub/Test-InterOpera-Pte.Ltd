@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "CIS Code Last revised 28 Nov 2024.pdf",
+    "rules_in_scope": 7,
+    "evaluated": 0,
+    "passed": 0,
+    "breached": 0,
+    "warnings": 0,
+    "skipped": 7,
+    "all_pass": false
+  },
+  "results": [],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "1 year or less 0% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "> 1 year and 0.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Base Fee 2.0% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "< 5 years 0.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Maximum maturity limit",
+      "rule_type": "duration_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    }
+  ]
+}

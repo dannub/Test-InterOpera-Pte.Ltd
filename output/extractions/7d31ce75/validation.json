@@ -1,0 +1,187 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "IPS-2023.pdf",
+    "rules_in_scope": 21,
+    "evaluated": 0,
+    "passed": 0,
+    "breached": 0,
+    "warnings": 0,
+    "skipped": 21,
+    "all_pass": false
+  },
+  "results": [],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "Global Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Developed Market Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Emerging Market Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Private Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Real Assets strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Real Estate strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Infrastructure strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Timberland and Farmland strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Private Debt strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Fixed Income strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Core Bods strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Securitized strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Treasuries strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Corporates strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Gov't Related strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Non Core Bonds strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US High Yield strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "EMD Local Currency strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Cash & Equivalent strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Concentration limits (OIM Risk Manual)",
+      "rule_type": "issuer_concentration",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Minimum eligible security credit rating",
+      "rule_type": "credit_rating_limit",
+      "status": "INFO",
+      "pass": null,
+      "reason": "monitoring rule \u2014 not a numeric holdings limit",
+      "limit_display": "min B-/B3"
+    }
+  ]
+}

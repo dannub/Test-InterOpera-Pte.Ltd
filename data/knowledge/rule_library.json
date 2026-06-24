@@ -1,0 +1,740 @@
+{
+  "version": "1.0",
+  "description": "Validated rule library — knowledge accumulation, not model training",
+  "rule_types": {
+    "allocation_limit": {
+      "rule_category": "Allocation Limit",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "known_patterns": [
+        "allocation",
+        "asset allocation",
+        "weight",
+        "exposure",
+        "weighting in",
+        "shall be invested",
+        "bonds",
+        "equity",
+        "real estate",
+        "infrastructure",
+        "mortgage",
+        "high yield",
+        "universe bonds",
+        "long bonds",
+        "minimum maximum",
+        "mandate"
+      ],
+      "examples": [
+        "Cash and Short term 0% 10%",
+        "Bonds 75% 100%",
+        "Target allocation for bonds shall not exceed 40%",
+        "Global Equities 0% 5%",
+        "Fixed Income 0% 4%",
+        "Real Estate 0% 20%",
+        "Private Equity 0% 7%",
+        "Hedge Funds2 0% 10%",
+        "Singapore Government Securities (SGS)\n20%\n60%\nAAA-rated only",
+        "MAS Bills\n0%\n40%\nLiquidity buffer",
+        "Investment Grade Corporate Bonds\n10%\n50%\nMin BBB- (S&P / Moody's)",
+        "High Yield Bonds\n0%\n15%\nMax BB+ rating; APAC issuers only",
+        "Foreign Currency Bonds (hedged)\n0%\n20%\nCurrency risk must be fully hedged",
+        "Structured Credit (ABS/MBS)\n0%\n10%\nAAA tranche only; pre-approved list",
+        "Cash &amp; Cash Equivalents\n5%\n25%\nMinimum liquidity floor",
+        "Note: Aggregate exposure to non-investment-grade instruments (High Yield + Structured Credit) must not exceed\n20% of NAV. Breaches of allocation limits must be reported to the Risk & Compliance Committee within 24 hours and",
+        "MAS Bills\n0%\n40%",
+        "Investment Grade Corporate Bonds\n10%\n50%",
+        "High Yield Bonds\n0%\n15%"
+      ]
+    },
+    "target_allocation": {
+      "rule_category": "Allocation Limit",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "abs(actual_weight - target_value) for monitoring",
+      "known_patterns": [
+        "target allocation",
+        "policy target",
+        "asset allocation for the pension fund",
+        "target asset class"
+      ],
+      "examples": [
+        "Canada Universe Bonds 10%",
+        "Canadian Equity 10%",
+        "Foreign Equity 15%",
+        "Real Estate 10%",
+        "MAS Bills\n0%",
+        "Investment Grade Corporate Bonds\n10%",
+        "High Yield Bonds\n0%"
+      ]
+    },
+    "issuer_concentration": {
+      "rule_category": "Concentration Limit",
+      "metric_type": "issuer_concentration",
+      "required_fields": [
+        "issuer",
+        "parent_issuer",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by issuer_or_group) / nav * 100",
+      "known_patterns": [
+        "single issuer",
+        "related issuer",
+        "affiliated compan",
+        "group of affiliated",
+        "one equity holding",
+        "counterparty",
+        "maximum exposure to a single",
+        "concentration"
+      ],
+      "examples": [
+        "No issuer may exceed 10%",
+        "Single issuer exposure capped at 8%",
+        "Not more than 5% in any one issuer",
+        "Not more than 10% of the fund shall be invested in any group of affiliated companies",
+        "No one equity holding shall represent more than 10% of the portfolio",
+        "Single Issuer Concentration: No single issuer (excluding Singapore Government) may represent more\nthan 8% of NAV.",
+        "Government-related entities (GREs) are capped at 12% per issuer.",
+        "net exposure to any single\ncounterparty must not exceed 5% of NAV."
+      ]
+    },
+    "position_concentration": {
+      "rule_category": "Concentration Limit",
+      "metric_type": "position_weight",
+      "required_fields": [
+        "security_id",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "market_value / nav * 100",
+      "known_patterns": [
+        "per position",
+        "single position",
+        "one position",
+        "not exceeding",
+        "individual holding",
+        "single security"
+      ],
+      "examples": [
+        "not exceeding 3% per position",
+        "No single position shall exceed 5% of the fund"
+      ]
+    },
+    "credit_quality_minimum": {
+      "rule_category": "Credit Risk",
+      "metric_type": "average_credit_quality",
+      "required_fields": [
+        "credit_rating",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "market_value weighted average credit rating",
+      "known_patterns": [
+        "minimum average quality",
+        "average credit quality",
+        "average quality",
+        "quality standards",
+        "investment grade",
+        "a or higher"
+      ],
+      "examples": [
+        "The minimum average quality of the fund is to be A",
+        "Portfolio must maintain an average credit quality of BBB or higher"
+      ]
+    },
+    "credit_rating_floor": {
+      "rule_category": "Credit Risk",
+      "metric_type": "minimum_rating",
+      "required_fields": [
+        "credit_rating",
+        "security_id"
+      ],
+      "calculation_method": "credit_rating >= floor at purchase",
+      "known_patterns": [
+        "no purchases",
+        "rated bb",
+        "below investment grade",
+        "minimum rating at time of purchase",
+        "bb or less",
+        "speculative grade",
+        "bbb"
+      ],
+      "examples": [
+        "No purchases may be made of issues rated BB or less",
+        "Minimum credit rating at time of purchase: BBB",
+        "Credit Rating Monitoring: The Investment Risk team shall monitor rating changes for all portfolio holdings\non a daily basis using Bloomberg feeds. Any holding downgraded below investment grade (\"fallen angel\")\nmust be reviewed within 3 business days. Disposition must be completed within 30 calendar days unless\na waiver is granted by the CIO."
+      ]
+    },
+    "duration_limit": {
+      "rule_category": "Market Risk",
+      "metric_type": "duration",
+      "required_fields": [
+        "duration",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "weighted_average_duration(portfolio) <= limit",
+      "known_patterns": [
+        "duration",
+        "average duration",
+        "modified duration",
+        "within a range",
+        "benchmark",
+        "interest rate risk",
+        "months",
+        "must not exceed"
+      ],
+      "examples": [
+        "within a range of +/- 2.25 years of the duration of the benchmark",
+        "The average duration of any short-term investment portfolio must not exceed 12 months",
+        "Modified Duration\n2.0 – 6.5 years\nDaily\nPM notification within 1h"
+      ]
+    },
+    "reporting_requirement": {
+      "rule_category": "Reporting Requirement",
+      "metric_type": "reporting",
+      "required_fields": [
+        "report_frequency",
+        "recipients"
+      ],
+      "calculation_method": "operational_compliance_check",
+      "known_patterns": [
+        "nav report",
+        "performance report",
+        "holdings report",
+        "compliance report",
+        "retention"
+      ],
+      "examples": [
+        "Daily NAV Report\nDaily T+1\nPM, Risk, Fund Admin\nNAV per unit, total AUM, daily P&L, duration, DV01\n7 years",
+        "Monthly Performance Report\nMonthly T+5\nBoard, Investors\nReturn vs benchmark, risk metrics, attribution analysis\n10 years"
+      ]
+    },
+    "credit_rating_limit": {
+      "rule_category": "Credit Risk",
+      "metric_type": "minimum_rating",
+      "required_fields": [
+        "credit_rating",
+        "security_id"
+      ],
+      "calculation_method": "credit_rating >= floor at purchase",
+      "known_patterns": [
+        "commercial paper rating",
+        "p-1",
+        "a-1",
+        "moody",
+        "standard & poor",
+        "minimum rating",
+        "rated at least"
+      ],
+      "examples": [
+        "commercial paper rating of P-1 or better by Moody's Investor Services or A-1 or better by Standard & Poor's",
+        "typically rated “BBB” or above by rating"
+      ]
+    },
+    "illiquid_asset_limit": {
+      "rule_category": "Liquidity Risk",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "has_active_secondary_market"
+      ],
+      "calculation_method": "sum(illiquid securities market_value) / nav * 100",
+      "known_patterns": [
+        "lacking an active secondary market",
+        "no active secondary market",
+        "illiquid",
+        "secondary market"
+      ],
+      "examples": [
+        "No more than 25 percent of the portfolio may be invested in securities lacking an active secondary market"
+      ]
+    },
+    "liquidity_limit": {
+      "rule_category": "Liquidity Risk",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(cash_and_short_term market_value) / nav * 100",
+      "known_patterns": [
+        "cash and short",
+        "liquidity",
+        "short term",
+        "short-term",
+        "treasury bill",
+        "money market",
+        "liquidity ratio"
+      ],
+      "examples": [
+        "Cash and Short term 0% 10%",
+        "Minimum cash allocation of 5%"
+      ]
+    },
+    "rating_bucket_limit": {
+      "rule_category": "Concentration Limit",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "credit_rating",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value where rating bucket) / nav * 100",
+      "known_patterns": [
+        "bbb corporate",
+        "bbb issues",
+        "corporate issues in total",
+        "maximum weighting in bbb",
+        "rated bbb"
+      ],
+      "examples": [
+        "The maximum weighting in BBB corporate issues is 15%",
+        "Corporate issues in total should not exceed 45%"
+      ]
+    },
+    "foreign_exposure_limit": {
+      "rule_category": "Allocation Limit",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "country",
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(foreign market_value) / nav * 100",
+      "known_patterns": [
+        "foreign bond",
+        "foreign equity",
+        "foreign component",
+        "non-domestic",
+        "international exposure",
+        "country"
+      ],
+      "examples": [
+        "Not more than 15% of the fixed income component shall be in foreign bonds",
+        "Foreign equity exposure capped at 20%"
+      ]
+    },
+    "sector_concentration": {
+      "rule_category": "Concentration Limit",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "sector",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by sector) / nav * 100",
+      "known_patterns": [
+        "industry group",
+        "sector",
+        "industry concentration",
+        "diversification across industry"
+      ],
+      "examples": [
+        "Maximum sector weight shall not exceed 25%",
+        "No single industry group shall exceed 15%"
+      ]
+    },
+    "currency_restriction": {
+      "rule_category": "Operational Rule",
+      "metric_type": "currency",
+      "required_fields": [
+        "currency",
+        "functional_currency",
+        "market_value"
+      ],
+      "calculation_method": "all holdings currency == functional_currency",
+      "known_patterns": [
+        "denominated in the functional currency",
+        "functional currency",
+        "foreign exchange exposure"
+      ],
+      "examples": [
+        "all investments must be denominated in the functional currency of the entity making the investment"
+      ]
+    },
+    "counterparty_eligibility": {
+      "rule_category": "Credit Risk",
+      "metric_type": "counterparty_eligibility",
+      "required_fields": [
+        "counterparty_name",
+        "counterparty_type",
+        "eligibility_tier"
+      ],
+      "calculation_method": "counterparty in approved eligibility list",
+      "known_patterns": [
+        "top 50 banks",
+        "federal reserve",
+        "approved counterparty",
+        "eligible bank"
+      ],
+      "examples": [
+        "Top 50 banks as determined by the US Federal Reserve from an Asset Basis"
+      ]
+    },
+    "counterparty_minimum_assets": {
+      "rule_category": "Credit Risk",
+      "metric_type": "counterparty_assets",
+      "required_fields": [
+        "counterparty_name",
+        "total_assets",
+        "country"
+      ],
+      "calculation_method": "counterparty.total_assets >= minimum",
+      "known_patterns": [
+        "total assets of at least",
+        "billion",
+        "foreign banks must",
+        "u.s. banks must"
+      ],
+      "examples": [
+        "Foreign banks must have total assets of at least $300 billion",
+        "U.S. banks must have total assets of at least $250 billion"
+      ]
+    },
+    "allocation_band": {
+      "rule_category": "Allocation Limit",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "known_patterns": [
+        "strategic asset allocation",
+        "minimum range",
+        "strategic target",
+        "maximum range",
+        "public equity"
+      ],
+      "examples": [
+        "Public Equity 40% 50% 60%",
+        "Fixed Income 15% 30% 40%",
+        "Growth 47.0 +/- 7",
+        "Global Equity 35.0 +/- 7",
+        "Private Equity 10.0 +/- 3",
+        "Credit-Oriented Fixed Income 12.0 +/- 3",
+        "High Yield Bonds 3.0 +/- 3",
+        "Emerging Market Debt 2.0 +/- 2",
+        "Real Assets & Inflation Hedges 17.0 +/- 3",
+        "Core & Value-Added Real Estate 7.0 +/- 3",
+        "Natural Resources/Commodities 4.0 +/- 2",
+        "Risk Reducing & Mitigating 24.0 +/- 6",
+        "Investment Grade Bonds 19.0 +/- 6",
+        "Opportunistic Real Estate 2.0 +1/- 2",
+        "Bank Loans 4.0 +2/- 4",
+        "Illiquid Credit 3.0 +2/- 3",
+        "Infrastructure 3.0 +1/- 3",
+        "TIPS 3.0 +2/- 3",
+        "Diversified Hedge Fund Portfolio 4.0 +2/- 4",
+        "Cash 1.0 +2/- 1"
+      ]
+    },
+    "rebalancing_rule": {
+      "rule_category": "Operational Rule",
+      "metric_type": "rebalancing_frequency",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "target_value"
+      ],
+      "calculation_method": "review allocation vs band at monitoring_frequency",
+      "known_patterns": [
+        "rebalancing",
+        "rebalance",
+        "at least quarterly",
+        "strategic allocation"
+      ],
+      "examples": [
+        "allocation levels for rebalancing at least quarterly",
+        "rebalances the Fund’s portfolio in accordance with established guidelines and procedures to adhere to its \napproved strategic asset allocation, consistent with the Fund’s stated Investment Beliefs"
+      ]
+    },
+    "approved_investments": {
+      "rule_category": "Operational Rule",
+      "metric_type": "investment_eligibility",
+      "required_fields": [
+        "asset_class",
+        "security_type"
+      ],
+      "calculation_method": "holding.asset_class in approved_list",
+      "known_patterns": [
+        "authorized investments",
+        "public equity",
+        "fixed income",
+        "real assets",
+        "alternative investments"
+      ],
+      "examples": [
+        "Authorized Investments: Public Equity, Fixed Income, Real Assets, Alternative Investments, Cash"
+      ]
+    },
+    "approval_requirement": {
+      "rule_category": "Operational Rule",
+      "metric_type": "approval_requirement",
+      "required_fields": [
+        "instrument_type",
+        "approval_authority"
+      ],
+      "calculation_method": "requires_board_approval(instrument_type)",
+      "known_patterns": [
+        "permitted only with approval",
+        "approval from the board",
+        "derivatives"
+      ],
+      "examples": [
+        "derivatives are permitted only with approval from the board"
+      ]
+    },
+    "minimum_bid_requirement": {
+      "rule_category": "Operational Rule",
+      "metric_type": "broker_bids",
+      "required_fields": [
+        "trade_id",
+        "broker_count"
+      ],
+      "calculation_method": "count(bids) >= minimum at execution",
+      "known_patterns": [
+        "competitive bids",
+        "at least three brokers",
+        "financial institutions"
+      ],
+      "examples": [
+        "Competitive bids shall be obtained from at least three brokers or financial institutions"
+      ]
+    },
+    "manager_eligibility": {
+      "rule_category": "Operational Rule",
+      "metric_type": "manager_track_record",
+      "required_fields": [
+        "manager_id",
+        "track_record_years"
+      ],
+      "calculation_method": "manager.track_record_years >= minimum",
+      "known_patterns": [
+        "performance record",
+        "five years or more",
+        "manager candidates"
+      ],
+      "examples": [
+        "Manager candidates should have a real-time performance record of five years or more"
+      ]
+    },
+    "regulatory_eligibility": {
+      "rule_category": "Operational Rule",
+      "metric_type": "regulatory_registration",
+      "required_fields": [
+        "manager_id",
+        "registration_status"
+      ],
+      "calculation_method": "manager registered with regulator",
+      "known_patterns": [
+        "registered with the u.s. securities and exchange commission",
+        "sec",
+        "investment advisors"
+      ],
+      "examples": [
+        "Manager candidates must have registered with the U.S. Securities and Exchange Commission (SEC)"
+      ]
+    },
+    "performance_watchlist_rule": {
+      "rule_category": "Operational Rule",
+      "metric_type": "manager_performance",
+      "required_fields": [
+        "manager_id",
+        "rolling_return",
+        "benchmark_return",
+        "peer_rank"
+      ],
+      "calculation_method": "evaluate watch list triggers over consecutive quarters",
+      "known_patterns": [
+        "watch list",
+        "three consecutive quarters",
+        "benchmark return",
+        "bottom third",
+        "peer group"
+      ],
+      "examples": [
+        "five-year return falls below benchmark for three consecutive quarters",
+        "bottom third of peer group universe for three consecutive quarters"
+      ]
+    },
+    "ownership_limit": {
+      "rule_category": "Concentration Limit",
+      "metric_type": "ownership_percentage",
+      "required_fields": [
+        "issuer",
+        "shares_held",
+        "outstanding_shares"
+      ],
+      "calculation_method": "shares_held / outstanding_shares * 100",
+      "known_patterns": [
+        "outstanding capital stock",
+        "aggregate investment",
+        "single company"
+      ],
+      "examples": [
+        "aggregate investment in any single company shall not exceed 5 percent of the outstanding capital stock"
+      ]
+    },
+    "corporate_issuer_limit": {
+      "rule_category": "Concentration Limit",
+      "metric_type": "issuer_concentration",
+      "required_fields": [
+        "issuer",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by corporate_issuer) / nav * 100",
+      "known_patterns": [
+        "single corporate issuer",
+        "securities of any single corporate issuer",
+        "fund total assets"
+      ],
+      "examples": [
+        "No more than 5 percent of the fund's total assets may be invested in the securities of any single corporate issuer"
+      ]
+    },
+    "maturity_limit": {
+      "rule_category": "Market Risk",
+      "metric_type": "maturity",
+      "required_fields": [
+        "security_id",
+        "maturity_date",
+        "purchase_date"
+      ],
+      "calculation_method": "maturity_date - purchase_date <= limit",
+      "known_patterns": [
+        "maturing more than",
+        "years from the date of purchase",
+        "maximum maturities",
+        "weighted average maturity"
+      ],
+      "examples": [
+        "will not directly invest in securities maturing more than five (5) years from the date of purchase"
+      ]
+    },
+    "collateralization_requirement": {
+      "rule_category": "Credit Risk",
+      "metric_type": "collateralization",
+      "required_fields": [
+        "account_type",
+        "collateral_value",
+        "deposit_balance"
+      ],
+      "calculation_method": "collateral_value >= deposit_balance",
+      "known_patterns": [
+        "full collateralization",
+        "demand deposit",
+        "certificates of deposit"
+      ],
+      "examples": [
+        "full collateralization will be required on all demand deposit accounts"
+      ]
+    },
+    "settlement_requirement": {
+      "rule_category": "Operational Rule",
+      "metric_type": "settlement",
+      "required_fields": [
+        "trade_id",
+        "settlement_method"
+      ],
+      "calculation_method": "settlement_method == DVP",
+      "known_patterns": [
+        "delivery vs. payment",
+        "delivery vs payment",
+        "dvp"
+      ],
+      "examples": [
+        "All trades of marketable securities will be executed by delivery vs. payment (DVP)"
+      ]
+    },
+    "reporting_requirement": {
+      "rule_category": "Reporting Requirement",
+      "metric_type": "reporting_frequency",
+      "required_fields": [
+        "report_type",
+        "reporting_period"
+      ],
+      "calculation_method": "report delivered at monitoring_frequency",
+      "known_patterns": [
+        "investment report",
+        "at least quarterly",
+        "marking to market"
+      ],
+      "examples": [
+        "investment officer shall prepare an investment report at least quarterly"
+      ]
+    },
+    "governance_requirement": {
+      "rule_category": "Operational Rule",
+      "metric_type": "governance_process",
+      "required_fields": [
+        "review_process",
+        "review_frequency"
+      ],
+      "calculation_method": "governance review performed at monitoring_frequency",
+      "known_patterns": [
+        "quarterly review",
+        "review of these guidelines",
+        "investment committee"
+      ],
+      "examples": [
+        "conduct a quarterly review of these guidelines"
+      ]
+    },
+    "policy_review_requirement": {
+      "rule_category": "Operational Rule",
+      "metric_type": "policy_review",
+      "required_fields": [
+        "policy_document",
+        "review_frequency"
+      ],
+      "calculation_method": "policy reviewed at monitoring_frequency",
+      "known_patterns": [
+        "reviewed on an annual basis",
+        "reviewed annually",
+        "amendments"
+      ],
+      "examples": [
+        "This policy shall be reviewed on an annual basis",
+        " Version control: All reports must carry a version number. Amendments to previously issued reports\nrequire documented justification and re-approval."
+      ]
+    },
+    "performance_objective": {
+      "rule_category": "Operational Rule",
+      "metric_type": "return_objective",
+      "required_fields": [
+        "actuarial_target",
+        "benchmark_return",
+        "portfolio_return"
+      ],
+      "calculation_method": "portfolio_return >= actuarial_target over horizon",
+      "known_patterns": [
+        "actuarial target",
+        "risk-adjusted returns",
+        "performance objective",
+        "policy benchmark"
+      ],
+      "examples": [
+        "generate risk-adjusted returns that meet or exceed its defined actuarial target"
+      ]
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "summary": {
+    "rule_source": "library_file",
+    "rule_source_mode": "library_file",
+    "library_document": "invest_policy_stmt_031921.pdf",
+    "source_document": "invest_policy_stmt_031921.pdf",
+    "rules_in_scope": 25,
+    "evaluated": 2,
+    "passed": 0,
+    "breached": 2,
+    "skipped": 23,
+    "all_pass": false
+  },
+  "results": [
+    {
+      "rule_id": "b0fff6c1-f42",
+      "rule_name": "High Yield Bonds strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": "invest_policy_stmt_031921.pdf",
+      "evaluation_status": "DESCRIPTIVE_ONLY",
+      "metric": "High Yield Bonds",
+      "computed_value": "9.0%",
+      "limit_display": "0% \u2013 6%",
+      "minimum_value": 0.0,
+      "maximum_value": 6.0,
+      "status": "BREACH",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 10,
+          "instrument_id": "HY-01",
+          "instrument_name": "APAC Yield 5.5% 2027",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Garuda Energy Tbk",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "modified_duration": 3.0,
+          "weight_pct": 5.0
+        },
+        {
+          "row": 11,
+          "instrument_id": "HY-02",
+          "instrument_name": "APAC Yield 6.0% 2026",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "Siam Petro PCL",
+          "issuer_type": "corporate",
+          "credit_rating": "BB-",
+          "modified_duration": 3.0,
+          "weight_pct": 4.0
+        }
+      ]
+    },
+    {
+      "rule_id": "782be90f-c6f",
+      "rule_name": "Minimum investment grade bond rating",
+      "rule_type": "credit_rating_limit",
+      "source_document": "invest_policy_stmt_031921.pdf",
+      "evaluation_status": "PARTIAL",
+      "metric": "Minimum investment grade bond rating",
+      "computed_value": "3 breach(es)",
+      "limit_display": "min BBB",
+      "minimum_value": "BBB",
+      "maximum_value": null,
+      "status": "BREACH",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 9,
+          "instrument_id": "COR-05",
+          "instrument_name": "Marina Bay Resorts 4.0% 2028",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Marina Bay Resorts Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "downgraded_from": "BBB-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 10,
+          "instrument_id": "HY-01",
+          "instrument_name": "APAC Yield 5.5% 2027",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Garuda Energy Tbk",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "modified_duration": 3.0,
+          "weight_pct": 5.0
+        },
+        {
+          "row": 11,
+          "instrument_id": "HY-02",
+          "instrument_name": "APAC Yield 6.0% 2026",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "Siam Petro PCL",
+          "issuer_type": "corporate",
+          "credit_rating": "BB-",
+          "modified_duration": 3.0,
+          "weight_pct": 4.0
+        }
+      ],
+      "worst_rating": "BB"
+    }
+  ],
+  "skipped": [
+    {
+      "rule_id": "5cb088c4-3f7",
+      "rule_name": "Hedge Funds2 emerging manager allocation range",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "a4828129-089",
+      "rule_name": "Private Equity emerging manager allocation range",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "454da0d6-b6e",
+      "rule_name": "Real Estate emerging manager allocation range",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "1b3d8757-261",
+      "rule_name": "Fixed Income emerging manager allocation range",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "cd656a5f-d24",
+      "rule_name": "Global Equities emerging manager allocation range",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "b6805a33-66d",
+      "rule_name": "Cash strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "799e88c2-1bf",
+      "rule_name": "Diversified Hedge Fund Portfolio strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "f72bba48-bc6",
+      "rule_name": "TIPS strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "1c07b8d1-e5f",
+      "rule_name": "Infrastructure strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "16db2968-201",
+      "rule_name": "Illiquid Credit strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "f3305a63-ee8",
+      "rule_name": "Bank Loans strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "f477acf9-3df",
+      "rule_name": "Opportunistic Real Estate strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "57a28c32-421",
+      "rule_name": "Investment Grade Bonds strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "fc30d22b-b3a",
+      "rule_name": "Risk Reducing & Mitigating strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "7c370c14-aef",
+      "rule_name": "Natural Resources/Commodities strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "c7b77cd4-ce0",
+      "rule_name": "Core & Value-Added Real Estate strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "58de09a9-dad",
+      "rule_name": "Real Assets & Inflation Hedges strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "fe862546-13d",
+      "rule_name": "Emerging Market Debt strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "86168425-ca3",
+      "rule_name": "Credit-Oriented Fixed Income strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "b192b4e2-4d2",
+      "rule_name": "Private Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "796a46b0-748",
+      "rule_name": "Global Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "6374b36e-605",
+      "rule_name": "Growth strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": "e2adfe3e-2b0",
+      "rule_name": "Strategic asset allocation rebalancing",
+      "rule_type": "rebalancing_rule",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "not evaluable from holdings"
+    }
+  ]
+}

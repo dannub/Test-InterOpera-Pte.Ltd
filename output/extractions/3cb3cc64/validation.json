@@ -1,0 +1,371 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "shortterminvestmentpolicy_template.pdf",
+    "rules_in_scope": 11,
+    "evaluated": 3,
+    "passed": 2,
+    "breached": 1,
+    "warnings": 0,
+    "skipped": 8,
+    "all_pass": false
+  },
+  "results": [
+    {
+      "rule_id": null,
+      "rule_name": "Maximum portfolio duration",
+      "rule_type": "duration_limit",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Maximum portfolio duration",
+      "computed_value": "4.04 years",
+      "limit_display": "max 12 months",
+      "minimum_value": null,
+      "maximum_value": 12.0,
+      "status": "PASS",
+      "pass": true,
+      "contributing_positions": [
+        {
+          "row": 2,
+          "instrument_id": "SGS-01",
+          "instrument_name": "SGS 2.5% 2030",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 20000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 20.0
+        },
+        {
+          "row": 3,
+          "instrument_id": "SGS-02",
+          "instrument_name": "SGS 3.0% 2034",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 15000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 15.0
+        },
+        {
+          "row": 4,
+          "instrument_id": "MAS-01",
+          "instrument_name": "MAS Bill 12W",
+          "asset_class": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Monetary Authority of Singapore",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 0.3,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 5,
+          "instrument_id": "COR-01",
+          "instrument_name": "Changi Logistics 3.2% 2029",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Changi Logistics Pte Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB+",
+          "modified_duration": 4.5,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 6,
+          "instrument_id": "COR-02",
+          "instrument_name": "Lion City Bank 3.5% 2031",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Lion City Bank",
+          "issuer_type": "corporate",
+          "credit_rating": "A-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 9,
+          "instrument_id": "COR-05",
+          "instrument_name": "Marina Bay Resorts 4.0% 2028",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Marina Bay Resorts Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "downgraded_from": "BBB-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 10,
+          "instrument_id": "HY-01",
+          "instrument_name": "APAC Yield 5.5% 2027",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Garuda Energy Tbk",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "modified_duration": 3.0,
+          "weight_pct": 5.0
+        },
+        {
+          "row": 11,
+          "instrument_id": "HY-02",
+          "instrument_name": "APAC Yield 6.0% 2026",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "Siam Petro PCL",
+          "issuer_type": "corporate",
+          "credit_rating": "BB-",
+          "modified_duration": 3.0,
+          "weight_pct": 4.0
+        },
+        {
+          "row": 12,
+          "instrument_id": "FX-01",
+          "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+          "asset_class": "Foreign Currency Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Pacific Telecom Corp",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB",
+          "modified_duration": 4.0,
+          "weight_pct": 5.0
+        },
+        {
+          "row": 13,
+          "instrument_id": "SC-01",
+          "instrument_name": "AAA ABS Series 2024-1",
+          "asset_class": "Structured Credit",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Harbour ABS Trust",
+          "issuer_type": "spv",
+          "credit_rating": "AAA",
+          "modified_duration": 2.5,
+          "weight_pct": 6.0
+        }
+      ]
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Corporate allocation limit",
+      "rule_type": "allocation_limit",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Investment Grade Corporate Bonds",
+      "computed_value": "33.0%",
+      "limit_display": "max 55%",
+      "minimum_value": null,
+      "maximum_value": 55.0,
+      "status": "PASS",
+      "pass": true,
+      "contributing_positions": [
+        {
+          "row": 5,
+          "instrument_id": "COR-01",
+          "instrument_name": "Changi Logistics 3.2% 2029",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Changi Logistics Pte Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB+",
+          "modified_duration": 4.5,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 6,
+          "instrument_id": "COR-02",
+          "instrument_name": "Lion City Bank 3.5% 2031",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Lion City Bank",
+          "issuer_type": "corporate",
+          "credit_rating": "A-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 9,
+          "instrument_id": "COR-05",
+          "instrument_name": "Marina Bay Resorts 4.0% 2028",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Marina Bay Resorts Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "downgraded_from": "BBB-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        }
+      ]
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Concentration limit per organization",
+      "rule_type": "issuer_concentration",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Largest corporate issuer",
+      "computed_value": "13.0%",
+      "limit_display": "max 5%",
+      "minimum_value": null,
+      "maximum_value": 5.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        }
+      ],
+      "issuer": "Redhill Holdings",
+      "issuer_scope": "corporate"
+    }
+  ],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "U.S. bank minimum total assets",
+      "rule_type": "counterparty_minimum_assets",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "requires counterparty \u2014 not in holdings CSV"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Foreign bank minimum total assets",
+      "rule_type": "counterparty_minimum_assets",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "requires counterparty \u2014 not in holdings CSV"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "U.S. allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Bank allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "ABS/MBS allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Illiquid securities limit (no active secondary market)",
+      "rule_type": "illiquid_asset_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Minimum commercial paper rating",
+      "rule_type": "credit_rating_limit",
+      "status": "INFO",
+      "pass": null,
+      "reason": "monitoring rule \u2014 not a numeric holdings limit",
+      "limit_display": "min P-1 / A-1"
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Minimum credit rating",
+      "rule_type": "credit_rating_limit",
+      "status": "INFO",
+      "pass": null,
+      "reason": "monitoring rule \u2014 not a numeric holdings limit",
+      "limit_display": "min P-1"
+    }
+  ]
+}

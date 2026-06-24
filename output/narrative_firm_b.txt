@@ -1,0 +1,13 @@
+Meridian Fixed Income Fund — Compliance Summary
+
+Portfolio allocation and risk metrics have been computed deterministically from holdings and fund guidelines. All figures below are sourced from the computation engine; no language model participated in numeric derivation.
+
+The portfolio has 3 breach(es):
+  • Cash & Cash Equivalents: 4.0% vs limit 5–25% (BREACH)
+  • Aggregate non-IG exposure: 21.0% vs limit max 20% (BREACH)
+  • Largest GRE issuer: 13.0% vs limit max 12% (BREACH)
+
+Metrics at limit:
+  • Largest single corporate issuer: 8.0%
+
+Aggregate non-investment-grade exposure stands at 21.0% against a limit of max 20%.

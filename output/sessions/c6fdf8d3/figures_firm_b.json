@@ -1,0 +1,778 @@
+[
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_cash_and_cash_equivalents"
+    ],
+    "figure": "allocation_cash_and_cash_equivalents",
+    "graph_path": "(AssetClass:Cash & Cash Equivalents)-[:HAS_LIMIT]->(AllocationLimit:Cash & Cash Equivalents limit)",
+    "limit": "5\u201325%",
+    "metric": "Cash & Cash Equivalents",
+    "raw_utilization": 80.0,
+    "raw_value": 4.0,
+    "section": "Allocation",
+    "status": "BREACH",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Cash & Cash Equivalents)<-[:SUMS]-(Position:CASH-01:SGD Cash)-[:BELONGS_TO]->(AssetClass:Cash & Cash Equivalents)-[:SOURCED_FROM]->(chunk_holdings_row_13)",
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_13",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "4.0%",
+        "weight_pct": 4.0
+      }
+    ],
+    "underlying_total_pct": 4.0,
+    "utilization": "8000 bps",
+    "value": "4.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_foreign_currency_bonds_hedged"
+    ],
+    "figure": "allocation_foreign_currency_bonds_hedged",
+    "graph_path": "(AssetClass:Foreign Currency Bonds (hedged))-[:HAS_LIMIT]->(AllocationLimit:Foreign Currency Bonds (hedged) limit)",
+    "limit": "max 20%",
+    "metric": "Foreign Currency Bonds (hedged)",
+    "raw_utilization": 25.0,
+    "raw_value": 5.0,
+    "section": "Allocation",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Foreign Currency Bonds (hedged))<-[:SUMS]-(Position:FX-01:USD IG Bond (hedged) 3.8% 2030)-[:BELONGS_TO]->(AssetClass:Foreign Currency Bonds (hedged))-[:SOURCED_FROM]->(chunk_holdings_row_11)",
+        "instrument_id": "FX-01",
+        "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+        "market_value_sgd": 5000000.0,
+        "source_chunk": "chunk_holdings_row_11",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "5.0%",
+        "weight_pct": 5.0
+      }
+    ],
+    "underlying_total_pct": 5.0,
+    "utilization": "2500 bps",
+    "value": "5.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_high_yield_bonds"
+    ],
+    "figure": "allocation_high_yield_bonds",
+    "graph_path": "(AssetClass:High Yield Bonds)-[:HAS_LIMIT]->(AllocationLimit:High Yield Bonds limit)",
+    "limit": "max 15%",
+    "metric": "High Yield Bonds",
+    "raw_utilization": 60.0,
+    "raw_value": 9.0,
+    "section": "Allocation",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:High Yield Bonds)<-[:SUMS]-(Position:HY-01:APAC Yield 5.5% 2027)-[:BELONGS_TO]->(AssetClass:High Yield Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_9)",
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027",
+        "market_value_sgd": 5000000.0,
+        "source_chunk": "chunk_holdings_row_9",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "5.0%",
+        "weight_pct": 5.0
+      },
+      {
+        "graph_path": "(Figure:High Yield Bonds)<-[:SUMS]-(Position:HY-02:APAC Yield 6.0% 2026)-[:BELONGS_TO]->(AssetClass:High Yield Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_10)",
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_10",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "4.0%",
+        "weight_pct": 4.0
+      }
+    ],
+    "underlying_total_pct": 9.0,
+    "utilization": "6000 bps",
+    "value": "9.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_investment_grade_corporate_bonds"
+    ],
+    "figure": "allocation_investment_grade_corporate_bonds",
+    "graph_path": "(AssetClass:Investment Grade Corporate Bonds)-[:HAS_LIMIT]->(AllocationLimit:Investment Grade Corporate Bonds limit)",
+    "limit": "10\u201350%",
+    "metric": "Investment Grade Corporate Bonds",
+    "raw_utilization": 66.0,
+    "raw_value": 33.0,
+    "section": "Allocation",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Investment Grade Corporate Bonds)<-[:SUMS]-(Position:COR-01:Changi Logistics 3.2% 2029)-[:BELONGS_TO]->(AssetClass:Investment Grade Corporate Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_4)",
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_4",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "8.0%",
+        "weight_pct": 8.0
+      },
+      {
+        "graph_path": "(Figure:Investment Grade Corporate Bonds)<-[:SUMS]-(Position:COR-03:Redhill Power 3.1% 2030)-[:BELONGS_TO]->(AssetClass:Investment Grade Corporate Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_6)",
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030",
+        "market_value_sgd": 7000000.0,
+        "source_chunk": "chunk_holdings_row_6",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "7.0%",
+        "weight_pct": 7.0
+      },
+      {
+        "graph_path": "(Figure:Investment Grade Corporate Bonds)<-[:SUMS]-(Position:COR-02:Lion City Bank 3.5% 2031)-[:BELONGS_TO]->(AssetClass:Investment Grade Corporate Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_5)",
+        "instrument_id": "COR-02",
+        "instrument_name": "Lion City Bank 3.5% 2031",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_5",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "6.0%",
+        "weight_pct": 6.0
+      },
+      {
+        "graph_path": "(Figure:Investment Grade Corporate Bonds)<-[:SUMS]-(Position:COR-04:Redhill Transport 3.0% 2032)-[:BELONGS_TO]->(AssetClass:Investment Grade Corporate Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_7)",
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_7",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "6.0%",
+        "weight_pct": 6.0
+      },
+      {
+        "graph_path": "(Figure:Investment Grade Corporate Bonds)<-[:SUMS]-(Position:COR-05:Marina Bay Resorts 4.0% 2028)-[:BELONGS_TO]->(AssetClass:Investment Grade Corporate Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_8)",
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_8",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "6.0%",
+        "weight_pct": 6.0
+      }
+    ],
+    "underlying_total_pct": 33.0,
+    "utilization": "6600 bps",
+    "value": "33.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_mas_bills"
+    ],
+    "figure": "allocation_mas_bills",
+    "graph_path": "(AssetClass:MAS Bills)-[:HAS_LIMIT]->(AllocationLimit:MAS Bills limit)",
+    "limit": "max 40%",
+    "metric": "MAS Bills",
+    "raw_utilization": 20.0,
+    "raw_value": 8.0,
+    "section": "Allocation",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:MAS Bills)<-[:SUMS]-(Position:MAS-01:MAS Bill 12W)-[:BELONGS_TO]->(AssetClass:MAS Bills)-[:SOURCED_FROM]->(chunk_holdings_row_3)",
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_3",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "8.0%",
+        "weight_pct": 8.0
+      }
+    ],
+    "underlying_total_pct": 8.0,
+    "utilization": "2000 bps",
+    "value": "8.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_singapore_government_securities"
+    ],
+    "figure": "allocation_singapore_government_securities",
+    "graph_path": "(AssetClass:Singapore Government Securities)-[:HAS_LIMIT]->(AllocationLimit:Singapore Government Securities limit)",
+    "limit": "20\u201360%",
+    "metric": "Singapore Government Securities",
+    "raw_utilization": 58.333333333333336,
+    "raw_value": 35.0,
+    "section": "Allocation",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Singapore Government Securities)<-[:SUMS]-(Position:SGS-01:SGS 2.5% 2030)-[:BELONGS_TO]->(AssetClass:Singapore Government Securities)-[:SOURCED_FROM]->(chunk_holdings_row_1)",
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030",
+        "market_value_sgd": 20000000.0,
+        "source_chunk": "chunk_holdings_row_1",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "20.0%",
+        "weight_pct": 20.0
+      },
+      {
+        "graph_path": "(Figure:Singapore Government Securities)<-[:SUMS]-(Position:SGS-02:SGS 3.0% 2034)-[:BELONGS_TO]->(AssetClass:Singapore Government Securities)-[:SOURCED_FROM]->(chunk_holdings_row_2)",
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034",
+        "market_value_sgd": 15000000.0,
+        "source_chunk": "chunk_holdings_row_2",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "15.0%",
+        "weight_pct": 15.0
+      }
+    ],
+    "underlying_total_pct": 35.0,
+    "utilization": "5833 bps",
+    "value": "35.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_structured_credit_abs_mbs"
+    ],
+    "figure": "allocation_structured_credit_abs_mbs",
+    "graph_path": "(AssetClass:Structured Credit (ABS/MBS))-[:HAS_LIMIT]->(AllocationLimit:Structured Credit (ABS/MBS) limit)",
+    "limit": "max 10%",
+    "metric": "Structured Credit (ABS/MBS)",
+    "raw_utilization": 60.0,
+    "raw_value": 6.0,
+    "section": "Allocation",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Structured Credit (ABS/MBS))<-[:SUMS]-(Position:SC-01:AAA ABS Series 2024-1)-[:BELONGS_TO]->(AssetClass:Structured Credit (ABS/MBS))-[:SOURCED_FROM]->(chunk_holdings_row_12)",
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_12",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "6.0%",
+        "weight_pct": 6.0
+      }
+    ],
+    "underlying_total_pct": 6.0,
+    "utilization": "6000 bps",
+    "value": "6.0%"
+  },
+  {
+    "computation_method": "non_ig.rating_based_with_fallen_angels",
+    "contributing_nodes": [
+      "pos_COR-05",
+      "pos_HY-01",
+      "pos_HY-02",
+      "pos_SC-01"
+    ],
+    "figure": "aggregate_non_ig_exposure",
+    "graph_path": "(Position:Marina Bay Resorts 4.0% 2028)-[:CONTRIBUTES_TO]->(Aggregate:non_ig)<-[:CONTRIBUTES_TO]-(Position:APAC Yield 5.5% 2027)",
+    "limit": "max 20%",
+    "metric": "Aggregate non-IG exposure",
+    "raw_utilization": 105.0,
+    "raw_value": 21.0,
+    "section": "Aggregate",
+    "status": "BREACH",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Aggregate non-IG exposure)<-[:SUMS]-(Position:COR-05:Marina Bay Resorts 4.0% 2028)-[:BELONGS_TO]->(AssetClass:Investment Grade Corporate Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_8)",
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_8",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "6.0%",
+        "weight_pct": 6.0
+      },
+      {
+        "graph_path": "(Figure:Aggregate non-IG exposure)<-[:SUMS]-(Position:SC-01:AAA ABS Series 2024-1)-[:BELONGS_TO]->(AssetClass:Structured Credit (ABS/MBS))-[:SOURCED_FROM]->(chunk_holdings_row_12)",
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_12",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "6.0%",
+        "weight_pct": 6.0
+      },
+      {
+        "graph_path": "(Figure:Aggregate non-IG exposure)<-[:SUMS]-(Position:HY-01:APAC Yield 5.5% 2027)-[:BELONGS_TO]->(AssetClass:High Yield Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_9)",
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027",
+        "market_value_sgd": 5000000.0,
+        "source_chunk": "chunk_holdings_row_9",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "5.0%",
+        "weight_pct": 5.0
+      },
+      {
+        "graph_path": "(Figure:Aggregate non-IG exposure)<-[:SUMS]-(Position:HY-02:APAC Yield 6.0% 2026)-[:BELONGS_TO]->(AssetClass:High Yield Bonds)-[:SOURCED_FROM]->(chunk_holdings_row_10)",
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_10",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "4.0%",
+        "weight_pct": 4.0
+      }
+    ],
+    "underlying_total_pct": 21.0,
+    "utilization": "10500 bps",
+    "value": "21.0%"
+  },
+  {
+    "computation_method": "max(issuer exposure) excluding government/GRE",
+    "contributing_nodes": [
+      "issuer_changi_logistics_pte_ltd"
+    ],
+    "figure": "largest_single_corporate_issuer",
+    "graph_path": "(Issuer:Changi Logistics Pte Ltd)-[:ISSUED_BY]<-(Position)-[:GOVERNS]->(ConcentrationCap:single_corporate)",
+    "limit": "max 8%",
+    "metric": "Largest single corporate issuer",
+    "raw_utilization": 100.0,
+    "raw_value": 8.0,
+    "section": "Concentration",
+    "status": "AT LIMIT",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Changi Logistics Pte Ltd)<-[:SUMS]-(Position:COR-01:Changi Logistics 3.2% 2029)-[:ISSUED_BY]->(Issuer:Changi Logistics Pte Ltd)-[:SOURCED_FROM]->(chunk_holdings_row_4)",
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_4",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "8.0%",
+        "weight_pct": 8.0
+      }
+    ],
+    "underlying_total_pct": 8.0,
+    "utilization": "10000 bps",
+    "value": "8.0%"
+  },
+  {
+    "computation_method": "concentration.gre_method=parent_issuer_group",
+    "contributing_nodes": [
+      "parent_redhill_holdings"
+    ],
+    "figure": "largest_gre_issuer",
+    "graph_path": "(ParentIssuer:Redhill Holdings)<-[:ROLLS_UP_TO]-(Issuer:Redhill Power Pte Ltd)<-[:ROLLS_UP_TO]-(Issuer:Redhill Transport Pte Ltd)-[:GOVERNS]->(ConcentrationCap:GRE)",
+    "limit": "max 12%",
+    "metric": "Largest GRE issuer",
+    "raw_utilization": 108.33333333333333,
+    "raw_value": 13.0,
+    "section": "Concentration",
+    "status": "BREACH",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Redhill Holdings)<-[:SUMS]-(Position:COR-03:Redhill Power 3.1% 2030)-[:ROLLS_UP_TO]->(ParentIssuer:Redhill Holdings)-[:SOURCED_FROM]->(chunk_holdings_row_6)",
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030",
+        "market_value_sgd": 7000000.0,
+        "source_chunk": "chunk_holdings_row_6",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "7.0%",
+        "weight_pct": 7.0
+      },
+      {
+        "graph_path": "(Figure:Redhill Holdings)<-[:SUMS]-(Position:COR-04:Redhill Transport 3.0% 2032)-[:ROLLS_UP_TO]->(ParentIssuer:Redhill Holdings)-[:SOURCED_FROM]->(chunk_holdings_row_7)",
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_7",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "6.0%",
+        "weight_pct": 6.0
+      }
+    ],
+    "underlying_total_pct": 13.0,
+    "utilization": "10833 bps",
+    "value": "13.0%"
+  },
+  {
+    "computation_method": "sum(SGS + MAS Bills + Cash) / NAV * 100",
+    "contributing_nodes": [
+      "ac_singapore_government_securities",
+      "ac_mas_bills",
+      "ac_cash_and_cash_equivalents"
+    ],
+    "figure": "liquid_assets_ratio",
+    "graph_path": "(AssetClass:Singapore Government Securities)-[:CONTRIBUTES_TO]->(LiquidityFloor:liquid_assets)<-[:CONTRIBUTES_TO]-(AssetClass:MAS Bills)<-[:CONTRIBUTES_TO]-(AssetClass:Cash & Cash Equivalents)",
+    "limit": "min 25%",
+    "metric": "Liquid assets ratio",
+    "raw_utilization": 188.0,
+    "raw_value": 47.0,
+    "section": "Liquidity",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Liquid assets ratio)<-[:SUMS]-(Position:SGS-01:SGS 2.5% 2030)-[:BELONGS_TO]->(AssetClass:Singapore Government Securities)-[:SOURCED_FROM]->(chunk_holdings_row_1)",
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030",
+        "market_value_sgd": 20000000.0,
+        "source_chunk": "chunk_holdings_row_1",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "20.0%",
+        "weight_pct": 20.0
+      },
+      {
+        "graph_path": "(Figure:Liquid assets ratio)<-[:SUMS]-(Position:SGS-02:SGS 3.0% 2034)-[:BELONGS_TO]->(AssetClass:Singapore Government Securities)-[:SOURCED_FROM]->(chunk_holdings_row_2)",
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034",
+        "market_value_sgd": 15000000.0,
+        "source_chunk": "chunk_holdings_row_2",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "15.0%",
+        "weight_pct": 15.0
+      },
+      {
+        "graph_path": "(Figure:Liquid assets ratio)<-[:SUMS]-(Position:MAS-01:MAS Bill 12W)-[:BELONGS_TO]->(AssetClass:MAS Bills)-[:SOURCED_FROM]->(chunk_holdings_row_3)",
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_3",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "8.0%",
+        "weight_pct": 8.0
+      },
+      {
+        "graph_path": "(Figure:Liquid assets ratio)<-[:SUMS]-(Position:CASH-01:SGD Cash)-[:BELONGS_TO]->(AssetClass:Cash & Cash Equivalents)-[:SOURCED_FROM]->(chunk_holdings_row_13)",
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_13",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "4.0%",
+        "weight_pct": 4.0
+      }
+    ],
+    "underlying_total_pct": 47.0,
+    "utilization": "18800 bps",
+    "value": "47.0%"
+  },
+  {
+    "computation_method": "sum(MV * modified_duration) / NAV",
+    "contributing_nodes": [
+      "SGS-01",
+      "SGS-02",
+      "MAS-01",
+      "COR-01",
+      "COR-02",
+      "COR-03",
+      "COR-04",
+      "COR-05",
+      "HY-01",
+      "HY-02",
+      "FX-01",
+      "SC-01",
+      "CASH-01"
+    ],
+    "figure": "portfolio_modified_duration",
+    "graph_path": "(RiskMetric:Modified Duration)-[:HAS_THRESHOLD]->(RiskThreshold:Modified Duration threshold)",
+    "limit": "2.0\u20136.5 yrs",
+    "metric": "Portfolio modified duration",
+    "raw_utilization": null,
+    "raw_value": 3.879,
+    "section": "Market risk",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:SGS-01)-[:SOURCED_FROM]->(chunk_holdings_row_1)",
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030 (dur 5.0 yrs \u2192 1.00 yrs)",
+        "market_value_sgd": 20000000.0,
+        "source_chunk": "chunk_holdings_row_1",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "1.0%",
+        "weight_pct": 1.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:SGS-02)-[:SOURCED_FROM]->(chunk_holdings_row_2)",
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034 (dur 5.0 yrs \u2192 0.75 yrs)",
+        "market_value_sgd": 15000000.0,
+        "source_chunk": "chunk_holdings_row_2",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.8%",
+        "weight_pct": 0.75
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:COR-01)-[:SOURCED_FROM]->(chunk_holdings_row_4)",
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029 (dur 4.5 yrs \u2192 0.36 yrs)",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_4",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.4%",
+        "weight_pct": 0.36
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:COR-03)-[:SOURCED_FROM]->(chunk_holdings_row_6)",
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030 (dur 4.5 yrs \u2192 0.32 yrs)",
+        "market_value_sgd": 7000000.0,
+        "source_chunk": "chunk_holdings_row_6",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.3%",
+        "weight_pct": 0.315
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:COR-02)-[:SOURCED_FROM]->(chunk_holdings_row_5)",
+        "instrument_id": "COR-02",
+        "instrument_name": "Lion City Bank 3.5% 2031 (dur 4.5 yrs \u2192 0.27 yrs)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_5",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.3%",
+        "weight_pct": 0.27
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:COR-04)-[:SOURCED_FROM]->(chunk_holdings_row_7)",
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032 (dur 4.5 yrs \u2192 0.27 yrs)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_7",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.3%",
+        "weight_pct": 0.27
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:COR-05)-[:SOURCED_FROM]->(chunk_holdings_row_8)",
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028 (dur 4.5 yrs \u2192 0.27 yrs)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_8",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.3%",
+        "weight_pct": 0.27
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:FX-01)-[:SOURCED_FROM]->(chunk_holdings_row_11)",
+        "instrument_id": "FX-01",
+        "instrument_name": "USD IG Bond (hedged) 3.8% 2030 (dur 4.0 yrs \u2192 0.20 yrs)",
+        "market_value_sgd": 5000000.0,
+        "source_chunk": "chunk_holdings_row_11",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.2%",
+        "weight_pct": 0.2
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:HY-01)-[:SOURCED_FROM]->(chunk_holdings_row_9)",
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027 (dur 3.0 yrs \u2192 0.15 yrs)",
+        "market_value_sgd": 5000000.0,
+        "source_chunk": "chunk_holdings_row_9",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.1%",
+        "weight_pct": 0.15
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:SC-01)-[:SOURCED_FROM]->(chunk_holdings_row_12)",
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1 (dur 2.5 yrs \u2192 0.15 yrs)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_12",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.1%",
+        "weight_pct": 0.15
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:HY-02)-[:SOURCED_FROM]->(chunk_holdings_row_10)",
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026 (dur 3.0 yrs \u2192 0.12 yrs)",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_10",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.1%",
+        "weight_pct": 0.12
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:MAS-01)-[:SOURCED_FROM]->(chunk_holdings_row_3)",
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W (dur 0.3 yrs \u2192 0.02 yrs)",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_3",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.0%",
+        "weight_pct": 0.024
+      },
+      {
+        "graph_path": "(Figure:Portfolio duration)<-[:WEIGHTED_SUM]-(Position:CASH-01)-[:SOURCED_FROM]->(chunk_holdings_row_13)",
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash (dur 0.0 yrs \u2192 0.00 yrs)",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_13",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.0%",
+        "weight_pct": 0.0
+      }
+    ],
+    "underlying_total_pct": 3.879,
+    "utilization": null,
+    "value": "3.88 yrs"
+  },
+  {
+    "computation_method": "sum(MV * modified_duration / 10000)",
+    "contributing_nodes": [
+      "SGS-01",
+      "SGS-02",
+      "MAS-01",
+      "COR-01",
+      "COR-02",
+      "COR-03",
+      "COR-04",
+      "COR-05",
+      "HY-01",
+      "HY-02",
+      "FX-01",
+      "SC-01",
+      "CASH-01"
+    ],
+    "figure": "portfolio_dv01",
+    "graph_path": "(RiskMetric:Portfolio DV01)-[:HAS_THRESHOLD]->(RiskThreshold:Portfolio DV01 threshold)",
+    "limit": "max 85,000",
+    "metric": "Portfolio DV01",
+    "raw_utilization": 45.63529411764706,
+    "raw_value": 38790.0,
+    "section": "Market risk",
+    "status": "OK",
+    "underlying_positions": [
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:SGS-01)-[:SOURCED_FROM]->(chunk_holdings_row_1)",
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030 (DV01 SGD 10,000)",
+        "market_value_sgd": 20000000.0,
+        "source_chunk": "chunk_holdings_row_1",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "10000.0%",
+        "weight_pct": 10000.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:SGS-02)-[:SOURCED_FROM]->(chunk_holdings_row_2)",
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034 (DV01 SGD 7,500)",
+        "market_value_sgd": 15000000.0,
+        "source_chunk": "chunk_holdings_row_2",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "7500.0%",
+        "weight_pct": 7500.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:COR-01)-[:SOURCED_FROM]->(chunk_holdings_row_4)",
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029 (DV01 SGD 3,600)",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_4",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "3600.0%",
+        "weight_pct": 3600.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:COR-03)-[:SOURCED_FROM]->(chunk_holdings_row_6)",
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030 (DV01 SGD 3,150)",
+        "market_value_sgd": 7000000.0,
+        "source_chunk": "chunk_holdings_row_6",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "3150.0%",
+        "weight_pct": 3150.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:COR-02)-[:SOURCED_FROM]->(chunk_holdings_row_5)",
+        "instrument_id": "COR-02",
+        "instrument_name": "Lion City Bank 3.5% 2031 (DV01 SGD 2,700)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_5",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "2700.0%",
+        "weight_pct": 2700.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:COR-04)-[:SOURCED_FROM]->(chunk_holdings_row_7)",
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032 (DV01 SGD 2,700)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_7",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "2700.0%",
+        "weight_pct": 2700.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:COR-05)-[:SOURCED_FROM]->(chunk_holdings_row_8)",
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028 (DV01 SGD 2,700)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_8",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "2700.0%",
+        "weight_pct": 2700.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:FX-01)-[:SOURCED_FROM]->(chunk_holdings_row_11)",
+        "instrument_id": "FX-01",
+        "instrument_name": "USD IG Bond (hedged) 3.8% 2030 (DV01 SGD 2,000)",
+        "market_value_sgd": 5000000.0,
+        "source_chunk": "chunk_holdings_row_11",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "2000.0%",
+        "weight_pct": 2000.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:HY-01)-[:SOURCED_FROM]->(chunk_holdings_row_9)",
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027 (DV01 SGD 1,500)",
+        "market_value_sgd": 5000000.0,
+        "source_chunk": "chunk_holdings_row_9",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "1500.0%",
+        "weight_pct": 1500.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:SC-01)-[:SOURCED_FROM]->(chunk_holdings_row_12)",
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1 (DV01 SGD 1,500)",
+        "market_value_sgd": 6000000.0,
+        "source_chunk": "chunk_holdings_row_12",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "1500.0%",
+        "weight_pct": 1500.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:HY-02)-[:SOURCED_FROM]->(chunk_holdings_row_10)",
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026 (DV01 SGD 1,200)",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_10",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "1200.0%",
+        "weight_pct": 1200.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:MAS-01)-[:SOURCED_FROM]->(chunk_holdings_row_3)",
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W (DV01 SGD 240)",
+        "market_value_sgd": 8000000.0,
+        "source_chunk": "chunk_holdings_row_3",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "240.0%",
+        "weight_pct": 240.0
+      },
+      {
+        "graph_path": "(Figure:Portfolio DV01)<-[:SUMS]-(Position:CASH-01)-[:SOURCED_FROM]->(chunk_holdings_row_13)",
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash (DV01 SGD 0)",
+        "market_value_sgd": 4000000.0,
+        "source_chunk": "chunk_holdings_row_13",
+        "source_doc": "sample_holdings.csv",
+        "weight_display": "0.0%",
+        "weight_pct": 0.0
+      }
+    ],
+    "underlying_total_pct": 38790.0,
+    "utilization": "4563 bps",
+    "value": "SGD 38,790 / bp"
+  }
+]

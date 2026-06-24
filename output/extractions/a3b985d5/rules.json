@@ -1,0 +1,1194 @@
+{
+  "rules": [
+    {
+      "rule_name": "Minimum investment grade bond rating",
+      "rule_category": "Credit Risk",
+      "description": "typically rated \u201cBBB\u201d or above by rating",
+      "metric_type": "minimum_rating",
+      "required_fields": [
+        "credit_rating",
+        "security_id"
+      ],
+      "calculation_method": "credit_rating >= floor at purchase",
+      "minimum_value": "BBB",
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 11,
+      "source_paragraph": "typically rated \u201cBBB\u201d or above by rating",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "credit_rating_limit",
+      "library_match": "credit_rating_limit",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.bbb_rating_floor",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Strategic asset allocation rebalancing",
+      "rule_category": "Operational Rule",
+      "description": "rebalances the Fund\u2019s portfolio in accordance with established guidelines and procedures to adhere to its \napproved strategic asset allocation, consistent with the Fund\u2019s stated Investment Beliefs",
+      "metric_type": "rebalancing_frequency",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "target_value"
+      ],
+      "calculation_method": "review allocation vs band at monitoring_frequency",
+      "minimum_value": null,
+      "maximum_value": null,
+      "target_value": null,
+      "subject": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 11,
+      "source_paragraph": "rebalances the Fund\u2019s portfolio in accordance with established guidelines and procedures to adhere to its \napproved strategic asset allocation, consistent with the Fund\u2019s stated Investment Beliefs",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "NOT_EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "rebalancing_rule",
+      "library_match": "rebalancing_rule",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.rebalancing_policy",
+      "match_method": "regex",
+      "missing_fields": [
+        "minimum_value_or_maximum_value"
+      ],
+      "gap_notes": [
+        "Operational/reporting rule \u2014 may require non-holdings data"
+      ]
+    },
+    {
+      "rule_name": "Growth strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Growth: target 47%, range +/- 7%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "40%",
+      "maximum_value": "54%",
+      "target_value": "47%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Growth 47.0 +/- 7",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Global Equity strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Global Equity: target 35%, range +/- 7%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "28%",
+      "maximum_value": "42%",
+      "target_value": "35%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Global Equity 35.0 +/- 7",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Private Equity strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Private Equity: target 10%, range +/- 3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "7%",
+      "maximum_value": "13%",
+      "target_value": "10%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Private Equity 10.0 +/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Credit-Oriented Fixed Income strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Credit-Oriented Fixed Income: target 12%, range +/- 3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "9%",
+      "maximum_value": "15%",
+      "target_value": "12%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Credit-Oriented Fixed Income 12.0 +/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "High Yield Bonds strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "High Yield Bonds: target 3%, range +/- 3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "6%",
+      "target_value": "3%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "High Yield Bonds 3.0 +/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Emerging Market Debt strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Emerging Market Debt: target 2%, range +/- 2%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "4%",
+      "target_value": "2%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Emerging Market Debt 2.0 +/- 2",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Real Assets & Inflation Hedges strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Real Assets & Inflation Hedges: target 17%, range +/- 3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "14%",
+      "maximum_value": "20%",
+      "target_value": "17%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Real Assets & Inflation Hedges 17.0 +/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Core & Value-Added Real Estate strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Core & Value-Added Real Estate: target 7%, range +/- 3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "4%",
+      "maximum_value": "10%",
+      "target_value": "7%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Core & Value-Added Real Estate 7.0 +/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Natural Resources/Commodities strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Natural Resources/Commodities: target 4%, range +/- 2%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "2%",
+      "maximum_value": "6%",
+      "target_value": "4%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Natural Resources/Commodities 4.0 +/- 2",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Risk Reducing & Mitigating strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Risk Reducing & Mitigating: target 24%, range +/- 6%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "18%",
+      "maximum_value": "30%",
+      "target_value": "24%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Risk Reducing & Mitigating 24.0 +/- 6",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Investment Grade Bonds strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Investment Grade Bonds: target 19%, range +/- 6%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "13%",
+      "maximum_value": "25%",
+      "target_value": "19%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Investment Grade Bonds 19.0 +/- 6",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_symmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Opportunistic Real Estate strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Opportunistic Real Estate: target 2%, range +1%/-2%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "3%",
+      "target_value": "2%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Opportunistic Real Estate 2.0 +1/- 2",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_asymmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Bank Loans strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Bank Loans: target 4%, range +2%/-4%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "6%",
+      "target_value": "4%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Bank Loans 4.0 +2/- 4",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_asymmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Illiquid Credit strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Illiquid Credit: target 3%, range +2%/-3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "5%",
+      "target_value": "3%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Illiquid Credit 3.0 +2/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_asymmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Infrastructure strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Infrastructure: target 3%, range +1%/-3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "4%",
+      "target_value": "3%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Infrastructure 3.0 +1/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_asymmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "TIPS strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "TIPS: target 3%, range +2%/-3%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "5%",
+      "target_value": "3%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "TIPS 3.0 +2/- 3",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_asymmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Diversified Hedge Fund Portfolio strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Diversified Hedge Fund Portfolio: target 4%, range +2%/-4%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "6%",
+      "target_value": "4%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Diversified Hedge Fund Portfolio 4.0 +2/- 4",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_asymmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Cash strategic allocation band",
+      "rule_category": "Allocation Limit",
+      "description": "Cash: target 1%, range +2%/-1%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav",
+        "target_value"
+      ],
+      "calculation_method": "min <= weight <= max; monitor vs target_value",
+      "minimum_value": "0%",
+      "maximum_value": "3%",
+      "target_value": "1%",
+      "subject": null,
+      "units": "% of fund",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 19,
+      "source_paragraph": "Cash 1.0 +2/- 1",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_band",
+      "library_match": "allocation_band",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.alloc_asymmetric",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": [
+        "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+      ]
+    },
+    {
+      "rule_name": "Global Equities emerging manager allocation range",
+      "rule_category": "Allocation Limit",
+      "description": "Global Equities: minimum 0%, maximum 5% for emerging managers",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": "0%",
+      "maximum_value": "5%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of asset class",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 66,
+      "source_paragraph": "Global Equities 0% 5%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.emerging_manager_range",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Fixed Income emerging manager allocation range",
+      "rule_category": "Allocation Limit",
+      "description": "Fixed Income: minimum 0%, maximum 4% for emerging managers",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": "0%",
+      "maximum_value": "4%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of asset class",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 66,
+      "source_paragraph": "Fixed Income 0% 4%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.emerging_manager_range",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Real Estate emerging manager allocation range",
+      "rule_category": "Allocation Limit",
+      "description": "Real Estate: minimum 0%, maximum 20% for emerging managers",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": "0%",
+      "maximum_value": "20%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of asset class",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 66,
+      "source_paragraph": "Real Estate 0% 20%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.emerging_manager_range",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Private Equity emerging manager allocation range",
+      "rule_category": "Allocation Limit",
+      "description": "Private Equity: minimum 0%, maximum 7% for emerging managers",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": "0%",
+      "maximum_value": "7%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of asset class",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 66,
+      "source_paragraph": "Private Equity 0% 7%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.emerging_manager_range",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Hedge Funds2 emerging manager allocation range",
+      "rule_category": "Allocation Limit",
+      "description": "Hedge Funds2: minimum 0%, maximum 10% for emerging managers",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": "0%",
+      "maximum_value": "10%",
+      "target_value": null,
+      "subject": null,
+      "units": "% of asset class",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 66,
+      "source_paragraph": "Hedge Funds2 0% 10%",
+      "status": "EXTRACTED",
+      "confidence": 0.97,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.95,
+      "parser_id": "pension_ips_parser",
+      "pattern_id": "pension.emerging_manager_range",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    }
+  ],
+  "gap_analysis": {
+    "summary": {
+      "evaluable": 6,
+      "partial": 18,
+      "not_evaluable": 1
+    },
+    "rules": [
+      {
+        "rule_name": "Minimum investment grade bond rating",
+        "rule_type": "credit_rating_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 11
+      },
+      {
+        "rule_name": "Strategic asset allocation rebalancing",
+        "rule_type": "rebalancing_rule",
+        "evaluation_status": "NOT_EVALUATABLE",
+        "missing_fields": [
+          "minimum_value_or_maximum_value"
+        ],
+        "gap_notes": [
+          "Operational/reporting rule \u2014 may require non-holdings data"
+        ],
+        "source_page": 11
+      },
+      {
+        "rule_name": "Growth strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Global Equity strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Private Equity strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Credit-Oriented Fixed Income strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "High Yield Bonds strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Emerging Market Debt strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Real Assets & Inflation Hedges strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Core & Value-Added Real Estate strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Natural Resources/Commodities strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Risk Reducing & Mitigating strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Investment Grade Bonds strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Opportunistic Real Estate strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Bank Loans strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Illiquid Credit strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Infrastructure strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "TIPS strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Diversified Hedge Fund Portfolio strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Cash strategic allocation band",
+        "rule_type": "allocation_band",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [],
+        "gap_notes": [
+          "Strategic allocation band \u2014 min/target/max; breach only outside band range"
+        ],
+        "source_page": 19
+      },
+      {
+        "rule_name": "Global Equities emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 66
+      },
+      {
+        "rule_name": "Fixed Income emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 66
+      },
+      {
+        "rule_name": "Real Estate emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 66
+      },
+      {
+        "rule_name": "Private Equity emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 66
+      },
+      {
+        "rule_name": "Hedge Funds2 emerging manager allocation range",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 66
+      }
+    ]
+  },
+  "meta": {
+    "mode": "deterministic",
+    "engine": "regex + pattern_registry + rule_library",
+    "document": "invest_policy_stmt_031921.pdf",
+    "scope": "portfolio",
+    "total_rules": 25,
+    "parser_candidates": 26,
+    "library_matched": 26,
+    "candidates_pending_validation": 25,
+    "evaluable": 6,
+    "partial": 18,
+    "not_evaluable": 1,
+    "excluded_count": 1,
+    "excluded_sample": [
+      {
+        "rule_name": "Actuarial return performance objective",
+        "rule_category": "Operational Rule",
+        "exclusion_reason": "actuarial/pension keyword: 'actuarial'",
+        "source_page": 11
+      }
+    ],
+    "rejected_count": 0,
+    "rejected_sample": [],
+    "library_stats": {
+      "rule_types": 33,
+      "library_examples": 53,
+      "approved_rules": 1,
+      "graph_nodes": 5,
+      "graph_edges": 4
+    },
+    "warnings": [
+      "Filtered 1 non-portfolio rules. 25 holdings rules kept."
+    ]
+  }
+}

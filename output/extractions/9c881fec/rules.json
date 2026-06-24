@@ -1,0 +1,367 @@
+{
+  "rules": [
+    {
+      "rule_name": "U.S. allocation limit",
+      "rule_category": "Allocation Limit",
+      "description": "U.S. 95%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "95%",
+      "units": "% of total portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 7,
+      "source_paragraph": "U.S. 95%",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.59,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.category_max",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Corporate allocation limit",
+      "rule_category": "Allocation Limit",
+      "description": "Corporate 55%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "55%",
+      "units": "% of total portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 7,
+      "source_paragraph": "Corporate 55%",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.59,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.category_max",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Bank allocation limit",
+      "rule_category": "Allocation Limit",
+      "description": "Bank 95%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "95%",
+      "units": "% of total portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 7,
+      "source_paragraph": "Bank 95%",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.59,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.category_max",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "ABS/MBS allocation limit",
+      "rule_category": "Allocation Limit",
+      "description": "ABS/MBS 50%",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "50%",
+      "units": "% of total portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 7,
+      "source_paragraph": "ABS/MBS 50%",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.59,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.category_max",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Portfolio liquidity limit",
+      "rule_category": "Liquidity Risk",
+      "description": "No more than 25 percent of the portfolio may be invested in securities",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(cash_and_short_term market_value) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "25%",
+      "units": "% of portfolio",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "No more than 25 percent of the portfolio may be invested in securities",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "liquidity_limit",
+      "library_match": "liquidity_limit",
+      "library_confidence": 0.59,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.liquidity_percent",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Concentration limit per organization",
+      "rule_category": "Concentration Limit",
+      "description": "5% limit per organization",
+      "metric_type": "issuer_concentration",
+      "required_fields": [
+        "issuer",
+        "parent_issuer",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by issuer_or_group) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": "5%",
+      "units": "% per organization",
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 7,
+      "source_paragraph": "5% limit per organization",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "EVALUATABLE",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "issuer_concentration",
+      "library_match": "issuer_concentration",
+      "library_confidence": 0.59,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.concentration_org",
+      "match_method": "regex",
+      "missing_fields": [],
+      "gap_notes": []
+    },
+    {
+      "rule_name": "Minimum commercial paper rating",
+      "rule_category": "Credit Risk",
+      "description": "commercial paper rating of P-1 or better",
+      "metric_type": "minimum_rating",
+      "required_fields": null,
+      "calculation_method": null,
+      "minimum_value": "P-1 / A-1",
+      "maximum_value": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 7,
+      "source_paragraph": "commercial paper rating of P-1 or better",
+      "status": "EXTRACTED",
+      "confidence": 1.0,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic",
+      "validation_status": "CANDIDATE",
+      "rule_type": null,
+      "library_match": null,
+      "library_confidence": null,
+      "parser_id": "policy_template_parser",
+      "pattern_id": "template.cp_rating_floor",
+      "match_method": "regex",
+      "missing_fields": [
+        "required_fields",
+        "calculation_method"
+      ],
+      "gap_notes": [
+        "No rule_type matched in ontology \u2014 review classification"
+      ]
+    },
+    {
+      "rule_name": "Portfolio exposure limit",
+      "rule_category": "Allocation Limit",
+      "description": "No more than 25 percent of the portfolio may be invested in securities",
+      "metric_type": "nav_percentage",
+      "required_fields": [
+        "asset_class",
+        "market_value",
+        "nav"
+      ],
+      "calculation_method": "sum(market_value by asset_class) / nav * 100",
+      "minimum_value": null,
+      "maximum_value": null,
+      "units": null,
+      "breach_action": null,
+      "monitoring_frequency": null,
+      "source_page": 6,
+      "source_paragraph": "No more than 25 percent of the portfolio may be invested in securities",
+      "status": "EXTRACTED",
+      "confidence": 0.79,
+      "evaluation_status": "PARTIAL",
+      "extraction_method": "deterministic+library",
+      "validation_status": "CANDIDATE",
+      "rule_type": "allocation_limit",
+      "library_match": "allocation_limit",
+      "library_confidence": 0.58,
+      "parser_id": "prose_parser",
+      "pattern_id": "generic.no_more_than_percent",
+      "match_method": "regex",
+      "missing_fields": [
+        "minimum_value_or_maximum_value"
+      ],
+      "gap_notes": []
+    }
+  ],
+  "gap_analysis": {
+    "summary": {
+      "evaluable": 6,
+      "partial": 2,
+      "not_evaluable": 0
+    },
+    "rules": [
+      {
+        "rule_name": "U.S. allocation limit",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 7
+      },
+      {
+        "rule_name": "Corporate allocation limit",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 7
+      },
+      {
+        "rule_name": "Bank allocation limit",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 7
+      },
+      {
+        "rule_name": "ABS/MBS allocation limit",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 7
+      },
+      {
+        "rule_name": "Portfolio liquidity limit",
+        "rule_type": "liquidity_limit",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 6
+      },
+      {
+        "rule_name": "Concentration limit per organization",
+        "rule_type": "issuer_concentration",
+        "evaluation_status": "EVALUATABLE",
+        "missing_fields": [],
+        "gap_notes": [],
+        "source_page": 7
+      },
+      {
+        "rule_name": "Minimum commercial paper rating",
+        "rule_type": null,
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [
+          "required_fields",
+          "calculation_method"
+        ],
+        "gap_notes": [
+          "No rule_type matched in ontology \u2014 review classification"
+        ],
+        "source_page": 7
+      },
+      {
+        "rule_name": "Portfolio exposure limit",
+        "rule_type": "allocation_limit",
+        "evaluation_status": "PARTIAL",
+        "missing_fields": [
+          "minimum_value_or_maximum_value"
+        ],
+        "gap_notes": [],
+        "source_page": 6
+      }
+    ]
+  },
+  "meta": {
+    "mode": "deterministic",
+    "engine": "regex + pattern_registry + rule_library",
+    "document": "shortterminvestmentpolicy_template.pdf",
+    "scope": "all",
+    "total_rules": 8,
+    "parser_candidates": 8,
+    "library_matched": 7,
+    "candidates_pending_validation": 8,
+    "evaluable": 6,
+    "partial": 2,
+    "not_evaluable": 0,
+    "excluded_count": 0,
+    "excluded_sample": [],
+    "library_stats": {
+      "rule_types": 10,
+      "library_examples": 25,
+      "approved_rules": 1,
+      "graph_nodes": 5,
+      "graph_edges": 4
+    },
+    "warnings": []
+  }
+}

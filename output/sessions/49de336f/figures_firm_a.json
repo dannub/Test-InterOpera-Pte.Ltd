@@ -1,0 +1,237 @@
+[
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_cash_and_cash_equivalents"
+    ],
+    "figure": "allocation_cash_and_cash_equivalents",
+    "graph_path": "(AssetClass:Cash & Cash Equivalents)-[:HAS_LIMIT]->(AllocationLimit:Cash & Cash Equivalents limit)",
+    "limit": "5\u201325%",
+    "metric": "Cash & Cash Equivalents",
+    "raw_utilization": 80.0,
+    "raw_value": 4.0,
+    "section": "Allocation",
+    "status": "BREACH",
+    "utilization": "80.0%",
+    "value": "4.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_foreign_currency_bonds_hedged"
+    ],
+    "figure": "allocation_foreign_currency_bonds_hedged",
+    "graph_path": "(AssetClass:Foreign Currency Bonds (hedged))-[:HAS_LIMIT]->(AllocationLimit:Foreign Currency Bonds (hedged) limit)",
+    "limit": "max 20%",
+    "metric": "Foreign Currency Bonds (hedged)",
+    "raw_utilization": 25.0,
+    "raw_value": 5.0,
+    "section": "Allocation",
+    "status": "OK",
+    "utilization": "25.0%",
+    "value": "5.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_high_yield_bonds"
+    ],
+    "figure": "allocation_high_yield_bonds",
+    "graph_path": "(AssetClass:High Yield Bonds)-[:HAS_LIMIT]->(AllocationLimit:High Yield Bonds limit)",
+    "limit": "max 15%",
+    "metric": "High Yield Bonds",
+    "raw_utilization": 60.0,
+    "raw_value": 9.0,
+    "section": "Allocation",
+    "status": "OK",
+    "utilization": "60.0%",
+    "value": "9.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_investment_grade_corporate_bonds"
+    ],
+    "figure": "allocation_investment_grade_corporate_bonds",
+    "graph_path": "(AssetClass:Investment Grade Corporate Bonds)-[:HAS_LIMIT]->(AllocationLimit:Investment Grade Corporate Bonds limit)",
+    "limit": "10\u201350%",
+    "metric": "Investment Grade Corporate Bonds",
+    "raw_utilization": 66.0,
+    "raw_value": 33.0,
+    "section": "Allocation",
+    "status": "OK",
+    "utilization": "66.0%",
+    "value": "33.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_mas_bills"
+    ],
+    "figure": "allocation_mas_bills",
+    "graph_path": "(AssetClass:MAS Bills)-[:HAS_LIMIT]->(AllocationLimit:MAS Bills limit)",
+    "limit": "max 40%",
+    "metric": "MAS Bills",
+    "raw_utilization": 20.0,
+    "raw_value": 8.0,
+    "section": "Allocation",
+    "status": "OK",
+    "utilization": "20.0%",
+    "value": "8.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_singapore_government_securities"
+    ],
+    "figure": "allocation_singapore_government_securities",
+    "graph_path": "(AssetClass:Singapore Government Securities)-[:HAS_LIMIT]->(AllocationLimit:Singapore Government Securities limit)",
+    "limit": "20\u201360%",
+    "metric": "Singapore Government Securities",
+    "raw_utilization": 58.333333333333336,
+    "raw_value": 35.0,
+    "section": "Allocation",
+    "status": "OK",
+    "utilization": "58.3%",
+    "value": "35.0%"
+  },
+  {
+    "computation_method": "sum(position.market_value) / NAV * 100 by asset class",
+    "contributing_nodes": [
+      "ac_structured_credit_abs_mbs"
+    ],
+    "figure": "allocation_structured_credit_abs_mbs",
+    "graph_path": "(AssetClass:Structured Credit (ABS/MBS))-[:HAS_LIMIT]->(AllocationLimit:Structured Credit (ABS/MBS) limit)",
+    "limit": "max 10%",
+    "metric": "Structured Credit (ABS/MBS)",
+    "raw_utilization": 60.0,
+    "raw_value": 6.0,
+    "section": "Allocation",
+    "status": "OK",
+    "utilization": "60.0%",
+    "value": "6.0%"
+  },
+  {
+    "computation_method": "non_ig.asset_class_membership",
+    "contributing_nodes": [
+      "ac_high_yield_bonds",
+      "ac_structured_credit_abs_mbs"
+    ],
+    "figure": "aggregate_non_ig_exposure",
+    "graph_path": "(AssetClass:High Yield Bonds)-[:CONTRIBUTES_TO]->(Aggregate:Aggregate non-IG exposure)",
+    "limit": "max 20%",
+    "metric": "Aggregate non-IG exposure",
+    "raw_utilization": 75.0,
+    "raw_value": 15.0,
+    "section": "Aggregate",
+    "status": "OK",
+    "utilization": "75.0%",
+    "value": "15.0%"
+  },
+  {
+    "computation_method": "max(issuer exposure) excluding government/GRE",
+    "contributing_nodes": [
+      "issuer_changi_logistics_pte_ltd"
+    ],
+    "figure": "largest_single_corporate_issuer",
+    "graph_path": "(Issuer:Changi Logistics Pte Ltd)-[:ISSUED_BY]<-(Position)-[:GOVERNS]->(ConcentrationCap:single_corporate)",
+    "limit": "max 8%",
+    "metric": "Largest single corporate issuer",
+    "raw_utilization": 100.0,
+    "raw_value": 8.0,
+    "section": "Concentration",
+    "status": "AT LIMIT",
+    "utilization": "100.0%",
+    "value": "8.0%"
+  },
+  {
+    "computation_method": "concentration.gre_method=per_issuer",
+    "contributing_nodes": [
+      "issuer_redhill_power_pte_ltd"
+    ],
+    "figure": "largest_gre_issuer",
+    "graph_path": "(Issuer:Redhill Power Pte Ltd)-[:GOVERNS]->(ConcentrationCap:GRE)",
+    "limit": "max 12%",
+    "metric": "Largest GRE issuer",
+    "raw_utilization": 58.333333333333336,
+    "raw_value": 7.000000000000001,
+    "section": "Concentration",
+    "status": "OK",
+    "utilization": "58.3%",
+    "value": "7.0%"
+  },
+  {
+    "computation_method": "sum(SGS + MAS Bills + Cash) / NAV * 100",
+    "contributing_nodes": [
+      "ac_singapore_government_securities",
+      "ac_mas_bills",
+      "ac_cash_and_cash_equivalents"
+    ],
+    "figure": "liquid_assets_ratio",
+    "graph_path": "(AssetClass:Singapore Government Securities)-[:CONTRIBUTES_TO]->(LiquidityFloor:liquid_assets)<-[:CONTRIBUTES_TO]-(AssetClass:MAS Bills)<-[:CONTRIBUTES_TO]-(AssetClass:Cash & Cash Equivalents)",
+    "limit": "min 25%",
+    "metric": "Liquid assets ratio",
+    "raw_utilization": 188.0,
+    "raw_value": 47.0,
+    "section": "Liquidity",
+    "status": "OK",
+    "utilization": "188.0%",
+    "value": "47.0%"
+  },
+  {
+    "computation_method": "sum(MV * modified_duration) / NAV",
+    "contributing_nodes": [
+      "SGS-01",
+      "SGS-02",
+      "MAS-01",
+      "COR-01",
+      "COR-02",
+      "COR-03",
+      "COR-04",
+      "COR-05",
+      "HY-01",
+      "HY-02",
+      "FX-01",
+      "SC-01",
+      "CASH-01"
+    ],
+    "figure": "portfolio_modified_duration",
+    "graph_path": "(RiskMetric:Modified Duration)-[:HAS_THRESHOLD]->(RiskThreshold:Modified Duration threshold)",
+    "limit": "2.0\u20136.5 yrs",
+    "metric": "Portfolio modified duration",
+    "raw_utilization": null,
+    "raw_value": 3.879,
+    "section": "Market risk",
+    "status": "OK",
+    "utilization": null,
+    "value": "3.88 yrs"
+  },
+  {
+    "computation_method": "sum(MV * modified_duration / 10000)",
+    "contributing_nodes": [
+      "SGS-01",
+      "SGS-02",
+      "MAS-01",
+      "COR-01",
+      "COR-02",
+      "COR-03",
+      "COR-04",
+      "COR-05",
+      "HY-01",
+      "HY-02",
+      "FX-01",
+      "SC-01",
+      "CASH-01"
+    ],
+    "figure": "portfolio_dv01",
+    "graph_path": "(RiskMetric:Portfolio DV01)-[:HAS_THRESHOLD]->(RiskThreshold:Portfolio DV01 threshold)",
+    "limit": "max 85,000",
+    "metric": "Portfolio DV01",
+    "raw_utilization": 45.63529411764706,
+    "raw_value": 38790.0,
+    "section": "Market risk",
+    "status": "OK",
+    "utilization": "45.6%",
+    "value": "SGD 38,790 / bp"
+  }
+]

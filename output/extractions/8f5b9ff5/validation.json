@@ -1,0 +1,1289 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "IPS-2023.pdf",
+    "rules_in_scope": 21,
+    "evaluated": 20,
+    "passed": 1,
+    "breached": 16,
+    "warnings": 3,
+    "skipped": 1,
+    "all_pass": false
+  },
+  "results": [
+    {
+      "rule_id": null,
+      "rule_name": "Global Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Global Equity (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "35% \u2013 51%",
+      "minimum_value": 35.0,
+      "maximum_value": 51.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Global Equity",
+        "rule_canonical": [
+          "global_equity"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Developed Market Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Developed Market Equity (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "27% \u2013 43%",
+      "minimum_value": 27.0,
+      "maximum_value": 43.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Developed Market Equity",
+        "rule_canonical": [
+          "developed_market_equity"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Emerging Market Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Emerging Market Equity (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "4% \u2013 12%",
+      "minimum_value": 4.0,
+      "maximum_value": 12.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Emerging Market Equity",
+        "rule_canonical": [
+          "emerging_market_equity"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Private Equity strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Private Equity (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "3% \u2013 11%",
+      "minimum_value": 3.0,
+      "maximum_value": 11.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Private Equity",
+        "rule_canonical": [
+          "private_equity"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Real Assets strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Real Assets (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "5% \u2013 15%",
+      "minimum_value": 5.0,
+      "maximum_value": 15.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Real Assets",
+        "rule_canonical": [
+          "real_assets"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Real Estate strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Real Estate (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "4.5% \u2013 12.5%",
+      "minimum_value": 4.5,
+      "maximum_value": 12.5,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Real Estate",
+        "rule_canonical": [
+          "real_assets",
+          "real_estate"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Infrastructure strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Infrastructure (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "0% \u2013 3.5%",
+      "minimum_value": 0.0,
+      "maximum_value": 3.5,
+      "status": "WARNING",
+      "pass": true,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Infrastructure",
+        "rule_canonical": [
+          "infrastructure",
+          "real_assets"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Timberland and Farmland strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Timberland and Farmland (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "0% \u2013 2%",
+      "minimum_value": 0.0,
+      "maximum_value": 2.0,
+      "status": "WARNING",
+      "pass": true,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Timberland and Farmland",
+        "rule_canonical": [
+          "infrastructure",
+          "real_assets"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Private Debt strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Private Debt (0% mapped exposure)",
+      "computed_value": "0.0%",
+      "limit_display": "0% \u2013 2%",
+      "minimum_value": 0.0,
+      "maximum_value": 2.0,
+      "status": "WARNING",
+      "pass": true,
+      "contributing_positions": [],
+      "mapping": {
+        "rule_asset_class": "Private Debt",
+        "rule_canonical": [
+          "private_debt"
+        ],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Fixed Income strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Fixed Income (Singapore Government Securities, Investment Grade Corporate Bonds, High Yield Bonds, MAS Bills, Structured Credit, Foreign Currency Bonds)",
+      "computed_value": "96.0%",
+      "limit_display": "31% \u2013 47%",
+      "minimum_value": 31.0,
+      "maximum_value": 47.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 2,
+          "instrument_id": "SGS-01",
+          "instrument_name": "SGS 2.5% 2030",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 20000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 20.0
+        },
+        {
+          "row": 3,
+          "instrument_id": "SGS-02",
+          "instrument_name": "SGS 3.0% 2034",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 15000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 15.0
+        },
+        {
+          "row": 5,
+          "instrument_id": "COR-01",
+          "instrument_name": "Changi Logistics 3.2% 2029",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Changi Logistics Pte Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB+",
+          "modified_duration": 4.5,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 6,
+          "instrument_id": "COR-02",
+          "instrument_name": "Lion City Bank 3.5% 2031",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Lion City Bank",
+          "issuer_type": "corporate",
+          "credit_rating": "A-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 9,
+          "instrument_id": "COR-05",
+          "instrument_name": "Marina Bay Resorts 4.0% 2028",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Marina Bay Resorts Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "downgraded_from": "BBB-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 10,
+          "instrument_id": "HY-01",
+          "instrument_name": "APAC Yield 5.5% 2027",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Garuda Energy Tbk",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "modified_duration": 3.0,
+          "weight_pct": 5.0
+        },
+        {
+          "row": 11,
+          "instrument_id": "HY-02",
+          "instrument_name": "APAC Yield 6.0% 2026",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "Siam Petro PCL",
+          "issuer_type": "corporate",
+          "credit_rating": "BB-",
+          "modified_duration": 3.0,
+          "weight_pct": 4.0
+        },
+        {
+          "row": 4,
+          "instrument_id": "MAS-01",
+          "instrument_name": "MAS Bill 12W",
+          "asset_class": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Monetary Authority of Singapore",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 0.3,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 13,
+          "instrument_id": "SC-01",
+          "instrument_name": "AAA ABS Series 2024-1",
+          "asset_class": "Structured Credit",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Harbour ABS Trust",
+          "issuer_type": "spv",
+          "credit_rating": "AAA",
+          "modified_duration": 2.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 12,
+          "instrument_id": "FX-01",
+          "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+          "asset_class": "Foreign Currency Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Pacific Telecom Corp",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB",
+          "modified_duration": 4.0,
+          "weight_pct": 5.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "Fixed Income",
+        "rule_canonical": [
+          "fixed_income"
+        ],
+        "matched_holdings_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds"
+        ],
+        "matched_holdings_canonical": [
+          "cash",
+          "cash_equivalent",
+          "corporate_bonds",
+          "fixed_income",
+          "foreign_currency_bonds",
+          "government_bonds",
+          "high_yield",
+          "investment_grade",
+          "non_core_bonds",
+          "non_investment_grade",
+          "securitized",
+          "sovereign_debt",
+          "structured_products"
+        ],
+        "unmapped_portfolio_classes": [
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 96.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Core Bods strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "US Core Bods (Singapore Government Securities, Investment Grade Corporate Bonds, MAS Bills)",
+      "computed_value": "76.0%",
+      "limit_display": "27% \u2013 43%",
+      "minimum_value": 27.0,
+      "maximum_value": 43.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 2,
+          "instrument_id": "SGS-01",
+          "instrument_name": "SGS 2.5% 2030",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 20000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 20.0
+        },
+        {
+          "row": 3,
+          "instrument_id": "SGS-02",
+          "instrument_name": "SGS 3.0% 2034",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 15000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 15.0
+        },
+        {
+          "row": 5,
+          "instrument_id": "COR-01",
+          "instrument_name": "Changi Logistics 3.2% 2029",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Changi Logistics Pte Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB+",
+          "modified_duration": 4.5,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 6,
+          "instrument_id": "COR-02",
+          "instrument_name": "Lion City Bank 3.5% 2031",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Lion City Bank",
+          "issuer_type": "corporate",
+          "credit_rating": "A-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 9,
+          "instrument_id": "COR-05",
+          "instrument_name": "Marina Bay Resorts 4.0% 2028",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Marina Bay Resorts Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "downgraded_from": "BBB-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 4,
+          "instrument_id": "MAS-01",
+          "instrument_name": "MAS Bill 12W",
+          "asset_class": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Monetary Authority of Singapore",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 0.3,
+          "weight_pct": 8.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "US Core Bods",
+        "rule_canonical": [
+          "corporate_bonds",
+          "government_bonds",
+          "investment_grade"
+        ],
+        "matched_holdings_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "MAS Bills"
+        ],
+        "matched_holdings_canonical": [
+          "cash",
+          "cash_equivalent",
+          "corporate_bonds",
+          "fixed_income",
+          "government_bonds",
+          "investment_grade",
+          "sovereign_debt"
+        ],
+        "unmapped_portfolio_classes": [
+          "High Yield Bonds",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 76.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Securitized strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "US Securitized (Structured Credit)",
+      "computed_value": "6.0%",
+      "limit_display": "7% \u2013 13%",
+      "minimum_value": 7.0,
+      "maximum_value": 13.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 13,
+          "instrument_id": "SC-01",
+          "instrument_name": "AAA ABS Series 2024-1",
+          "asset_class": "Structured Credit",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Harbour ABS Trust",
+          "issuer_type": "spv",
+          "credit_rating": "AAA",
+          "modified_duration": 2.5,
+          "weight_pct": 6.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "US Securitized",
+        "rule_canonical": [
+          "securitized",
+          "structured_products"
+        ],
+        "matched_holdings_classes": [
+          "Structured Credit"
+        ],
+        "matched_holdings_canonical": [
+          "fixed_income",
+          "securitized",
+          "structured_products"
+        ],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 6.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Treasuries strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "US Treasuries (Singapore Government Securities, MAS Bills)",
+      "computed_value": "43.0%",
+      "limit_display": "11% \u2013 17%",
+      "minimum_value": 11.0,
+      "maximum_value": 17.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 2,
+          "instrument_id": "SGS-01",
+          "instrument_name": "SGS 2.5% 2030",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 20000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 20.0
+        },
+        {
+          "row": 3,
+          "instrument_id": "SGS-02",
+          "instrument_name": "SGS 3.0% 2034",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 15000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 15.0
+        },
+        {
+          "row": 4,
+          "instrument_id": "MAS-01",
+          "instrument_name": "MAS Bill 12W",
+          "asset_class": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Monetary Authority of Singapore",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 0.3,
+          "weight_pct": 8.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "US Treasuries",
+        "rule_canonical": [
+          "government_bonds",
+          "sovereign_debt"
+        ],
+        "matched_holdings_classes": [
+          "Singapore Government Securities",
+          "MAS Bills"
+        ],
+        "matched_holdings_canonical": [
+          "cash",
+          "cash_equivalent",
+          "fixed_income",
+          "government_bonds",
+          "sovereign_debt"
+        ],
+        "unmapped_portfolio_classes": [
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 43.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Corporates strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "US Corporates (Investment Grade Corporate Bonds)",
+      "computed_value": "33.0%",
+      "limit_display": "7% \u2013 13%",
+      "minimum_value": 7.0,
+      "maximum_value": 13.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 5,
+          "instrument_id": "COR-01",
+          "instrument_name": "Changi Logistics 3.2% 2029",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Changi Logistics Pte Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB+",
+          "modified_duration": 4.5,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 6,
+          "instrument_id": "COR-02",
+          "instrument_name": "Lion City Bank 3.5% 2031",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Lion City Bank",
+          "issuer_type": "corporate",
+          "credit_rating": "A-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 7,
+          "instrument_id": "COR-03",
+          "instrument_name": "Redhill Power 3.1% 2030",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 7000000.0,
+          "issuer_name": "Redhill Power Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 7.0
+        },
+        {
+          "row": 8,
+          "instrument_id": "COR-04",
+          "instrument_name": "Redhill Transport 3.0% 2032",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Redhill Transport Pte Ltd",
+          "issuer_type": "GRE",
+          "parent_issuer": "Redhill Holdings",
+          "credit_rating": "A",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        },
+        {
+          "row": 9,
+          "instrument_id": "COR-05",
+          "instrument_name": "Marina Bay Resorts 4.0% 2028",
+          "asset_class": "Investment Grade Corporate Bonds",
+          "market_value_sgd": 6000000.0,
+          "issuer_name": "Marina Bay Resorts Ltd",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "downgraded_from": "BBB-",
+          "modified_duration": 4.5,
+          "weight_pct": 6.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "US Corporates",
+        "rule_canonical": [
+          "corporate_bonds",
+          "investment_grade"
+        ],
+        "matched_holdings_classes": [
+          "Investment Grade Corporate Bonds"
+        ],
+        "matched_holdings_canonical": [
+          "corporate_bonds",
+          "fixed_income",
+          "investment_grade"
+        ],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 33.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US Gov't Related strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "US Gov't Related (Singapore Government Securities, MAS Bills)",
+      "computed_value": "43.0%",
+      "limit_display": "0% \u2013 3%",
+      "minimum_value": 0.0,
+      "maximum_value": 3.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 2,
+          "instrument_id": "SGS-01",
+          "instrument_name": "SGS 2.5% 2030",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 20000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 20.0
+        },
+        {
+          "row": 3,
+          "instrument_id": "SGS-02",
+          "instrument_name": "SGS 3.0% 2034",
+          "asset_class": "Singapore Government Securities",
+          "market_value_sgd": 15000000.0,
+          "issuer_name": "Singapore Government",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 5.0,
+          "weight_pct": 15.0
+        },
+        {
+          "row": 4,
+          "instrument_id": "MAS-01",
+          "instrument_name": "MAS Bill 12W",
+          "asset_class": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Monetary Authority of Singapore",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 0.3,
+          "weight_pct": 8.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "US Gov't Related",
+        "rule_canonical": [
+          "government_bonds"
+        ],
+        "matched_holdings_classes": [
+          "Singapore Government Securities",
+          "MAS Bills"
+        ],
+        "matched_holdings_canonical": [
+          "cash",
+          "cash_equivalent",
+          "fixed_income",
+          "government_bonds",
+          "sovereign_debt"
+        ],
+        "unmapped_portfolio_classes": [
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 43.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Non Core Bonds strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Non Core Bonds (High Yield Bonds, Foreign Currency Bonds)",
+      "computed_value": "14.0%",
+      "limit_display": "1% \u2013 7%",
+      "minimum_value": 1.0,
+      "maximum_value": 7.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 10,
+          "instrument_id": "HY-01",
+          "instrument_name": "APAC Yield 5.5% 2027",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Garuda Energy Tbk",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "modified_duration": 3.0,
+          "weight_pct": 5.0
+        },
+        {
+          "row": 11,
+          "instrument_id": "HY-02",
+          "instrument_name": "APAC Yield 6.0% 2026",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "Siam Petro PCL",
+          "issuer_type": "corporate",
+          "credit_rating": "BB-",
+          "modified_duration": 3.0,
+          "weight_pct": 4.0
+        },
+        {
+          "row": 12,
+          "instrument_id": "FX-01",
+          "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+          "asset_class": "Foreign Currency Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Pacific Telecom Corp",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB",
+          "modified_duration": 4.0,
+          "weight_pct": 5.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "Non Core Bonds",
+        "rule_canonical": [
+          "emerging_market_debt",
+          "foreign_currency_bonds",
+          "high_yield",
+          "non_core_bonds"
+        ],
+        "matched_holdings_classes": [
+          "High Yield Bonds",
+          "Foreign Currency Bonds"
+        ],
+        "matched_holdings_canonical": [
+          "fixed_income",
+          "foreign_currency_bonds",
+          "high_yield",
+          "non_core_bonds",
+          "non_investment_grade"
+        ],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 14.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "US High Yield strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "US High Yield (High Yield Bonds)",
+      "computed_value": "9.0%",
+      "limit_display": "0% \u2013 4%",
+      "minimum_value": 0.0,
+      "maximum_value": 4.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 10,
+          "instrument_id": "HY-01",
+          "instrument_name": "APAC Yield 5.5% 2027",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Garuda Energy Tbk",
+          "issuer_type": "corporate",
+          "credit_rating": "BB",
+          "modified_duration": 3.0,
+          "weight_pct": 5.0
+        },
+        {
+          "row": 11,
+          "instrument_id": "HY-02",
+          "instrument_name": "APAC Yield 6.0% 2026",
+          "asset_class": "High Yield Bonds",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "Siam Petro PCL",
+          "issuer_type": "corporate",
+          "credit_rating": "BB-",
+          "modified_duration": 3.0,
+          "weight_pct": 4.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "US High Yield",
+        "rule_canonical": [
+          "high_yield",
+          "non_investment_grade"
+        ],
+        "matched_holdings_classes": [
+          "High Yield Bonds"
+        ],
+        "matched_holdings_canonical": [
+          "fixed_income",
+          "high_yield",
+          "non_core_bonds",
+          "non_investment_grade"
+        ],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 9.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "EMD Local Currency strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "EMD Local Currency (Foreign Currency Bonds)",
+      "computed_value": "5.0%",
+      "limit_display": "0% \u2013 4%",
+      "minimum_value": 0.0,
+      "maximum_value": 4.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 12,
+          "instrument_id": "FX-01",
+          "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+          "asset_class": "Foreign Currency Bonds",
+          "market_value_sgd": 5000000.0,
+          "issuer_name": "Pacific Telecom Corp",
+          "issuer_type": "corporate",
+          "credit_rating": "BBB",
+          "modified_duration": 4.0,
+          "weight_pct": 5.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "EMD Local Currency",
+        "rule_canonical": [
+          "emerging_market_debt",
+          "foreign_currency_bonds"
+        ],
+        "matched_holdings_classes": [
+          "Foreign Currency Bonds"
+        ],
+        "matched_holdings_canonical": [
+          "fixed_income",
+          "foreign_currency_bonds"
+        ],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 5.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Cash & Equivalent strategic allocation band",
+      "rule_type": "allocation_band",
+      "source_document": null,
+      "evaluation_status": "PARTIAL",
+      "metric": "Cash & Equivalent (MAS Bills, Cash & Cash Equivalents)",
+      "computed_value": "12.0%",
+      "limit_display": "0.5% \u2013 3%",
+      "minimum_value": 0.5,
+      "maximum_value": 3.0,
+      "status": "FAIL",
+      "pass": false,
+      "contributing_positions": [
+        {
+          "row": 4,
+          "instrument_id": "MAS-01",
+          "instrument_name": "MAS Bill 12W",
+          "asset_class": "MAS Bills",
+          "market_value_sgd": 8000000.0,
+          "issuer_name": "Monetary Authority of Singapore",
+          "issuer_type": "government",
+          "credit_rating": "AAA",
+          "modified_duration": 0.3,
+          "weight_pct": 8.0
+        },
+        {
+          "row": 14,
+          "instrument_id": "CASH-01",
+          "instrument_name": "SGD Cash",
+          "asset_class": "Cash & Cash Equivalents",
+          "market_value_sgd": 4000000.0,
+          "issuer_name": "House Cash",
+          "issuer_type": "cash",
+          "modified_duration": 0.0,
+          "weight_pct": 4.0
+        }
+      ],
+      "mapping": {
+        "rule_asset_class": "Cash & Equivalent",
+        "rule_canonical": [
+          "cash",
+          "cash_equivalent"
+        ],
+        "matched_holdings_classes": [
+          "MAS Bills",
+          "Cash & Cash Equivalents"
+        ],
+        "matched_holdings_canonical": [
+          "cash",
+          "cash_equivalent",
+          "fixed_income",
+          "government_bonds",
+          "sovereign_debt"
+        ],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "Structured Credit",
+          "Foreign Currency Bonds"
+        ],
+        "portfolio_exposure_pct": 12.0,
+        "mapping_method": "canonical_ontology"
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Minimum eligible security credit rating",
+      "rule_type": "credit_rating_limit",
+      "source_document": null,
+      "evaluation_status": "EVALUATABLE",
+      "metric": "Minimum eligible security credit rating",
+      "computed_value": "0 breaches",
+      "limit_display": "min B-",
+      "minimum_value": "B-",
+      "maximum_value": null,
+      "status": "PASS",
+      "pass": true,
+      "contributing_positions": [],
+      "worst_rating": null
+    }
+  ],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "Concentration limits (OIM Risk Manual)",
+      "rule_type": "issuer_concentration",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data",
+      "mapping": {
+        "rule_asset_class": "concentration limits",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    }
+  ]
+}

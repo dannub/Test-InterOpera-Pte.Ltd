@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "rule_source": "library_file",
+    "rule_source_mode": "library_file",
+    "library_document": "Statement-of-Investment-Policy-and-Goals-min.pdf",
+    "source_document": "Statement-of-Investment-Policy-and-Goals-min.pdf",
+    "rules_in_scope": 1,
+    "evaluated": 0,
+    "passed": 0,
+    "breached": 0,
+    "skipped": 1,
+    "all_pass": false
+  },
+  "results": [],
+  "skipped": [
+    {
+      "rule_id": "25dbbd0f-44e",
+      "rule_name": "Real Estate allocation limit",
+      "rule_type": "allocation_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data"
+    }
+  ]
+}

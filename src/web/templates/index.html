@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compliance Rule Extraction</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <div>
+        <div class="logo">Compliance <span>Rule Extraction</span></div>
+        <div class="subtitle">Deterministic — regex, patterns, rule library. No AI.</div>
+      </div>
+      <nav class="nav">
+        <a href="/" class="active">Extract</a>
+        <a href="/library">Library</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid-2">
+      <div class="card">
+        <h2>Upload</h2>
+        <p class="muted">Guideline: .pdf · .md · .txt · Holdings: .csv</p>
+
+        <form id="upload-form">
+          <div class="form-group" id="scope-group">
+            <label for="scope">Scope</label>
+            <select id="scope" name="scope">
+              <option value="portfolio" selected>Portfolio — holdings-evaluable rules</option>
+              <option value="all">All — include operational &amp; reporting</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="guideline-group">
+            <label>Guideline document <span class="muted" id="guideline-optional"></span></label>
+            <div class="drop-zone" id="drop-document">
+              <p>Drag & drop or click to select</p>
+              <p class="filename" id="document-name"></p>
+              <input type="file" id="document" name="document" accept=".pdf,.md,.txt,.csv" hidden>
+            </div>
+          </div>
+
+          <div class="form-group" id="holdings-group">
+            <label>Portfolio holdings <span class="muted">(optional, .csv)</span></label>
+            <div class="drop-zone" id="drop-holdings">
+              <p>Drag & drop or click to select</p>
+              <p class="filename" id="holdings-name"></p>
+              <input type="file" id="holdings" name="holdings" accept=".csv" hidden>
+            </div>
+          </div>
+
+          <div class="form-group" id="rule-source-group">
+            <label for="rule-source">Compliance rule source</label>
+            <select id="rule-source" name="rule_source">
+              <option value="extracted" selected>Uploaded guideline (extract fresh)</option>
+              <option value="library">Full approved library</option>
+              <option value="library_file">Library — by document</option>
+            </select>
+            <p class="muted form-hint" id="rule-source-hint">Used when holdings CSV is provided.</p>
+          </div>
+
+          <div class="form-group hidden" id="library-doc-group">
+            <label for="library-document">Library document</label>
+            <select id="library-document" name="library_document">
+              <option value="">— select approved document —</option>
+            </select>
+          </div>
+
+          <div id="alert" class="alert alert-error hidden"></div>
+          <div id="warning" class="alert alert-warn hidden"></div>
+
+          <div class="actions">
+            <button type="submit" class="btn btn-primary" id="submit-btn">Run</button>
+          </div>
+
+          <div class="loading hidden" id="loading">
+            <div class="spinner"></div>
+            <span id="loading-text">Processing…</span>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Pipeline</h2>
+        <pre class="pipeline">PDF → text extraction → parsers → rule library
+        ↓
+Gap analysis (evaluable / partial / not evaluable)
+        ↓
+Candidate JSON → human validation → Rule Library
+
+Holdings CSV → library rules check → pass / breach</pre>
+
+        <p class="muted" style="margin-top:1rem">
+          Knowledge accumulation via <code>data/knowledge/</code> — no model training.
+        </p>
+      </div>
+    </div>
+
+    <div class="card hidden" id="results-card">
+      <div class="results-header">
+        <div>
+          <h2 id="results-title">Results <span id="result-count" class="badge"></span></h2>
+          <p class="muted" id="meta-summary"></p>
+        </div>
+        <div class="results-actions">
+          <a id="download-excel-link" class="btn btn-primary" href="#" download="">Download Excel</a>
+          <a id="download-link" class="btn btn-secondary hidden" href="#" download="">Download JSON</a>
+          <a id="download-validation-link" class="btn btn-secondary hidden" href="#" download="compliance_validation.xlsx" style="display:none"></a>
+          <a id="download-holdings-link" class="btn btn-secondary hidden" href="#" download="portfolio_holdings.xlsx">Holdings Excel</a>
+          <button type="button" id="download-audit-btn" class="btn btn-secondary hidden">Download Audit Report</button>
+        </div>
+      </div>
+      <div id="holdings-table-wrap" class="hidden"></div>
+      <div id="validation-table-wrap" class="hidden"></div>
+    </div>
+  </main>
+
+  <div id="trace-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="trace-title">
+    <div class="modal-backdrop" data-close-trace></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 id="trace-title">Rule trace</h3>
+        <button type="button" class="btn-icon" id="trace-close" aria-label="Close">&times;</button>
+      </div>
+      <div id="trace-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=13"></script>
+</body>
+</html>

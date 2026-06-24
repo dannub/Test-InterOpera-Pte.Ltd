@@ -1,0 +1,186 @@
+{
+  "summary": {
+    "rule_source": "extracted",
+    "rule_source_mode": "extracted",
+    "library_document": null,
+    "source_document": "CIS Code Last revised 28 Nov 2024.pdf",
+    "rules_in_scope": 7,
+    "evaluated": 0,
+    "passed": 0,
+    "breached": 0,
+    "warnings": 0,
+    "skipped": 7,
+    "all_pass": false
+  },
+  "results": [],
+  "skipped": [
+    {
+      "rule_id": null,
+      "rule_name": "1 year or less 0% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "missing asset-class ontology mapping for rule label",
+      "mapping": {
+        "rule_asset_class": "1 year or less 0%",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "> 1 year and 0.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "missing asset-class ontology mapping for rule label",
+      "mapping": {
+        "rule_asset_class": "> 1 year and 0.5%",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "missing asset-class ontology mapping for rule label",
+      "mapping": {
+        "rule_asset_class": "> 5 years 1.5%",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Base Fee 2.0% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "missing asset-class ontology mapping for rule label",
+      "mapping": {
+        "rule_asset_class": "Base Fee 2.0%",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "< 5 years 0.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "missing asset-class ontology mapping for rule label",
+      "mapping": {
+        "rule_asset_class": "< 5 years 0.5%",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "> 5 years 1.5% strategic allocation band",
+      "rule_type": "allocation_band",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "missing asset-class ontology mapping for rule label",
+      "mapping": {
+        "rule_asset_class": "> 5 years 1.5%",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    },
+    {
+      "rule_id": null,
+      "rule_name": "Maximum maturity limit",
+      "rule_type": "duration_limit",
+      "status": "SKIP",
+      "pass": null,
+      "reason": "no matching holdings data",
+      "mapping": {
+        "rule_asset_class": "maximum maturity limit",
+        "rule_canonical": [],
+        "matched_holdings_classes": [],
+        "matched_holdings_canonical": [],
+        "unmapped_portfolio_classes": [
+          "Singapore Government Securities",
+          "Investment Grade Corporate Bonds",
+          "High Yield Bonds",
+          "MAS Bills",
+          "Structured Credit",
+          "Foreign Currency Bonds",
+          "Cash & Cash Equivalents"
+        ],
+        "portfolio_exposure_pct": 0.0
+      }
+    }
+  ]
+}
